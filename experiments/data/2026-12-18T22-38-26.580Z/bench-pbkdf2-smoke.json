@@ -1,0 +1,18 @@
+{
+  "i": 0,
+  "username": "bench-001",
+  "scheduledMs": 0,
+  "startedMs": 0.006799999999884676,
+  "endedMs": 501.12109999999984,
+  "scheduleLagMs": 0.006799999999884676,
+  "latencyMs": 501.11429999999996,
+  "success": true,
+  "error": null,
+  "steps": {
+    "login": 302,
+    "authorize": 200,
+    "password": 302,
+    "callback": 302,
+    "me": 200
+  }
+}

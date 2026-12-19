@@ -1,0 +1,38 @@
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Локальные настройки, секреты и сессии
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.kdbx
+*.cookies
+cookies*.json
+storage-state*.json
+.npmrc
+
+# Локальные файлы и артефакты
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# Включаем проверенный набор измерений, будущие результаты требуют проверки.
+/experiments/data/*
+!/experiments/data/2026-12-18T22-38-26.580Z/
+!/experiments/data/2026-12-18T22-38-26.580Z/failover.log
+!/experiments/data/2026-12-18T22-38-26.580Z/haproxy.log

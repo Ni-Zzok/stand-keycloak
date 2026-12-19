@@ -1,0 +1,1271 @@
+{
+  "realm": "bench-pbkdf2",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "passwordPolicy": "hashAlgorithm(pbkdf2-sha512) and hashIterations(210000)",
+  "roles": {
+    "client": {
+      "requests-bff": [
+        {
+          "name": "employee"
+        },
+        {
+          "name": "operator"
+        }
+      ]
+    }
+  },
+  "clients": [
+    {
+      "clientId": "requests-bff",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "lab-requests-bff-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "fullScopeAllowed": false,
+      "redirectUris": [
+        "http://localhost:8082/auth/callback"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:8082/"
+      },
+      "protocolMappers": [
+        {
+          "name": "Request roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-client-role-mapper",
+          "config": {
+            "usermodel.clientRoleMapping.clientId": "requests-bff",
+            "claim.name": "request_roles",
+            "jsonType.label": "String",
+            "multivalued": "true",
+            "id.token.claim": "true",
+            "access.token.claim": "false",
+            "userinfo.token.claim": "false"
+          }
+        }
+      ]
+    }
+  ],
+  "scopeMappings": [],
+  "clientScopeMappings": {
+    "requests-bff": [
+      {
+        "client": "requests-bff",
+        "roles": [
+          "employee",
+          "operator"
+        ]
+      }
+    ]
+  },
+  "users": [
+    {
+      "username": "bench-001",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-001@example.test",
+      "firstName": "bench-001",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-002",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-002@example.test",
+      "firstName": "bench-002",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-003",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-003@example.test",
+      "firstName": "bench-003",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-004",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-004@example.test",
+      "firstName": "bench-004",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-005",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-005@example.test",
+      "firstName": "bench-005",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-006",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-006@example.test",
+      "firstName": "bench-006",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-007",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-007@example.test",
+      "firstName": "bench-007",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-008",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-008@example.test",
+      "firstName": "bench-008",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-009",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-009@example.test",
+      "firstName": "bench-009",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-010",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-010@example.test",
+      "firstName": "bench-010",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-011",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-011@example.test",
+      "firstName": "bench-011",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-012",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-012@example.test",
+      "firstName": "bench-012",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-013",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-013@example.test",
+      "firstName": "bench-013",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-014",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-014@example.test",
+      "firstName": "bench-014",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-015",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-015@example.test",
+      "firstName": "bench-015",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-016",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-016@example.test",
+      "firstName": "bench-016",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-017",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-017@example.test",
+      "firstName": "bench-017",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-018",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-018@example.test",
+      "firstName": "bench-018",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-019",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-019@example.test",
+      "firstName": "bench-019",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-020",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-020@example.test",
+      "firstName": "bench-020",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-021",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-021@example.test",
+      "firstName": "bench-021",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-022",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-022@example.test",
+      "firstName": "bench-022",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-023",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-023@example.test",
+      "firstName": "bench-023",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-024",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-024@example.test",
+      "firstName": "bench-024",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-025",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-025@example.test",
+      "firstName": "bench-025",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-026",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-026@example.test",
+      "firstName": "bench-026",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-027",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-027@example.test",
+      "firstName": "bench-027",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-028",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-028@example.test",
+      "firstName": "bench-028",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-029",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-029@example.test",
+      "firstName": "bench-029",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-030",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-030@example.test",
+      "firstName": "bench-030",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-031",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-031@example.test",
+      "firstName": "bench-031",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-032",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-032@example.test",
+      "firstName": "bench-032",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-033",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-033@example.test",
+      "firstName": "bench-033",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-034",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-034@example.test",
+      "firstName": "bench-034",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-035",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-035@example.test",
+      "firstName": "bench-035",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-036",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-036@example.test",
+      "firstName": "bench-036",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-037",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-037@example.test",
+      "firstName": "bench-037",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-038",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-038@example.test",
+      "firstName": "bench-038",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-039",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-039@example.test",
+      "firstName": "bench-039",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-040",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-040@example.test",
+      "firstName": "bench-040",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-041",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-041@example.test",
+      "firstName": "bench-041",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-042",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-042@example.test",
+      "firstName": "bench-042",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-043",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-043@example.test",
+      "firstName": "bench-043",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-044",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-044@example.test",
+      "firstName": "bench-044",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-045",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-045@example.test",
+      "firstName": "bench-045",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-046",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-046@example.test",
+      "firstName": "bench-046",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-047",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-047@example.test",
+      "firstName": "bench-047",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-048",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-048@example.test",
+      "firstName": "bench-048",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-049",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-049@example.test",
+      "firstName": "bench-049",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-050",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-050@example.test",
+      "firstName": "bench-050",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-051",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-051@example.test",
+      "firstName": "bench-051",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-052",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-052@example.test",
+      "firstName": "bench-052",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-053",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-053@example.test",
+      "firstName": "bench-053",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-054",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-054@example.test",
+      "firstName": "bench-054",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-055",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-055@example.test",
+      "firstName": "bench-055",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-056",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-056@example.test",
+      "firstName": "bench-056",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-057",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-057@example.test",
+      "firstName": "bench-057",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-058",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-058@example.test",
+      "firstName": "bench-058",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-059",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-059@example.test",
+      "firstName": "bench-059",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "bench-060",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "bench-060@example.test",
+      "firstName": "bench-060",
+      "lastName": "Benchmark",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "benchmark-password",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    }
+  ]
+}

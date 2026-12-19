@@ -1,0 +1,9 @@
+16 logical CPUs; 8157999104 bytes RAM; 29.10.1
+NAME                              IMAGE                              COMMAND                  SERVICE          CREATED         STATUS                        PORTS
+keycloak-bench-bff-1              keycloak-lab-bff                   "gunicorn --bind 0.0…"   bff              2 minutes ago   Up 2 minutes                  
+keycloak-bench-bff-pbkdf2-1       keycloak-lab-bff                   "gunicorn --bind 0.0…"   bff-pbkdf2       2 minutes ago   Up 2 minutes                  
+keycloak-bench-db-1               postgres:16-bookworm               "docker-entrypoint.s…"   db               2 minutes ago   Up 2 minutes (healthy)        5432/tcp
+keycloak-bench-keycloak-proxy-1   haproxy:3.0.11-alpine              "docker-entrypoint.s…"   keycloak-proxy   2 minutes ago   Up 2 minutes                  
+keycloak-bench-keycloak1-1        quay.io/keycloak/keycloak:26.8.3   "/opt/keycloak/bin/k…"   keycloak1        2 minutes ago   Up 2 minutes (healthy)        8080/tcp, 8443/tcp, 9000/tcp
+keycloak-bench-keycloak2-1        quay.io/keycloak/keycloak:26.8.3   "/opt/keycloak/bin/k…"   keycloak2        2 minutes ago   Up About a minute (healthy)   8080/tcp, 8443/tcp, 9000/tcp
+keycloak-bench-web-1              keycloak-lab-web                   "/docker-entrypoint.…"   web              2 minutes ago   Up 2 minutes                  127.0.0.1:8082->80/tcp

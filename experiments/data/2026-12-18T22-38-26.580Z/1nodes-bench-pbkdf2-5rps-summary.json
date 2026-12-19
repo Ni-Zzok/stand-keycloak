@@ -1,0 +1,97 @@
+{
+  "label": "1nodes-bench-pbkdf2-5rps",
+  "realm": "bench-pbkdf2",
+  "nodes": [
+    "keycloak2"
+  ],
+  "targetRps": 5,
+  "duration": 60,
+  "scheduled": 300,
+  "started": 300,
+  "actualRps": 5,
+  "successful": 300,
+  "completedInWindow": 299,
+  "successfulInWindow": 299,
+  "attemptedErrorRate": 0,
+  "offeredErrorRate": 0,
+  "notStarted": 0,
+  "drainMs": 16.152799999981653,
+  "p50Ms": 211.06990000000224,
+  "p95Ms": 227.80890000000363,
+  "p95ScheduleLagMs": 12.091699999989942,
+  "errors": {},
+  "metrics": {
+    "keycloak2": [
+      {
+        "metric": "keycloak_credentials_password_hashing_validations_total{algorithm=\"pbkdf2-sha512\",hashing_strength=\"210000\",outcome=\"valid\",realm=\"bench-pbkdf2\"}",
+        "delta": 300
+      }
+    ]
+  },
+  "idle": {
+    "keycloak2": {
+      "samples": 20,
+      "meanCpuPercent": 2.4219999999999997,
+      "peakMemoryMiB": 2177.024
+    }
+  },
+  "measured": {
+    "keycloak2": {
+      "samples": 120,
+      "meanCpuPercent": 102.68100000000003,
+      "peakMemoryMiB": 2188.288
+    }
+  },
+  "idleCgroup": {
+    "keycloak2": {
+      "seconds": 10.104489799999982,
+      "cpuSeconds": 0.200603,
+      "meanCores": 0.019852857885016655
+    }
+  },
+  "measuredCgroup": {
+    "keycloak2": {
+      "seconds": 60.117002099999986,
+      "cpuSeconds": 62.069184,
+      "meanCores": 1.0324730414326502
+    }
+  },
+  "boundaries": {
+    "idleBefore": {
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:45:37.735Z",
+        "t": 431190.2787,
+        "usageUsec": 768688506,
+        "memoryBytes": 2356744192
+      }
+    },
+    "idleAfter": {
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:45:47.839Z",
+        "t": 441294.7685,
+        "usageUsec": 768889109,
+        "memoryBytes": 2356973568
+      }
+    },
+    "cpuBefore": {
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:45:57.959Z",
+        "t": 451414.7857,
+        "usageUsec": 779804847,
+        "memoryBytes": 2363400192
+      }
+    },
+    "cpuAfter": {
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:46:58.076Z",
+        "t": 511531.7878,
+        "usageUsec": 841874031,
+        "memoryBytes": 2368274432
+      }
+    },
+    "idleStart": 431190.2873,
+    "idleEnd": 441199.0682,
+    "measureStart": 451414.8542,
+    "measureEnd": 511414.8542
+  }
+}

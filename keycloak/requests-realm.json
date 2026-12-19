@@ -1,0 +1,131 @@
+{
+  "realm": "requests",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "passwordPolicy": "hashAlgorithm(argon2)",
+  "roles": {
+    "client": {
+      "requests-bff": [
+        {
+          "name": "employee"
+        },
+        {
+          "name": "operator"
+        }
+      ]
+    }
+  },
+  "clients": [
+    {
+      "clientId": "requests-bff",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "lab-requests-bff-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "fullScopeAllowed": false,
+      "redirectUris": [
+        "http://localhost:8082/auth/callback"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:8082/"
+      },
+      "protocolMappers": [
+        {
+          "name": "Request roles",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-client-role-mapper",
+          "config": {
+            "usermodel.clientRoleMapping.clientId": "requests-bff",
+            "claim.name": "request_roles",
+            "jsonType.label": "String",
+            "multivalued": "true",
+            "id.token.claim": "true",
+            "access.token.claim": "false",
+            "userinfo.token.claim": "false"
+          }
+        }
+      ]
+    }
+  ],
+  "scopeMappings": [],
+  "clientScopeMappings": {
+    "requests-bff": [
+      {
+        "client": "requests-bff",
+        "roles": [
+          "employee",
+          "operator"
+        ]
+      }
+    ]
+  },
+  "users": [
+    {
+      "username": "employee1",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "employee1@example.test",
+      "firstName": "employee1",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "keycloak-demo",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "employee2",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "employee2@example.test",
+      "firstName": "employee2",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "keycloak-demo",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "employee"
+        ]
+      }
+    },
+    {
+      "username": "operator",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "operator@example.test",
+      "firstName": "operator",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "keycloak-demo",
+          "temporary": false
+        }
+      ],
+      "clientRoles": {
+        "requests-bff": [
+          "operator"
+        ]
+      }
+    }
+  ]
+}

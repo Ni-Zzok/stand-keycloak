@@ -1,0 +1,1798 @@
+# TYPE http_server_active_requests gauge
+# HELP http_server_active_requests  
+http_server_active_requests{server_port="8080",url_scheme="http"} 0.0
+http_server_active_requests{server_port="9000",url_scheme="http"} 1.0
+# TYPE vendor_statistics_store_backup_owner counter
+# HELP vendor_statistics_store_backup_owner The number of single key stores when this node is the backup owner
+vendor_statistics_store_backup_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 14.0
+vendor_statistics_store_backup_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_backup_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_backup_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_backup_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_backup_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_backup_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE process_start_time_seconds gauge
+# HELP process_start_time_seconds Start time of the process since unix epoch.
+process_start_time_seconds 1.797633368557E9
+# TYPE jvm_gc_memory_promoted_bytes counter
+# HELP jvm_gc_memory_promoted_bytes Count of positive increases in the size of the old generation memory pool before GC to after GC
+jvm_gc_memory_promoted_bytes_total 7.7056192E7
+# TYPE http_server_bytes_written_max gauge
+# HELP http_server_bytes_written_max Number of bytes sent by the server
+http_server_bytes_written_max{server_port="8080"} 4096.0
+http_server_bytes_written_max{server_port="9000"} 167936.0
+# TYPE http_server_bytes_written summary
+# HELP http_server_bytes_written Number of bytes sent by the server
+http_server_bytes_written_count{server_port="8080"} 82.0
+http_server_bytes_written_sum{server_port="8080"} 281327.0
+http_server_bytes_written_count{server_port="9000"} 128.0
+http_server_bytes_written_sum{server_port="9000"} 224067.0
+# TYPE vendor_local_container_stats_time_since_reset gauge
+# HELP vendor_local_container_stats_time_since_reset Number of seconds since the statistics were last reset
+vendor_local_container_stats_time_since_reset{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 144.0
+# TYPE vendor_statistics_store_times_seconds summary
+# HELP vendor_statistics_store_times_seconds The stores times
+vendor_statistics_store_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 25.0
+vendor_statistics_store_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.035802925
+vendor_statistics_store_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_store_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.072413533
+vendor_statistics_store_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_store_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.033506136
+vendor_statistics_store_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_store_times_seconds_sum{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.001975631
+vendor_statistics_store_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 3.0
+vendor_statistics_store_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.007425776
+vendor_statistics_store_times_seconds_count{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_store_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.005209561
+vendor_statistics_store_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 466.0
+vendor_statistics_store_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.016404988
+vendor_statistics_store_times_seconds_count{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_store_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.039410184
+vendor_statistics_store_times_seconds_count{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+vendor_statistics_store_times_seconds_sum{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.003084387
+# TYPE vendor_number_of_running_caches gauge
+# HELP vendor_number_of_running_caches The total number of running caches, including the default cache.
+vendor_number_of_running_caches{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 15.0
+# TYPE vendor_jgroups_unicast3_get_xmit_table_undelivered_messages gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_undelivered_messages Total number of undelivered messages in all receive windows
+vendor_jgroups_unicast3_get_xmit_table_undelivered_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_rpc_manager_replication_count gauge
+# HELP vendor_rpc_manager_replication_count Number of successful replications
+vendor_rpc_manager_replication_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 32.0
+vendor_rpc_manager_replication_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 51.0
+vendor_rpc_manager_replication_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_replication_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_replication_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 3.0
+vendor_rpc_manager_replication_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 25.0
+vendor_rpc_manager_replication_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 51.0
+# TYPE vendor_statistics_time_since_reset gauge
+# HELP vendor_statistics_time_since_reset Number of seconds since the cache statistics were last reset
+vendor_statistics_time_since_reset{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 144.0
+vendor_statistics_time_since_reset{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_reset{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_reset{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_reset{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_reset{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_reset{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+# TYPE agroal_reap_count counter
+# HELP agroal_reap_count Number of connections removed from the pool for being idle.
+agroal_reap_count_total{datasource="default"} 0.0
+# TYPE jvm_threads_states_threads gauge
+# HELP jvm_threads_states_threads The current number of threads
+jvm_threads_states_threads{state="runnable"} 24.0
+jvm_threads_states_threads{state="blocked"} 0.0
+jvm_threads_states_threads{state="waiting"} 14.0
+jvm_threads_states_threads{state="timed-waiting"} 15.0
+jvm_threads_states_threads{state="new"} 0.0
+jvm_threads_states_threads{state="terminated"} 0.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_missing_messages gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_missing_messages Total number of missing (= not received) messages in all retransmit buffers
+vendor_jgroups_nakack2_get_xmit_table_missing_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE keycloak_session_expiration_task_seconds_max gauge
+# HELP keycloak_session_expiration_task_seconds_max Keycloak User and Client sessions expiration tasks duration.
+keycloak_session_expiration_task_seconds_max 0.0
+# TYPE keycloak_session_expiration_task_seconds histogram
+# HELP keycloak_session_expiration_task_seconds Keycloak User and Client sessions expiration tasks duration.
+keycloak_session_expiration_task_seconds_bucket{le="0.001"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.001048576"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.001398101"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.001747626"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.002097151"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.002446676"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.002796201"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.003145726"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.003495251"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.003844776"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.004194304"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.005592405"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.006990506"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.008388607"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.009786708"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.011184809"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.01258291"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.013981011"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.015379112"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.016777216"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.022369621"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.027962026"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.033554431"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.039146836"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.044739241"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.050331646"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.055924051"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.061516456"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.067108864"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.089478485"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.111848106"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.134217727"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.156587348"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.178956969"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.20132659"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.223696211"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.246065832"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.268435456"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.357913941"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.447392426"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.536870911"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.626349396"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.715827881"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.805306366"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.894784851"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="0.984263336"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="1.073741824"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="1.431655765"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="1.789569706"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="2.147483647"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="2.505397588"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="2.863311529"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="3.22122547"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="3.579139411"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="3.937053352"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="4.294967296"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="5.726623061"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="7.158278826"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="8.589934591"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="10.021590356"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="11.453246121"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="12.884901886"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="14.316557651"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="15.748213416"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="17.179869184"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="22.906492245"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="28.633115306"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="30.0"} 0.0
+keycloak_session_expiration_task_seconds_bucket{le="+Inf"} 0.0
+keycloak_session_expiration_task_seconds_count 0.0
+keycloak_session_expiration_task_seconds_sum 0.0
+# TYPE vendor_jgroups_ufc_get_number_of_credit_responses_received gauge
+# HELP vendor_jgroups_ufc_get_number_of_credit_responses_received 
+vendor_jgroups_ufc_get_number_of_credit_responses_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE process_files_open_files gauge
+# HELP process_files_open_files The open file descriptor count
+process_files_open_files 310.0
+# TYPE agroal_blocking_time_max_milliseconds gauge
+# HELP agroal_blocking_time_max_milliseconds Maximum time an application waited to acquire a connection.
+agroal_blocking_time_max_milliseconds{datasource="default"} 115.0
+# TYPE vendor_jgroups_unicast3_get_num_messages_sent gauge
+# HELP vendor_jgroups_unicast3_get_num_messages_sent 
+vendor_jgroups_unicast3_get_num_messages_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 498.0
+# TYPE vendor_statistics_hits gauge
+# HELP vendor_statistics_hits Number of cache attribute hits
+vendor_statistics_hits{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hits{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_hits{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hits{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 26.0
+vendor_statistics_hits{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 100.0
+vendor_statistics_hits{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5536.0
+vendor_statistics_hits{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hits{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hits{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5346.0
+# TYPE vendor_transactions_prepare_times_seconds summary
+# HELP vendor_transactions_prepare_times_seconds The prepare command times
+vendor_transactions_prepare_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 148.0
+vendor_transactions_prepare_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.007566128
+vendor_transactions_prepare_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 536.0
+vendor_transactions_prepare_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.022477568
+vendor_transactions_prepare_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_prepare_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE jvm_gc_max_data_size_bytes gauge
+# HELP jvm_gc_max_data_size_bytes Max size of long-lived heap memory pool
+jvm_gc_max_data_size_bytes 5.712642048E9
+# TYPE vendor_local_container_stats_memory_total gauge
+# HELP vendor_local_container_stats_memory_total The total amount of memory in the local JVM in bytes
+vendor_local_container_stats_memory_total{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.9360128E8
+# TYPE vendor_jgroups_unicast3_get_xmit_table_missing_messages gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_missing_messages Total number of missing messages in all receive windows
+vendor_jgroups_unicast3_get_xmit_table_missing_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_unicast3_get_num_acks_received gauge
+# HELP vendor_jgroups_unicast3_get_num_acks_received Number of acks received
+vendor_jgroups_unicast3_get_num_acks_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 61.0
+# TYPE vendor_statistics_number_of_entries gauge
+# HELP vendor_statistics_number_of_entries Number of entries in the cache including passivated entries
+vendor_statistics_number_of_entries{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_number_of_entries{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_number_of_entries{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_number_of_entries{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_number_of_entries{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE vendor_statistics_hit_primary_owner counter
+# HELP vendor_statistics_hit_primary_owner The number of single key read hits when this node is the primary owner
+vendor_statistics_hit_primary_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 11.0
+vendor_statistics_hit_primary_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 26.0
+vendor_statistics_hit_primary_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_primary_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_primary_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_primary_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_primary_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 26.0
+# TYPE vendor_jgroups_stable_get_stable_received gauge
+# HELP vendor_jgroups_stable_get_stable_received 
+vendor_jgroups_stable_get_stable_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 42.0
+# TYPE jvm_classes_unloaded_classes counter
+# HELP jvm_classes_unloaded_classes The number of classes unloaded in the Java virtual machine
+jvm_classes_unloaded_classes_total 10.0
+# TYPE process_cpu_usage gauge
+# HELP process_cpu_usage The \"recent cpu usage\" for the Java Virtual Machine process
+process_cpu_usage 0.011816758311787625
+# TYPE agroal_leak_detection_count counter
+# HELP agroal_leak_detection_count Number of times a leak was detected. A single connection can be detected multiple times.
+agroal_leak_detection_count_total{datasource="default"} 0.0
+# TYPE http_server_requests_seconds summary
+# HELP http_server_requests_seconds HTTP server request processing time
+http_server_requests_seconds_count{method="GET",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/auth"} 27.0
+http_server_requests_seconds_sum{method="GET",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/auth"} 0.963747073
+http_server_requests_seconds_count{method="HEAD",outcome="SUCCESS",status="200",uri="/health/ready"} 41.0
+http_server_requests_seconds_sum{method="HEAD",outcome="SUCCESS",status="200",uri="/health/ready"} 0.078419022
+http_server_requests_seconds_count{method="GET",outcome="SUCCESS",status="200",uri="/health/ready"} 63.0
+http_server_requests_seconds_sum{method="GET",outcome="SUCCESS",status="200",uri="/health/ready"} 0.144910564
+http_server_requests_seconds_count{method="POST",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/token"} 28.0
+http_server_requests_seconds_sum{method="POST",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/token"} 0.617706925
+http_server_requests_seconds_count{method="HEAD",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 6.0
+http_server_requests_seconds_sum{method="HEAD",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 0.018659746
+http_server_requests_seconds_count{method="GET",outcome="SUCCESS",status="200",uri="/metrics"} 1.0
+http_server_requests_seconds_sum{method="GET",outcome="SUCCESS",status="200",uri="/metrics"} 0.05143963
+http_server_requests_seconds_count{method="GET",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 16.0
+http_server_requests_seconds_sum{method="GET",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 0.110501457
+http_server_requests_seconds_count{method="POST",outcome="REDIRECTION",status="302",uri="/realms/{realm}/login-actions/authenticate"} 24.0
+http_server_requests_seconds_sum{method="POST",outcome="REDIRECTION",status="302",uri="/realms/{realm}/login-actions/authenticate"} 1.081312013
+# TYPE http_server_requests_seconds_max gauge
+# HELP http_server_requests_seconds_max HTTP server request processing time
+http_server_requests_seconds_max{method="GET",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/auth"} 0.64435081
+http_server_requests_seconds_max{method="HEAD",outcome="SUCCESS",status="200",uri="/health/ready"} 0.003637795
+http_server_requests_seconds_max{method="GET",outcome="SUCCESS",status="200",uri="/health/ready"} 0.009814559
+http_server_requests_seconds_max{method="POST",outcome="SUCCESS",status="200",uri="/realms/{realm}/protocol/{protocol}/token"} 0.134031881
+http_server_requests_seconds_max{method="HEAD",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 0.006034391
+http_server_requests_seconds_max{method="GET",outcome="SUCCESS",status="200",uri="/metrics"} 0.05143963
+http_server_requests_seconds_max{method="GET",outcome="SERVER_ERROR",status="503",uri="/health/ready"} 0.067496201
+http_server_requests_seconds_max{method="POST",outcome="REDIRECTION",status="302",uri="/realms/{realm}/login-actions/authenticate"} 0.151914047
+# TYPE cache_evictions summary
+# HELP cache_evictions The number of times the cache was evicted.
+cache_evictions_count{cache="oidc-req-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_sum{cache="oidc-req-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_count{cache="oidc-token-param-max-length",cause="SIZE"} 0.0
+cache_evictions_sum{cache="oidc-token-param-max-length",cause="SIZE"} 0.0
+cache_evictions_count{cache="lookup",cause="COLLECTED"} 0.0
+cache_evictions_sum{cache="lookup",cause="COLLECTED"} 0.0
+cache_evictions_count{cache="userAgent",cause="REPLACED"} 0.0
+cache_evictions_sum{cache="userAgent",cause="REPLACED"} 0.0
+cache_evictions_count{cache="userAgent",cause="EXPLICIT"} 0.0
+cache_evictions_sum{cache="userAgent",cause="EXPLICIT"} 0.0
+cache_evictions_count{cache="lookup",cause="SIZE"} 0.0
+cache_evictions_sum{cache="lookup",cause="SIZE"} 0.0
+cache_evictions_count{cache="oidc-req-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_sum{cache="oidc-req-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_count{cache="oidc-req-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_sum{cache="oidc-req-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_count{cache="oidc-req-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_sum{cache="oidc-req-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_count{cache="oidc-req-param-max-length",cause="SIZE"} 0.0
+cache_evictions_sum{cache="oidc-req-param-max-length",cause="SIZE"} 0.0
+cache_evictions_count{cache="oidc-token-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_sum{cache="oidc-token-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_count{cache="lookup",cause="REPLACED"} 0.0
+cache_evictions_sum{cache="lookup",cause="REPLACED"} 0.0
+cache_evictions_count{cache="oidc-token-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_sum{cache="oidc-token-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_count{cache="userAgent",cause="SIZE"} 0.0
+cache_evictions_sum{cache="userAgent",cause="SIZE"} 0.0
+cache_evictions_count{cache="oidc-token-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_sum{cache="oidc-token-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_count{cache="lookup",cause="EXPIRED"} 0.0
+cache_evictions_sum{cache="lookup",cause="EXPIRED"} 0.0
+cache_evictions_count{cache="lookup",cause="EXPLICIT"} 0.0
+cache_evictions_sum{cache="lookup",cause="EXPLICIT"} 0.0
+cache_evictions_count{cache="oidc-token-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_sum{cache="oidc-token-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_count{cache="userAgent",cause="COLLECTED"} 0.0
+cache_evictions_sum{cache="userAgent",cause="COLLECTED"} 0.0
+cache_evictions_count{cache="userAgent",cause="EXPIRED"} 0.0
+cache_evictions_sum{cache="userAgent",cause="EXPIRED"} 0.0
+# TYPE cache_evictions_max gauge
+# HELP cache_evictions_max The number of times the cache was evicted.
+cache_evictions_max{cache="oidc-req-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_max{cache="oidc-token-param-max-length",cause="SIZE"} 0.0
+cache_evictions_max{cache="lookup",cause="COLLECTED"} 0.0
+cache_evictions_max{cache="userAgent",cause="REPLACED"} 0.0
+cache_evictions_max{cache="userAgent",cause="EXPLICIT"} 0.0
+cache_evictions_max{cache="lookup",cause="SIZE"} 0.0
+cache_evictions_max{cache="oidc-req-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_max{cache="oidc-req-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_max{cache="oidc-req-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_max{cache="oidc-req-param-max-length",cause="SIZE"} 0.0
+cache_evictions_max{cache="oidc-token-param-max-length",cause="EXPIRED"} 0.0
+cache_evictions_max{cache="lookup",cause="REPLACED"} 0.0
+cache_evictions_max{cache="oidc-token-param-max-length",cause="COLLECTED"} 0.0
+cache_evictions_max{cache="userAgent",cause="SIZE"} 0.0
+cache_evictions_max{cache="oidc-token-param-max-length",cause="EXPLICIT"} 0.0
+cache_evictions_max{cache="lookup",cause="EXPIRED"} 0.0
+cache_evictions_max{cache="lookup",cause="EXPLICIT"} 0.0
+cache_evictions_max{cache="oidc-token-param-max-length",cause="REPLACED"} 0.0
+cache_evictions_max{cache="userAgent",cause="COLLECTED"} 0.0
+cache_evictions_max{cache="userAgent",cause="EXPIRED"} 0.0
+# TYPE vendor_cache_container_health_number_of_cpus gauge
+# HELP vendor_cache_container_health_number_of_cpus Number of CPUs in the host
+vendor_cache_container_health_number_of_cpus{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 16.0
+# TYPE vendor_statistics_average_write_time gauge
+# HELP vendor_statistics_average_write_time Average number of milliseconds for a write operation in the cache
+vendor_statistics_average_write_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_average_write_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_average_write_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_average_write_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_average_write_time{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_average_write_time{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_statistics_remove_hit_times_seconds summary
+# HELP vendor_statistics_remove_hit_times_seconds The remove hits times
+vendor_statistics_remove_hit_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.067497984
+vendor_statistics_remove_hit_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.001078936
+vendor_statistics_remove_hit_times_seconds_count{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_count{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_times_seconds_sum{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE worker_pool_queue_size gauge
+# HELP worker_pool_queue_size Number of pending elements in the waiting queue
+worker_pool_queue_size{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_queue_size{pool_name="vert.x-worker-thread",pool_type="worker"} 0.0
+# TYPE vendor_statistics_remove_miss_times_seconds summary
+# HELP vendor_statistics_remove_miss_times_seconds The remove misses times
+vendor_statistics_remove_miss_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.045930472
+vendor_statistics_remove_miss_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_times_seconds_count{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 456.0
+vendor_statistics_remove_miss_times_seconds_sum{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.002787349
+# TYPE jvm_gc_live_data_size_bytes gauge
+# HELP jvm_gc_live_data_size_bytes Size of long-lived heap memory pool after reclamation
+jvm_gc_live_data_size_bytes 5.282204E7
+# TYPE vendor_jgroups_mfc_get_number_of_credit_requests_sent gauge
+# HELP vendor_jgroups_mfc_get_number_of_credit_requests_sent 
+vendor_jgroups_mfc_get_number_of_credit_requests_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_unicast3_get_num_xmits gauge
+# HELP vendor_jgroups_unicast3_get_num_xmits Number of retransmitted messages
+vendor_jgroups_unicast3_get_num_xmits{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_passivation_passivations gauge
+# HELP vendor_passivation_passivations Number of passivation events
+vendor_passivation_passivations{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_passivation_passivations{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_transactions_prepares gauge
+# HELP vendor_transactions_prepares Number of transaction prepares performed since last reset
+vendor_transactions_prepares{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 148.0
+vendor_transactions_prepares{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 536.0
+vendor_transactions_prepares{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE agroal_blocking_time_average_milliseconds gauge
+# HELP agroal_blocking_time_average_milliseconds Average time an application waited to acquire a connection.
+agroal_blocking_time_average_milliseconds{datasource="default"} 0.0
+# TYPE vendor_transactions_rollback_times_seconds summary
+# HELP vendor_transactions_rollback_times_seconds The rollback command times
+vendor_transactions_rollback_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollback_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollback_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollback_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollback_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollback_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_ucast_msgs_sent gauge
+# HELP vendor_jgroups_tcp_get_num_ucast_msgs_sent 
+vendor_jgroups_tcp_get_num_ucast_msgs_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 559.0
+# TYPE process_cpu_time_ns counter
+# HELP process_cpu_time_ns The \"cpu time\" used by the Java Virtual Machine process
+process_cpu_time_ns_total 7.098E10
+# TYPE vendor_local_container_stats_memory_max gauge
+# HELP vendor_local_container_stats_memory_max The maximum amount of memory in local JVM will attempt to utilise in bytes
+vendor_local_container_stats_memory_max{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5.712642048E9
+# TYPE vendor_statistics_miss_non_owner counter
+# HELP vendor_statistics_miss_non_owner The number of single key read misses when this node is not an owner
+vendor_statistics_miss_non_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_non_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_miss_non_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_non_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_non_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_non_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_non_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+# TYPE vendor_statistics_remove_hits gauge
+# HELP vendor_statistics_remove_hits Number of cache removal hits
+vendor_statistics_remove_hits{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_remove_hits{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_remove_hits{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hits{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_nakack2_get_current_seqno gauge
+# HELP vendor_jgroups_nakack2_get_current_seqno 
+vendor_jgroups_nakack2_get_current_seqno{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 51.0
+# TYPE vendor_cache_container_stats_data_memory_used gauge
+# HELP vendor_cache_container_stats_data_memory_used Amount in bytes of memory used in a given cache container for entries with eviction
+vendor_cache_container_stats_data_memory_used{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_ucasts_sent gauge
+# HELP vendor_jgroups_tcp_get_num_ucasts_sent Number of unicast messages sent
+vendor_jgroups_tcp_get_num_ucasts_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 559.0
+# TYPE keycloak_user_events counter
+# HELP keycloak_user_events Keycloak user events
+keycloak_user_events_total{error="",event="code_to_token",realm="bench-pbkdf2"} 1.0
+keycloak_user_events_total{error="",event="code_to_token",realm="bench-argon2"} 27.0
+keycloak_user_events_total{error="",event="login",realm="bench-argon2"} 24.0
+# TYPE vendor_jgroups_ufc_get_average_time_blocked gauge
+# HELP vendor_jgroups_ufc_get_average_time_blocked Average time blocked (in ms) in flow control when trying to send a message
+vendor_jgroups_ufc_get_average_time_blocked{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_mcast_bytes_sent gauge
+# HELP vendor_jgroups_tcp_get_num_mcast_bytes_sent Number of multicast bytes sent
+vendor_jgroups_tcp_get_num_mcast_bytes_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 71863.0
+# TYPE vendor_statistics_miss_primary_owner counter
+# HELP vendor_statistics_miss_primary_owner The number of single key read misses when this node is the primary owner
+vendor_statistics_miss_primary_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_miss_primary_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_primary_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_primary_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_primary_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_miss_primary_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_primary_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE jvm_buffer_total_capacity_bytes gauge
+# HELP jvm_buffer_total_capacity_bytes An estimate of the total capacity of the buffers in this pool
+jvm_buffer_total_capacity_bytes{id="mapped - 'non-volatile memory'"} 0.0
+jvm_buffer_total_capacity_bytes{id="mapped"} 0.0
+jvm_buffer_total_capacity_bytes{id="direct"} 2557621.0
+# TYPE agroal_max_used_count gauge
+# HELP agroal_max_used_count Maximum number of connections active simultaneously.
+agroal_max_used_count{datasource="default"} 4.0
+# TYPE vendor_statistics_average_remove_time_nanos gauge
+# HELP vendor_statistics_average_remove_time_nanos Average number of nanoseconds for a remove operation in the cache
+vendor_statistics_average_remove_time_nanos{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2410642.0
+vendor_statistics_average_remove_time_nanos{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1078936.0
+vendor_statistics_average_remove_time_nanos{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time_nanos{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_unicast3_get_num_loopbacks gauge
+# HELP vendor_jgroups_unicast3_get_num_loopbacks Number of unicast messages to self looped back up
+vendor_jgroups_unicast3_get_num_loopbacks{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_number_of_created_caches gauge
+# HELP vendor_number_of_created_caches The total number of created caches, including the default cache.
+vendor_number_of_created_caches{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 15.0
+# TYPE vendor_statistics_number_of_entries_in_memory gauge
+# HELP vendor_statistics_number_of_entries_in_memory Number of entries currently in-memory excluding expired entries
+vendor_statistics_number_of_entries_in_memory{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_number_of_entries_in_memory{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+# TYPE vendor_statistics_read_write_ratio gauge
+# HELP vendor_statistics_read_write_ratio Read/writes ratio for the cache
+vendor_statistics_read_write_ratio{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.16
+vendor_statistics_read_write_ratio{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.8888888888888888
+vendor_statistics_read_write_ratio{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.1666666666666665
+vendor_statistics_read_write_ratio{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.3513513513513513
+vendor_statistics_read_write_ratio{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.3333333333333333
+vendor_statistics_read_write_ratio{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 3.027027027027027
+vendor_statistics_read_write_ratio{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 13.469957081545065
+vendor_statistics_read_write_ratio{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_read_write_ratio{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.1666666666666665
+vendor_statistics_read_write_ratio{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 87.95714285714286
+# TYPE vendor_cluster_size gauge
+# HELP vendor_cluster_size Size of the cluster in number of nodes
+vendor_cluster_size{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+# TYPE vendor_jgroups_unicast3_get_num_acks_sent gauge
+# HELP vendor_jgroups_unicast3_get_num_acks_sent Number of acks sent
+vendor_jgroups_unicast3_get_num_acks_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 58.0
+# TYPE process_files_max_files gauge
+# HELP process_files_max_files The maximum file descriptor count
+process_files_max_files 1048576.0
+# TYPE vendor_statistics_data_memory_used gauge
+# HELP vendor_statistics_data_memory_used Amount of memory in bytes allocated for use in eviction for data in the cache
+vendor_statistics_data_memory_used{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_statistics_data_memory_used{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+# TYPE vendor_rpc_manager_average_replication_time gauge
+# HELP vendor_rpc_manager_average_replication_time The average time spent in the transport layer, in milliseconds
+vendor_rpc_manager_average_replication_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_average_replication_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_average_replication_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_average_replication_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_average_replication_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 4.0
+vendor_rpc_manager_average_replication_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_average_replication_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+# TYPE vendor_transactions_rollbacks gauge
+# HELP vendor_transactions_rollbacks Number of transaction rollbacks performed since last reset
+vendor_transactions_rollbacks{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollbacks{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_rollbacks{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_unicast3_get_num_send_connections gauge
+# HELP vendor_jgroups_unicast3_get_num_send_connections Returns the number of outgoing (send) connections
+vendor_jgroups_unicast3_get_num_send_connections{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 1.0
+# TYPE vendor_jgroups_unicast3_get_xmit_table_num_compactions gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_num_compactions Number of compactions in all (receive and send) windows
+vendor_jgroups_unicast3_get_xmit_table_num_compactions{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_stable_get_stable_sent gauge
+# HELP vendor_jgroups_stable_get_stable_sent 
+vendor_jgroups_stable_get_stable_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 29.0
+# TYPE vendor_statistics_average_remove_time gauge
+# HELP vendor_statistics_average_remove_time Average number of milliseconds for a remove operation in the cache
+vendor_statistics_average_remove_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_average_remove_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_average_remove_time{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_remove_time{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE worker_pool_queue_delay_seconds_max gauge
+# HELP worker_pool_queue_delay_seconds_max Time spent in the waiting queue before being processed
+worker_pool_queue_delay_seconds_max{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_queue_delay_seconds_max{pool_name="vert.x-worker-thread",pool_type="worker"} 0.002984348
+# TYPE worker_pool_queue_delay_seconds summary
+# HELP worker_pool_queue_delay_seconds Time spent in the waiting queue before being processed
+worker_pool_queue_delay_seconds_count{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_queue_delay_seconds_sum{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_queue_delay_seconds_count{pool_name="vert.x-worker-thread",pool_type="worker"} 128.0
+worker_pool_queue_delay_seconds_sum{pool_name="vert.x-worker-thread",pool_type="worker"} 0.021579435
+# TYPE vendor_rpc_manager_number_xsite_requests_received gauge
+# HELP vendor_rpc_manager_number_xsite_requests_received Returns the number of cross-site requests received from all nodes
+vendor_rpc_manager_number_xsite_requests_received{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests_received{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_unicast3_get_xmit_table_num_purges gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_num_purges Number of purges in all (receive and send) windows
+vendor_jgroups_unicast3_get_xmit_table_num_purges{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 61.0
+# TYPE vendor_jgroups_nakack2_get_size_of_all_messages_incl_headers gauge
+# HELP vendor_jgroups_nakack2_get_size_of_all_messages_incl_headers Returns the number of bytes of all messages in all retransmit buffers. To compute the size, Message.size() is used
+vendor_jgroups_nakack2_get_size_of_all_messages_incl_headers{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE worker_pool_completed counter
+# HELP worker_pool_completed Number of times resources from the pool have been acquired
+worker_pool_completed_total{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_completed_total{pool_name="vert.x-worker-thread",pool_type="worker"} 127.0
+# TYPE vendor_jgroups_ufc_get_number_of_credit_requests_received gauge
+# HELP vendor_jgroups_ufc_get_number_of_credit_requests_received 
+vendor_jgroups_ufc_get_number_of_credit_requests_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE jvm_threads_live_threads gauge
+# HELP jvm_threads_live_threads The current number of live threads including both daemon and non-daemon threads
+jvm_threads_live_threads 53.0
+# TYPE vendor_jgroups_nakack2_get_size_of_all_messages gauge
+# HELP vendor_jgroups_nakack2_get_size_of_all_messages Returns the number of bytes of all messages in all retransmit buffers. To compute the size, Message.length() is used
+vendor_jgroups_nakack2_get_size_of_all_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_ucasts_received gauge
+# HELP vendor_jgroups_tcp_get_num_ucasts_received Number of unicast messages received
+vendor_jgroups_tcp_get_num_ucasts_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 619.0
+# TYPE http_server_bytes_read summary
+# HELP http_server_bytes_read Number of bytes received by the server
+http_server_bytes_read_count{server_port="8080"} 52.0
+http_server_bytes_read_sum{server_port="8080"} 8748.0
+http_server_bytes_read_count{server_port="9000"} 0.0
+http_server_bytes_read_sum{server_port="9000"} 0.0
+# TYPE http_server_bytes_read_max gauge
+# HELP http_server_bytes_read_max Number of bytes received by the server
+http_server_bytes_read_max{server_port="8080"} 273.0
+http_server_bytes_read_max{server_port="9000"} 0.0
+# TYPE process_uptime_seconds gauge
+# HELP process_uptime_seconds The uptime of the Java virtual machine
+process_uptime_seconds 162.874
+# TYPE vendor_lock_manager_number_of_locks_held gauge
+# HELP vendor_lock_manager_number_of_locks_held The number of exclusive locks that are held.
+vendor_lock_manager_number_of_locks_held{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_held{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_num_purges gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_num_purges Number of retransmit table purges
+vendor_jgroups_nakack2_get_xmit_table_num_purges{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 2.0
+# TYPE vendor_jgroups_unicast3_get_num_receive_connections gauge
+# HELP vendor_jgroups_unicast3_get_num_receive_connections Returns the number of incoming (receive) connections
+vendor_jgroups_unicast3_get_num_receive_connections{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 1.0
+# TYPE agroal_flush_count counter
+# HELP agroal_flush_count Number of connections removed from the pool, not counting invalid / idle.
+agroal_flush_count_total{datasource="default"} 0.0
+# TYPE vendor_jgroups_nakack2_get_non_member_messages gauge
+# HELP vendor_jgroups_nakack2_get_non_member_messages Number of messages from non-members
+vendor_jgroups_nakack2_get_non_member_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_lock_manager_number_of_locks_available gauge
+# HELP vendor_lock_manager_number_of_locks_available The number of exclusive locks that are available.
+vendor_lock_manager_number_of_locks_available{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_lock_manager_number_of_locks_available{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_rejected_msgs gauge
+# HELP vendor_jgroups_tcp_get_num_rejected_msgs 
+vendor_jgroups_tcp_get_num_rejected_msgs{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE worker_pool_rejected counter
+# HELP worker_pool_rejected Number of times submissions to the pool have been rejected
+worker_pool_rejected_total{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_rejected_total{pool_name="vert.x-worker-thread",pool_type="worker"} 0.0
+# TYPE vendor_statistics_off_heap_memory_used gauge
+# HELP vendor_statistics_off_heap_memory_used Amount off-heap memory used by this cache (bytes)
+vendor_statistics_off_heap_memory_used{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_off_heap_memory_used{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_rpc_manager_success_ratio_floating_point gauge
+# HELP vendor_rpc_manager_success_ratio_floating_point Successful replications as a ratio of total replications in numeric double format
+vendor_rpc_manager_success_ratio_floating_point{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_rpc_manager_success_ratio_floating_point{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+# TYPE agroal_creation_time_max_milliseconds gauge
+# HELP agroal_creation_time_max_milliseconds Maximum time for a connection to be created.
+agroal_creation_time_max_milliseconds{datasource="default"} 109.0
+# TYPE vendor_statistics_remove_hit_non_owner counter
+# HELP vendor_statistics_remove_hit_non_owner The number of single key remove hits when this node is not an owner
+vendor_statistics_remove_hit_non_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_non_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE jvm_gc_overhead gauge
+# HELP jvm_gc_overhead An approximation of the percent of CPU time used by GC activities over the last lookback period or since monitoring began, whichever is shorter, in the range [0..1]
+jvm_gc_overhead 4.854768170243997E-4
+# TYPE jvm_buffer_memory_used_bytes gauge
+# HELP jvm_buffer_memory_used_bytes An estimate of the memory that the Java virtual machine is using for this buffer pool
+jvm_buffer_memory_used_bytes{id="mapped - 'non-volatile memory'"} 0.0
+jvm_buffer_memory_used_bytes{id="mapped"} 0.0
+jvm_buffer_memory_used_bytes{id="direct"} 2557622.0
+# TYPE agroal_creation_time_average_milliseconds gauge
+# HELP agroal_creation_time_average_milliseconds Average time for a connection to be created.
+agroal_creation_time_average_milliseconds{datasource="default"} 34.0
+# TYPE vendor_statistics_approximate_entries_unique gauge
+# HELP vendor_statistics_approximate_entries_unique Approximate number of entries currently in the cache for which the local node is a primary owner, including persisted and expired entries
+vendor_statistics_approximate_entries_unique{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries_unique{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries_unique{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_approximate_entries_unique{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries_unique{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 466.0
+vendor_statistics_approximate_entries_unique{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_unique{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries_unique{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE cache_size gauge
+# HELP cache_size The approximate number of entries in this cache.
+cache_size{cache="lookup"} 0.0
+cache_size{cache="oidc-req-param-max-length"} 12.0
+cache_size{cache="userAgent"} 1.0
+cache_size{cache="oidc-token-param-max-length"} 0.0
+# TYPE netty_eventexecutor_tasks_pending gauge
+# HELP netty_eventexecutor_tasks_pending  
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-12"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-13"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-10"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-11"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-8"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-7"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-9"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-4"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-3"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-6"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-5"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-0"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-2"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-14"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-1"} 0.0
+netty_eventexecutor_tasks_pending{executor="eventLoop",name="vert.x-eventloop-thread-15"} 0.0
+netty_eventexecutor_tasks_pending{executor="acceptor",name="vert.x-acceptor-thread-0"} 0.0
+# TYPE agroal_available_count gauge
+# HELP agroal_available_count Number of idle connections in the pool, available to be acquired.
+agroal_available_count{datasource="default"} 4.0
+# TYPE vendor_jgroups_nakack2_get_num_messages_sent gauge
+# HELP vendor_jgroups_nakack2_get_num_messages_sent Number of messages sent
+vendor_jgroups_nakack2_get_num_messages_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 51.0
+# TYPE vendor_statistics_remove_miss_backup_owner counter
+# HELP vendor_statistics_remove_miss_backup_owner The number of single key remove misses when this node is the backup owner
+vendor_statistics_remove_miss_backup_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_backup_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_backup_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_backup_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_backup_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_backup_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_remove_miss_backup_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_stable_get_stability_received gauge
+# HELP vendor_jgroups_stable_get_stability_received 
+vendor_jgroups_stable_get_stability_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 24.0
+# TYPE vendor_statistics_remove_hit_backup_owner counter
+# HELP vendor_statistics_remove_hit_backup_owner The number of single key remove hits when this node is the backup owner
+vendor_statistics_remove_hit_backup_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 17.0
+vendor_statistics_remove_hit_backup_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_backup_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_backup_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_backup_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_backup_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_backup_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_rpc_manager_replication_failures gauge
+# HELP vendor_rpc_manager_replication_failures Number of failed replications
+vendor_rpc_manager_replication_failures{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_replication_failures{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_red_get_total_messages gauge
+# HELP vendor_jgroups_red_get_total_messages 
+vendor_jgroups_red_get_total_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE http_server_connections_seconds_max gauge
+# HELP http_server_connections_seconds_max The duration of the connections
+http_server_connections_seconds_max{server_port="8080"} 4.996260906
+http_server_connections_seconds_max{server_port="9000"} 0.011301552
+# TYPE http_server_connections_seconds summary
+# HELP http_server_connections_seconds The duration of the connections
+http_server_connections_seconds_active_count{server_port="8080"} 8.0
+http_server_connections_seconds_duration_sum{server_port="8080"} 36.089675029
+http_server_connections_seconds_active_count{server_port="9000"} 1.0
+http_server_connections_seconds_duration_sum{server_port="9000"} 0.011299171
+# TYPE vendor_statistics_approximate_entries gauge
+# HELP vendor_statistics_approximate_entries Approximate number of entries currently in the cache, including persisted and expired entries
+vendor_statistics_approximate_entries{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_approximate_entries{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_approximate_entries{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 466.0
+vendor_statistics_approximate_entries{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE vendor_jgroups_tcp_get_num_ucast_bytes_sent gauge
+# HELP vendor_jgroups_tcp_get_num_ucast_bytes_sent Number of unicast bytes sent
+vendor_jgroups_tcp_get_num_ucast_bytes_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 161455.0
+# TYPE vendor_jgroups_mfc_get_number_of_credit_requests_received gauge
+# HELP vendor_jgroups_mfc_get_number_of_credit_requests_received 
+vendor_jgroups_mfc_get_number_of_credit_requests_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_nakack2_get_become_server_queue_size_actual gauge
+# HELP vendor_jgroups_nakack2_get_become_server_queue_size_actual Actual size of the become_server_queue
+vendor_jgroups_nakack2_get_become_server_queue_size_actual{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_num_current_rows gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_num_current_rows Prints the number of rows currently allocated in the matrix. This value will not be lower than xmit_table_now_rows
+vendor_jgroups_nakack2_get_xmit_table_num_current_rows{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 50.0
+# TYPE vendor_jgroups_ufc_get_number_of_blockings gauge
+# HELP vendor_jgroups_ufc_get_number_of_blockings Number of times flow control blocks sender
+vendor_jgroups_ufc_get_number_of_blockings{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_local_container_stats_memory_used gauge
+# HELP vendor_local_container_stats_memory_used The amount of memory used by the local JVM in bytes
+vendor_local_container_stats_memory_used{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.34631824E8
+# TYPE vendor_jgroups_unicast3_get_xmit_table_num_moves gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_num_moves Number of moves in all (receive and send) windows
+vendor_jgroups_unicast3_get_xmit_table_num_moves{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE netty_allocator_pooled_arenas gauge
+# HELP netty_allocator_pooled_arenas  
+netty_allocator_pooled_arenas{allocator_type="PooledByteBufAllocator",memory_type="heap",name="pooled"} 32.0
+netty_allocator_pooled_arenas{allocator_type="PooledByteBufAllocator",memory_type="heap",name="vertx-pooled"} 32.0
+netty_allocator_pooled_arenas{allocator_type="PooledByteBufAllocator",memory_type="direct",name="pooled"} 32.0
+netty_allocator_pooled_arenas{allocator_type="PooledByteBufAllocator",memory_type="direct",name="vertx-pooled"} 32.0
+# TYPE vendor_statistics_misses gauge
+# HELP vendor_statistics_misses Number of cache attribute misses
+vendor_statistics_misses{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_misses{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_misses{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_misses{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_misses{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 124.0
+vendor_statistics_misses{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 741.0
+vendor_statistics_misses{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_misses{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_misses{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 811.0
+# TYPE jvm_memory_max_bytes gauge
+# HELP jvm_memory_max_bytes The maximum amount of memory in bytes that can be used for memory management
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 1.22023936E8
+jvm_memory_max_bytes{area="heap",id="G1 Survivor Space"} -1.0
+jvm_memory_max_bytes{area="heap",id="G1 Old Gen"} 5.712642048E9
+jvm_memory_max_bytes{area="nonheap",id="Metaspace"} 2.68435456E8
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 7606272.0
+jvm_memory_max_bytes{area="heap",id="G1 Eden Space"} -1.0
+jvm_memory_max_bytes{area="nonheap",id="Compressed Class Space"} 2.18103808E8
+jvm_memory_max_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.22028032E8
+# TYPE keycloak_credentials_password_hashing_validations counter
+# HELP keycloak_credentials_password_hashing_validations Password validations
+keycloak_credentials_password_hashing_validations_total{algorithm="argon2",hashing_strength="Argon2id-1.3[m=7168,t=5,p=1]",outcome="valid",realm="bench-argon2"} 24.0
+# TYPE netty_allocator_memory_used gauge
+# HELP netty_allocator_memory_used  
+netty_allocator_memory_used{allocator_type="UnpooledByteBufAllocator",memory_type="direct",name="vertx-unpooled"} 0.0
+netty_allocator_memory_used{allocator_type="PooledByteBufAllocator",memory_type="heap",name="pooled"} 0.0
+netty_allocator_memory_used{allocator_type="UnpooledByteBufAllocator",memory_type="direct",name="unpooled"} 31.0
+netty_allocator_memory_used{allocator_type="PooledByteBufAllocator",memory_type="heap",name="vertx-pooled"} 0.0
+netty_allocator_memory_used{allocator_type="PooledByteBufAllocator",memory_type="direct",name="pooled"} 2293760.0
+netty_allocator_memory_used{allocator_type="UnpooledByteBufAllocator",memory_type="heap",name="unpooled"} 8064.0
+netty_allocator_memory_used{allocator_type="UnpooledByteBufAllocator",memory_type="heap",name="vertx-unpooled"} 0.0
+netty_allocator_memory_used{allocator_type="PooledByteBufAllocator",memory_type="direct",name="vertx-pooled"} 131072.0
+# TYPE vendor_jgroups_tcp_get_num_bytes_sent gauge
+# HELP vendor_jgroups_tcp_get_num_bytes_sent Total number of bytes sent (unicast + multicast bytes)
+vendor_jgroups_tcp_get_num_bytes_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 233318.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_num_compactions gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_num_compactions Number of retransmit table compactions
+vendor_jgroups_nakack2_get_xmit_table_num_compactions{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_average_write_time_nanos gauge
+# HELP vendor_statistics_average_write_time_nanos Average number of nanoseconds for a write operation in the cache
+vendor_statistics_average_write_time_nanos{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1432117.0
+vendor_statistics_average_write_time_nanos{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2681982.0
+vendor_statistics_average_write_time_nanos{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1396089.0
+vendor_statistics_average_write_time_nanos{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 26697.0
+vendor_statistics_average_write_time_nanos{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2475258.0
+vendor_statistics_average_write_time_nanos{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70399.0
+vendor_statistics_average_write_time_nanos{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 35203.0
+vendor_statistics_average_write_time_nanos{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_write_time_nanos{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1642091.0
+vendor_statistics_average_write_time_nanos{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 44062.0
+# TYPE vendor_statistics_remove_misses gauge
+# HELP vendor_statistics_remove_misses Number of cache removals where keys were not found
+vendor_statistics_remove_misses{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_remove_misses{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_misses{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 456.0
+# TYPE jvm_classes_loaded_classes gauge
+# HELP jvm_classes_loaded_classes The number of classes that are currently loaded in the Java virtual machine
+jvm_classes_loaded_classes 30584.0
+# TYPE vendor_cache_container_health_free_memory_kb gauge
+# HELP vendor_cache_container_health_free_memory_kb The amount of free memory (KB) in the host
+vendor_cache_container_health_free_memory_kb{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 154419.0
+# TYPE vendor_state_transfer_manager_inflight_transactional_segment_count gauge
+# HELP vendor_state_transfer_manager_inflight_transactional_segment_count The number of in-flight transactional segments the local node requested from other nodes
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_transactional_segment_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE jvm_threads_started_threads counter
+# HELP jvm_threads_started_threads The total number of application threads started in the JVM
+jvm_threads_started_threads_total 61.0
+# TYPE vendor_jgroups_stats_timed_out_requests counter
+# HELP vendor_jgroups_stats_timed_out_requests Number of timed out requests to 5168eebc2684-12583
+vendor_jgroups_stats_timed_out_requests_total{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)",target_node="5168eebc2684-12583"} 0.0
+# TYPE vendor_cache_container_stats_off_heap_memory_used gauge
+# HELP vendor_cache_container_stats_off_heap_memory_used Amount in bytes of off-heap memory used by this cache container
+vendor_cache_container_stats_off_heap_memory_used{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_stable_get_num_votes gauge
+# HELP vendor_jgroups_stable_get_num_votes The number of votes for the current digest
+vendor_jgroups_stable_get_num_votes{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 1.0
+# TYPE vendor_jgroups_mfc_get_number_of_blockings gauge
+# HELP vendor_jgroups_mfc_get_number_of_blockings Number of times flow control blocks sender
+vendor_jgroups_mfc_get_number_of_blockings{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE agroal_awaiting_count gauge
+# HELP agroal_awaiting_count Approximate number of threads blocked, waiting to acquire a connection.
+agroal_awaiting_count{datasource="default"} 0.0
+# TYPE vendor_jgroups_merge3_get_views gauge
+# HELP vendor_jgroups_merge3_get_views Number of cached ViewIds
+vendor_jgroups_merge3_get_views{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE agroal_destroy_count counter
+# HELP agroal_destroy_count Number of destroyed connections.
+agroal_destroy_count_total{datasource="default"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_single_msgs_sent gauge
+# HELP vendor_jgroups_tcp_get_num_single_msgs_sent Number of single messages sent (by the bundler)
+vendor_jgroups_tcp_get_num_single_msgs_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 587.0
+# TYPE vendor_statistics_required_minimum_number_of_nodes gauge
+# HELP vendor_statistics_required_minimum_number_of_nodes Amount of nodes required to guarantee data consistency
+vendor_statistics_required_minimum_number_of_nodes{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_required_minimum_number_of_nodes{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_required_minimum_number_of_nodes{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_required_minimum_number_of_nodes{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_required_minimum_number_of_nodes{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_required_minimum_number_of_nodes{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+# TYPE vendor_statistics_miss_times_seconds summary
+# HELP vendor_statistics_miss_times_seconds The read misses times
+vendor_statistics_miss_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_miss_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5.6585E-5
+vendor_statistics_miss_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_miss_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.030280095
+vendor_statistics_miss_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_miss_times_seconds_sum{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.07945E-4
+vendor_statistics_miss_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_miss_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.81613E-4
+vendor_statistics_miss_times_seconds_count{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 124.0
+vendor_statistics_miss_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 8.77884E-4
+vendor_statistics_miss_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 741.0
+vendor_statistics_miss_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.010899752
+vendor_statistics_miss_times_seconds_count{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_miss_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.043739649
+vendor_statistics_miss_times_seconds_count{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 811.0
+vendor_statistics_miss_times_seconds_sum{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.001472132
+# TYPE vendor_jgroups_red_get_drop_rate gauge
+# HELP vendor_jgroups_red_get_drop_rate Percentage of all messages that were dropped
+vendor_jgroups_red_get_drop_rate{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} NaN
+# TYPE vendor_cache_container_health_number_of_nodes gauge
+# HELP vendor_cache_container_health_number_of_nodes Total nodes in the cluster
+vendor_cache_container_health_number_of_nodes{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+# TYPE cache_gets counter
+# HELP cache_gets The number of times cache lookup methods have returned a cached (hit) or uncached (newly loaded) value (miss).
+cache_gets_total{cache="lookup",result="hit"} 0.0
+cache_gets_total{cache="oidc-req-param-max-length",result="miss"} 12.0
+cache_gets_total{cache="oidc-token-param-max-length",result="miss"} 0.0
+cache_gets_total{cache="oidc-req-param-max-length",result="hit"} 343.0
+cache_gets_total{cache="userAgent",result="miss"} 1.0
+cache_gets_total{cache="userAgent",result="hit"} 74.0
+cache_gets_total{cache="oidc-token-param-max-length",result="hit"} 0.0
+cache_gets_total{cache="lookup",result="miss"} 0.0
+# TYPE vendor_jgroups_tcp_get_thread_pool_size_active gauge
+# HELP vendor_jgroups_tcp_get_thread_pool_size_active Current number of active threads in the thread pool
+vendor_jgroups_tcp_get_thread_pool_size_active{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE jvm_threads_daemon_threads gauge
+# HELP jvm_threads_daemon_threads The current number of live daemon threads
+jvm_threads_daemon_threads 33.0
+# TYPE netty_allocator_pooled_threadlocal_caches gauge
+# HELP netty_allocator_pooled_threadlocal_caches  
+netty_allocator_pooled_threadlocal_caches{allocator_type="PooledByteBufAllocator",name="vertx-pooled"} 2.0
+netty_allocator_pooled_threadlocal_caches{allocator_type="PooledByteBufAllocator",name="pooled"} 18.0
+# TYPE jvm_gc_memory_allocated_bytes counter
+# HELP jvm_gc_memory_allocated_bytes Incremented for an increase in the size of the (young) heap memory pool after one GC to before the next
+jvm_gc_memory_allocated_bytes_total 3.8797312E9
+# TYPE system_load_average_1m gauge
+# HELP system_load_average_1m The sum of the number of runnable entities queued to available processors and the number of runnable entities running on the available processors averaged over a period of time
+system_load_average_1m 1.63
+# TYPE http_server_errors counter
+# HELP http_server_errors  
+http_server_errors_total{class="java.net.SocketException",server_port="8080"} 71.0
+# TYPE vendor_jgroups_stats_async_requests counter
+# HELP vendor_jgroups_stats_async_requests Number of asynchronous requests to 5168eebc2684-12583
+vendor_jgroups_stats_async_requests_total{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)",target_node="5168eebc2684-12583"} 193.0
+# TYPE jvm_memory_used_bytes gauge
+# HELP jvm_memory_used_bytes The amount of used memory
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 5.1368448E7
+jvm_memory_used_bytes{area="heap",id="G1 Survivor Space"} 1.3455456E7
+jvm_memory_used_bytes{area="heap",id="G1 Old Gen"} 8.3452616E7
+jvm_memory_used_bytes{area="nonheap",id="Metaspace"} 1.70682304E8
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 4196608.0
+jvm_memory_used_bytes{area="heap",id="G1 Eden Space"} 3.3554432E7
+jvm_memory_used_bytes{area="nonheap",id="Compressed Class Space"} 2.1616928E7
+jvm_memory_used_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.774208E7
+# TYPE vendor_statistics_store_primary_owner counter
+# HELP vendor_statistics_store_primary_owner The number of single key stores when this node is the primary owner
+vendor_statistics_store_primary_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 11.0
+vendor_statistics_store_primary_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_primary_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_primary_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_primary_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 3.0
+vendor_statistics_store_primary_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_store_primary_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_rpc_manager_cross_site_replication_times_seconds summary
+# HELP vendor_rpc_manager_cross_site_replication_times_seconds Cross Site Replication Times
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_cross_site_replication_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_rpc_manager_number_xsite_requests gauge
+# HELP vendor_rpc_manager_number_xsite_requests Returns the number of sync cross-site requests
+vendor_rpc_manager_number_xsite_requests{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_rpc_manager_number_xsite_requests{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_msgs_sent gauge
+# HELP vendor_jgroups_tcp_get_num_msgs_sent Number of messages sent (mcasts and ucasts sent)
+vendor_jgroups_tcp_get_num_msgs_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 630.0
+# TYPE jvm_gc_concurrent_phase_time_seconds summary
+# HELP jvm_gc_concurrent_phase_time_seconds Time spent in concurrent phase
+jvm_gc_concurrent_phase_time_seconds_count{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 4.0
+jvm_gc_concurrent_phase_time_seconds_sum{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 0.019
+# TYPE jvm_gc_concurrent_phase_time_seconds_max gauge
+# HELP jvm_gc_concurrent_phase_time_seconds_max Time spent in concurrent phase
+jvm_gc_concurrent_phase_time_seconds_max{action="end of concurrent GC pause",cause="No GC",gc="G1 Concurrent GC"} 0.013
+# TYPE vendor_jgroups_tcp_get_different_cluster_messages gauge
+# HELP vendor_jgroups_tcp_get_different_cluster_messages Number of messages from members in a different cluster
+vendor_jgroups_tcp_get_different_cluster_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_timer_tasks gauge
+# HELP vendor_jgroups_tcp_get_num_timer_tasks Number of timer tasks queued up for execution
+vendor_jgroups_tcp_get_num_timer_tasks{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 12.0
+# TYPE vendor_rpc_manager_maximum_xsite_replication_time gauge
+# HELP vendor_rpc_manager_maximum_xsite_replication_time Returns the maximum replication time, in milliseconds, for a cross-site replication request
+vendor_rpc_manager_maximum_xsite_replication_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_maximum_xsite_replication_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+# TYPE vendor_jgroups_mfc_get_average_time_blocked gauge
+# HELP vendor_jgroups_mfc_get_average_time_blocked Average time blocked (in ns) in flow control when trying to send a message
+vendor_jgroups_mfc_get_average_time_blocked{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_timer_threads gauge
+# HELP vendor_jgroups_tcp_get_timer_threads Number of threads currently in the pool
+vendor_jgroups_tcp_get_timer_threads{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_nakack2_get_num_messages_received gauge
+# HELP vendor_jgroups_nakack2_get_num_messages_received Number of messages received
+vendor_jgroups_nakack2_get_num_messages_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE jvm_classes_loaded_count_classes counter
+# HELP jvm_classes_loaded_count_classes The number of classes loaded in the Java virtual machine
+jvm_classes_loaded_count_classes_total 30594.0
+# TYPE vendor_jgroups_fd_sock2_get_num_suspected_members gauge
+# HELP vendor_jgroups_fd_sock2_get_num_suspected_members The number of currently suspected members
+vendor_jgroups_fd_sock2_get_num_suspected_members{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE system_cpu_count gauge
+# HELP system_cpu_count The number of processors available to the Java virtual machine
+system_cpu_count 16.0
+# TYPE worker_pool_ratio gauge
+# HELP worker_pool_ratio Pool usage ratio
+worker_pool_ratio{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_ratio{pool_name="vert.x-worker-thread",pool_type="worker"} 0.015625
+# TYPE jvm_info counter
+# HELP jvm_info JVM version info
+jvm_info_total{runtime="OpenJDK Runtime Environment",vendor="Red Hat, Inc.",version="21.0.13.1+2-LTS"} 1.0
+# TYPE vendor_jgroups_frag4_get_number_of_sent_fragments gauge
+# HELP vendor_jgroups_frag4_get_number_of_sent_fragments Number of sent fragments
+vendor_jgroups_frag4_get_number_of_sent_fragments{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE jvm_memory_committed_bytes gauge
+# HELP jvm_memory_committed_bytes The amount of memory in bytes that is committed for the Java virtual machine to use
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'profiled nmethods'"} 5.1380224E7
+jvm_memory_committed_bytes{area="heap",id="G1 Survivor Space"} 1.6777216E7
+jvm_memory_committed_bytes{area="heap",id="G1 Old Gen"} 1.048576E8
+jvm_memory_committed_bytes{area="nonheap",id="Metaspace"} 1.72163072E8
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-nmethods'"} 4325376.0
+jvm_memory_committed_bytes{area="heap",id="G1 Eden Space"} 1.71966464E8
+jvm_memory_committed_bytes{area="nonheap",id="Compressed Class Space"} 2.2347776E7
+jvm_memory_committed_bytes{area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 1.7760256E7
+# TYPE vendor_jgroups_unicast3_get_num_connections gauge
+# HELP vendor_jgroups_unicast3_get_num_connections Returns the total number of outgoing (send) and incoming (receive) connections
+vendor_jgroups_unicast3_get_num_connections{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 2.0
+# TYPE vendor_statistics_average_read_time gauge
+# HELP vendor_statistics_average_read_time Average number of milliseconds for a read operation on the cache
+vendor_statistics_average_read_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE system_cpu_usage gauge
+# HELP system_cpu_usage The \"recent cpu usage\" of the system the application is running in
+system_cpu_usage 0.044726430047091585
+# TYPE worker_pool_usage_seconds summary
+# HELP worker_pool_usage_seconds Time spent using resources from the pool
+worker_pool_usage_seconds_count{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_usage_seconds_sum{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_usage_seconds_count{pool_name="vert.x-worker-thread",pool_type="worker"} 127.0
+worker_pool_usage_seconds_sum{pool_name="vert.x-worker-thread",pool_type="worker"} 0.059153798
+# TYPE worker_pool_usage_seconds_max gauge
+# HELP worker_pool_usage_seconds_max Time spent using resources from the pool
+worker_pool_usage_seconds_max{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_usage_seconds_max{pool_name="vert.x-worker-thread",pool_type="worker"} 0.046422807
+# TYPE agroal_invalid_count counter
+# HELP agroal_invalid_count Number of connections removed from the pool for being invalid.
+agroal_invalid_count_total{datasource="default"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_batches_received gauge
+# HELP vendor_jgroups_tcp_get_num_batches_received Number of batches received (by the transport)
+vendor_jgroups_tcp_get_num_batches_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 23.0
+# TYPE vendor_jgroups_tcp_get_num_ucast_msgs_received gauge
+# HELP vendor_jgroups_tcp_get_num_ucast_msgs_received 
+vendor_jgroups_tcp_get_num_ucast_msgs_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 619.0
+# TYPE vendor_transactions_commits gauge
+# HELP vendor_transactions_commits Number of transaction commits performed since last reset
+vendor_transactions_commits{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commits{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commits{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_configuration_eviction_size gauge
+# HELP vendor_configuration_eviction_size Gets the eviction size for the cache
+vendor_configuration_eviction_size{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_configuration_eviction_size{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 10000.0
+vendor_configuration_eviction_size{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 10000.0
+vendor_configuration_eviction_size{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 10000.0
+vendor_configuration_eviction_size{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_configuration_eviction_size{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_configuration_eviction_size{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 20000.0
+vendor_configuration_eviction_size{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 20000.0
+vendor_configuration_eviction_size{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 20000.0
+vendor_configuration_eviction_size{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 10000.0
+# TYPE vendor_rpc_manager_average_xsite_replication_time gauge
+# HELP vendor_rpc_manager_average_xsite_replication_time Returns the average replication time, in milliseconds, for a cross-site replication request
+vendor_rpc_manager_average_xsite_replication_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_average_xsite_replication_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+# TYPE cache_loads_seconds_max gauge
+# HELP cache_loads_seconds_max The number of times cache lookup methods have successfully loaded a new value or failed to load a new value, either because no value was found or an exception was thrown while loading
+cache_loads_seconds_max{cache="lookup",result="success"} 0.0
+cache_loads_seconds_max{cache="lookup",result="failure"} 0.0
+cache_loads_seconds_max{cache="oidc-req-param-max-length",result="success"} 0.0
+cache_loads_seconds_max{cache="oidc-token-param-max-length",result="failure"} 0.0
+cache_loads_seconds_max{cache="oidc-req-param-max-length",result="failure"} 0.0
+cache_loads_seconds_max{cache="oidc-token-param-max-length",result="success"} 0.0
+cache_loads_seconds_max{cache="userAgent",result="success"} 0.003252605
+cache_loads_seconds_max{cache="userAgent",result="failure"} 0.0
+# TYPE cache_loads_seconds summary
+# HELP cache_loads_seconds The number of times cache lookup methods have successfully loaded a new value or failed to load a new value, either because no value was found or an exception was thrown while loading
+cache_loads_seconds_count{cache="lookup",result="success"} 0.0
+cache_loads_seconds_sum{cache="lookup",result="success"} 0.0
+cache_loads_seconds_count{cache="lookup",result="failure"} 0.0
+cache_loads_seconds_sum{cache="lookup",result="failure"} 0.0
+cache_loads_seconds_count{cache="oidc-req-param-max-length",result="success"} 0.0
+cache_loads_seconds_sum{cache="oidc-req-param-max-length",result="success"} 0.0
+cache_loads_seconds_count{cache="oidc-token-param-max-length",result="failure"} 0.0
+cache_loads_seconds_sum{cache="oidc-token-param-max-length",result="failure"} 0.0
+cache_loads_seconds_count{cache="oidc-req-param-max-length",result="failure"} 0.0
+cache_loads_seconds_sum{cache="oidc-req-param-max-length",result="failure"} 0.0
+cache_loads_seconds_count{cache="oidc-token-param-max-length",result="success"} 0.0
+cache_loads_seconds_sum{cache="oidc-token-param-max-length",result="success"} 0.0
+cache_loads_seconds_count{cache="userAgent",result="success"} 1.0
+cache_loads_seconds_sum{cache="userAgent",result="success"} 0.003252605
+cache_loads_seconds_count{cache="userAgent",result="failure"} 0.0
+cache_loads_seconds_sum{cache="userAgent",result="failure"} 0.0
+# TYPE vendor_state_transfer_manager_inflight_segment_transfer_count gauge
+# HELP vendor_state_transfer_manager_inflight_segment_transfer_count The number of in-flight segments the local node requested from other nodes
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_state_transfer_manager_inflight_segment_transfer_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_transactions_commit_times_seconds summary
+# HELP vendor_transactions_commit_times_seconds The commit command times
+vendor_transactions_commit_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commit_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commit_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commit_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commit_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_transactions_commit_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_statistics_evictions gauge
+# HELP vendor_statistics_evictions Number of cache eviction operations
+vendor_statistics_evictions{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_evictions{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_mcasts_sent gauge
+# HELP vendor_jgroups_tcp_get_num_mcasts_sent Number of multicast messages sent
+vendor_jgroups_tcp_get_num_mcasts_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 71.0
+# TYPE vendor_jgroups_mfc_get_number_of_credit_responses_received gauge
+# HELP vendor_jgroups_mfc_get_number_of_credit_responses_received 
+vendor_jgroups_mfc_get_number_of_credit_responses_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_ucast_bytes_received gauge
+# HELP vendor_jgroups_tcp_get_num_ucast_bytes_received Number of unicast bytes received
+vendor_jgroups_tcp_get_num_ucast_bytes_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 120595.0
+# TYPE agroal_creation_count counter
+# HELP agroal_creation_count Number of created connections.
+agroal_creation_count_total{datasource="default"} 4.0
+# TYPE vendor_jgroups_tcp_get_largest_size gauge
+# HELP vendor_jgroups_tcp_get_largest_size Largest number of threads in the thread pool
+vendor_jgroups_tcp_get_largest_size{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE netty_allocator_memory_pinned gauge
+# HELP netty_allocator_memory_pinned  
+netty_allocator_memory_pinned{allocator_type="PooledByteBufAllocator",memory_type="heap",name="pooled"} 0.0
+netty_allocator_memory_pinned{allocator_type="PooledByteBufAllocator",memory_type="heap",name="vertx-pooled"} 0.0
+netty_allocator_memory_pinned{allocator_type="PooledByteBufAllocator",memory_type="direct",name="pooled"} 0.0
+netty_allocator_memory_pinned{allocator_type="PooledByteBufAllocator",memory_type="direct",name="vertx-pooled"} 0.0
+# TYPE vendor_jgroups_ufc_get_number_of_credit_requests_sent gauge
+# HELP vendor_jgroups_ufc_get_number_of_credit_requests_sent 
+vendor_jgroups_ufc_get_number_of_credit_requests_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_stable_get_stability_sent gauge
+# HELP vendor_jgroups_stable_get_stability_sent 
+vendor_jgroups_stable_get_stability_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 24.0
+# TYPE vendor_statistics_approximate_entries_in_memory gauge
+# HELP vendor_statistics_approximate_entries_in_memory Approximate number of entries currently in memory, including expired entries
+vendor_statistics_approximate_entries_in_memory{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_approximate_entries_in_memory{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries_in_memory{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries_in_memory{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_approximate_entries_in_memory{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_approximate_entries_in_memory{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 466.0
+vendor_statistics_approximate_entries_in_memory{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_approximate_entries_in_memory{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_approximate_entries_in_memory{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE agroal_blocking_time_total_milliseconds gauge
+# HELP agroal_blocking_time_total_milliseconds Total time applications waited to acquire a connection.
+agroal_blocking_time_total_milliseconds{datasource="default"} 162.0
+# TYPE vendor_jgroups_tcp_get_different_version_messages gauge
+# HELP vendor_jgroups_tcp_get_different_version_messages Number of messages from members with a different JGroups version
+vendor_jgroups_tcp_get_different_version_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_cache_container_health_total_memory_kb gauge
+# HELP vendor_cache_container_health_total_memory_kb The amount of total memory (KB) in the host
+vendor_cache_container_health_total_memory_kb{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 286720.0
+# TYPE vendor_jgroups_mfc_get_number_of_credit_responses_sent gauge
+# HELP vendor_jgroups_mfc_get_number_of_credit_responses_sent 
+vendor_jgroups_mfc_get_number_of_credit_responses_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_fd_sock2_get_actual_bind_port gauge
+# HELP vendor_jgroups_fd_sock2_get_actual_bind_port Actual port the server is listening on
+vendor_jgroups_fd_sock2_get_actual_bind_port{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 57800.0
+# TYPE vendor_jgroups_tcp_get_num_batches_sent gauge
+# HELP vendor_jgroups_tcp_get_num_batches_sent Number of batches sent (by the bundler)
+vendor_jgroups_tcp_get_num_batches_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 19.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_capacity gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_capacity Capacity of the retransmit buffer. Computed as xmit_table_num_rows * xmit_table_msgs_per_row
+vendor_jgroups_nakack2_get_xmit_table_capacity{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 51200.0
+# TYPE vendor_jgroups_tcp_get_num_mcast_msgs_received gauge
+# HELP vendor_jgroups_tcp_get_num_mcast_msgs_received 
+vendor_jgroups_tcp_get_num_mcast_msgs_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 14.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_undelivered_msgs gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_undelivered_msgs Total number of undelivered messages in all retransmit buffers
+vendor_jgroups_nakack2_get_xmit_table_undelivered_msgs{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_hit_ratio gauge
+# HELP vendor_statistics_hit_ratio Percentage hit/(hit+miss) ratio for the cache
+vendor_statistics_hit_ratio{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.9655172413793104
+vendor_statistics_hit_ratio{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_hit_ratio{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.5384615384615384
+vendor_statistics_hit_ratio{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.26
+vendor_statistics_hit_ratio{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.44642857142857145
+vendor_statistics_hit_ratio{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.881949976103234
+vendor_statistics_hit_ratio{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_ratio{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.5384615384615384
+vendor_statistics_hit_ratio{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.8682800064966705
+# TYPE vendor_jgroups_stats_sync_requests_seconds summary
+# HELP vendor_jgroups_stats_sync_requests_seconds Number of synchronous requests to 5168eebc2684-12583
+vendor_jgroups_stats_sync_requests_seconds_count{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)",target_node="5168eebc2684-12583"} 161.0
+vendor_jgroups_stats_sync_requests_seconds_sum{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)",target_node="5168eebc2684-12583"} 0.277740197
+# TYPE vendor_jgroups_tcp_get_num_mcast_bytes_received gauge
+# HELP vendor_jgroups_tcp_get_num_mcast_bytes_received Number of multicast bytes received
+vendor_jgroups_tcp_get_num_mcast_bytes_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_rpc_manager_minimum_xsite_replication_time gauge
+# HELP vendor_rpc_manager_minimum_xsite_replication_time Returns the minimum replication time, in milliseconds, for a cross-site replication request
+vendor_rpc_manager_minimum_xsite_replication_time{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+vendor_rpc_manager_minimum_xsite_replication_time{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} -1.0
+# TYPE vendor_jgroups_unicast3_get_num_messages_received gauge
+# HELP vendor_jgroups_unicast3_get_num_messages_received 
+vendor_jgroups_unicast3_get_num_messages_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 534.0
+# TYPE vendor_jgroups_tcp_get_num_msgs_received gauge
+# HELP vendor_jgroups_tcp_get_num_msgs_received Number of messages received (mcasts and ucasts received)
+vendor_jgroups_tcp_get_num_msgs_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 633.0
+# TYPE vendor_statistics_remove_hit_primary_owner counter
+# HELP vendor_statistics_remove_hit_primary_owner The number of single key remove hits when this node is the primary owner
+vendor_statistics_remove_hit_primary_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 11.0
+vendor_statistics_remove_hit_primary_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_primary_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_primary_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_primary_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.0
+vendor_statistics_remove_hit_primary_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_hit_primary_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_statistics_time_since_start gauge
+# HELP vendor_statistics_time_since_start Number of seconds since cache started
+vendor_statistics_time_since_start{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 144.0
+vendor_statistics_time_since_start{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 144.0
+vendor_statistics_time_since_start{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_start{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_start{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_start{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+vendor_statistics_time_since_start{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 143.0
+vendor_statistics_time_since_start{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2081.0
+# TYPE vendor_jgroups_unicast3_get_timestamper gauge
+# HELP vendor_jgroups_unicast3_get_timestamper Next seqno issued by the timestamper
+vendor_jgroups_unicast3_get_timestamper{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 58.0
+# TYPE agroal_acquire_count counter
+# HELP agroal_acquire_count Number of times an acquire operation succeeded.
+agroal_acquire_count_total{datasource="default"} 360.0
+# TYPE vendor_jgroups_red_get_dropped_messages gauge
+# HELP vendor_jgroups_red_get_dropped_messages 
+vendor_jgroups_red_get_dropped_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE worker_pool_active gauge
+# HELP worker_pool_active The number of resources from the pool currently used
+worker_pool_active{pool_name="vert.x-internal-blocking",pool_type="worker"} 0.0
+worker_pool_active{pool_name="vert.x-worker-thread",pool_type="worker"} 1.0
+# TYPE vendor_number_of_cache_configurations gauge
+# HELP vendor_number_of_cache_configurations The total number of defined cache configurations.
+vendor_number_of_cache_configurations{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 15.0
+# TYPE vendor_jgroups_tcp_get_num_bytes_received gauge
+# HELP vendor_jgroups_tcp_get_num_bytes_received Total number of bytes received (unicast + multicast)
+vendor_jgroups_tcp_get_num_bytes_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 120595.0
+# TYPE vendor_jgroups_unicast3_get_xmit_table_deliverable_messages gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_deliverable_messages Total number of deliverable messages in all receive windows
+vendor_jgroups_unicast3_get_xmit_table_deliverable_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_ufc_get_number_of_credit_responses_sent gauge
+# HELP vendor_jgroups_ufc_get_number_of_credit_responses_sent 
+vendor_jgroups_ufc_get_number_of_credit_responses_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_unicast3_get_num_unacked_messages gauge
+# HELP vendor_jgroups_unicast3_get_num_unacked_messages 
+vendor_jgroups_unicast3_get_num_unacked_messages{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_average_read_time_nanos gauge
+# HELP vendor_statistics_average_read_time_nanos Average number of nanoseconds for a read operation on the cache
+vendor_statistics_average_read_time_nanos{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 16081.0
+vendor_statistics_average_read_time_nanos{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 39466.0
+vendor_statistics_average_read_time_nanos{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 700678.0
+vendor_statistics_average_read_time_nanos{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2605.0
+vendor_statistics_average_read_time_nanos{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 281613.0
+vendor_statistics_average_read_time_nanos{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 8460.0
+vendor_statistics_average_read_time_nanos{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 4554.0
+vendor_statistics_average_read_time_nanos{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_average_read_time_nanos{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 980037.0
+vendor_statistics_average_read_time_nanos{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 775.0
+# TYPE netty_allocator_pooled_chunk_size gauge
+# HELP netty_allocator_pooled_chunk_size  
+netty_allocator_pooled_chunk_size{allocator_type="PooledByteBufAllocator",name="vertx-pooled"} 65536.0
+netty_allocator_pooled_chunk_size{allocator_type="PooledByteBufAllocator",name="pooled"} 65536.0
+# TYPE vendor_jgroups_gms_get_view_handler_size gauge
+# HELP vendor_jgroups_gms_get_view_handler_size 
+vendor_jgroups_gms_get_view_handler_size{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_stats_bytes_sent counter
+# HELP vendor_jgroups_stats_bytes_sent Bytes sent to 5168eebc2684-12583
+vendor_jgroups_stats_bytes_sent_total{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)",target_node="5168eebc2684-12583"} 245902.0
+# TYPE vendor_jgroups_merge3_get_num_merge_events gauge
+# HELP vendor_jgroups_merge3_get_num_merge_events Number of times a MERGE event was sent up the stack
+vendor_jgroups_merge3_get_num_merge_events{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_hit_non_owner counter
+# HELP vendor_statistics_hit_non_owner The number of single key read hits when this node is not an owner
+vendor_statistics_hit_non_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_non_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+vendor_statistics_hit_non_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_non_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_non_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_non_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_non_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_num_moves gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_num_moves Number of retransmit table moves
+vendor_jgroups_nakack2_get_xmit_table_num_moves{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_remove_miss_non_owner counter
+# HELP vendor_statistics_remove_miss_non_owner The number of single key remove misses when this node is not an owner
+vendor_statistics_remove_miss_non_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_non_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE agroal_creation_time_total_milliseconds gauge
+# HELP agroal_creation_time_total_milliseconds Total time waiting for connections to be created.
+agroal_creation_time_total_milliseconds{datasource="default"} 136.0
+# TYPE http_server_active_connections gauge
+# HELP http_server_active_connections Number of opened connections to the HTTP Server
+http_server_active_connections{server_port="8080"} 8.0
+http_server_active_connections{server_port="9000"} 1.0
+# TYPE vendor_jgroups_tcp_get_open_connections gauge
+# HELP vendor_jgroups_tcp_get_open_connections The number of connections
+vendor_jgroups_tcp_get_open_connections{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 1.0
+# TYPE vendor_jgroups_frag4_get_number_of_received_fragments gauge
+# HELP vendor_jgroups_frag4_get_number_of_received_fragments Number of received fragments
+vendor_jgroups_frag4_get_number_of_received_fragments{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_unicast3_get_age_out_cache_size gauge
+# HELP vendor_jgroups_unicast3_get_age_out_cache_size 
+vendor_jgroups_unicast3_get_age_out_cache_size{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE netty_allocator_pooled_cache_size gauge
+# HELP netty_allocator_pooled_cache_size  
+netty_allocator_pooled_cache_size{allocator_type="PooledByteBufAllocator",cache_type="small",name="pooled"} 256.0
+netty_allocator_pooled_cache_size{allocator_type="PooledByteBufAllocator",cache_type="normal",name="vertx-pooled"} 64.0
+netty_allocator_pooled_cache_size{allocator_type="PooledByteBufAllocator",cache_type="normal",name="pooled"} 64.0
+netty_allocator_pooled_cache_size{allocator_type="PooledByteBufAllocator",cache_type="small",name="vertx-pooled"} 256.0
+# TYPE netty_eventexecutor_workers gauge
+# HELP netty_eventexecutor_workers Number of event executor workers
+netty_eventexecutor_workers{executor="acceptor"} 1.0
+netty_eventexecutor_workers{executor="eventLoop"} 16.0
+# TYPE jvm_threads_peak_threads gauge
+# HELP jvm_threads_peak_threads The peak live thread count since the Java virtual machine started or peak was reset
+jvm_threads_peak_threads 53.0
+# TYPE jvm_buffer_count_buffers gauge
+# HELP jvm_buffer_count_buffers An estimate of the number of buffers in the pool
+jvm_buffer_count_buffers{id="mapped - 'non-volatile memory'"} 0.0
+jvm_buffer_count_buffers{id="mapped"} 0.0
+jvm_buffer_count_buffers{id="direct"} 58.0
+# TYPE vendor_jgroups_nakack2_get_xmit_table_num_resizes gauge
+# HELP vendor_jgroups_nakack2_get_xmit_table_num_resizes Number of retransmit table resizes
+vendor_jgroups_nakack2_get_xmit_table_num_resizes{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_hit_times_seconds summary
+# HELP vendor_statistics_hit_times_seconds The read hits times
+vendor_statistics_hit_times_seconds_count{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hit_times_seconds_sum{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 4.09782E-4
+vendor_statistics_hit_times_seconds_count{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_hit_times_seconds_sum{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 9.47193E-4
+vendor_statistics_hit_times_seconds_count{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hit_times_seconds_sum{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.006155162
+vendor_statistics_hit_times_seconds_count{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 26.0
+vendor_statistics_hit_times_seconds_sum{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.52599E-4
+vendor_statistics_hit_times_seconds_count{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 100.0
+vendor_statistics_hit_times_seconds_sum{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.001017281
+vendor_statistics_hit_times_seconds_count{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5536.0
+vendor_statistics_hit_times_seconds_sum{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.017686375
+vendor_statistics_hit_times_seconds_count{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_sum{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_times_seconds_count{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 28.0
+vendor_statistics_hit_times_seconds_sum{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.007222313
+vendor_statistics_hit_times_seconds_count{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 5346.0
+vendor_statistics_hit_times_seconds_sum{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.00330553
+# TYPE vendor_jgroups_tcp_get_num_mcasts_received gauge
+# HELP vendor_jgroups_tcp_get_num_mcasts_received Total number of multicast messages received
+vendor_jgroups_tcp_get_num_mcasts_received{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 14.0
+# TYPE jvm_gc_pause_seconds summary
+# HELP jvm_gc_pause_seconds Time spent in GC pause
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation"} 1.0
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation"} 0.007
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 11.0
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 0.059
+jvm_gc_pause_seconds_count{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 1.0
+jvm_gc_pause_seconds_sum{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 0.011
+# TYPE jvm_gc_pause_seconds_max gauge
+# HELP jvm_gc_pause_seconds_max Time spent in GC pause
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="Metadata GC Threshold",gc="G1 Young Generation"} 0.007
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="G1 Evacuation Pause",gc="G1 Young Generation"} 0.016
+jvm_gc_pause_seconds_max{action="end of minor GC",cause="CodeCache GC Threshold",gc="G1 Young Generation"} 0.011
+# TYPE worker_pool_idle gauge
+# HELP worker_pool_idle The number of resources from the pool currently idle
+worker_pool_idle{pool_name="vert.x-internal-blocking",pool_type="worker"} 20.0
+worker_pool_idle{pool_name="vert.x-worker-thread",pool_type="worker"} 63.0
+# TYPE vendor_cache_container_stats_required_minimum_number_of_nodes gauge
+# HELP vendor_cache_container_stats_required_minimum_number_of_nodes Required minimum number of nodes to hold current cache data
+vendor_cache_container_stats_required_minimum_number_of_nodes{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 2.0
+# TYPE vendor_jgroups_tcp_get_thread_pool_size gauge
+# HELP vendor_jgroups_tcp_get_thread_pool_size Current number of threads in the thread pool
+vendor_jgroups_tcp_get_thread_pool_size{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_jgroups_tcp_get_num_mcast_msgs_sent gauge
+# HELP vendor_jgroups_tcp_get_num_mcast_msgs_sent 
+vendor_jgroups_tcp_get_num_mcast_msgs_sent{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 71.0
+# TYPE vendor_statistics_current_number_of_entries_in_memory gauge
+# HELP vendor_statistics_current_number_of_entries_in_memory Number of entries currently in-memory excluding expired entries
+vendor_statistics_current_number_of_entries_in_memory{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_current_number_of_entries_in_memory{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_current_number_of_entries_in_memory{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_current_number_of_entries_in_memory{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_current_number_of_entries_in_memory{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE vendor_jgroups_unicast3_get_xmit_table_num_resizes gauge
+# HELP vendor_jgroups_unicast3_get_xmit_table_num_resizes Number of resizes in all (receive and send) windows
+vendor_jgroups_unicast3_get_xmit_table_num_resizes{cache_manager="keycloak",cluster="ISPN",node="e1e3de6b7e4c-6867(v=16.0.15)"} 0.0
+# TYPE vendor_statistics_stores gauge
+# HELP vendor_statistics_stores Number of cache attribute put operations
+vendor_statistics_stores{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 25.0
+vendor_statistics_stores{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 27.0
+vendor_statistics_stores{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_stores{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="crl",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="users",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_stores{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 3.0
+vendor_statistics_stores{cache="keys",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="userRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 74.0
+vendor_statistics_stores{cache="realmRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 466.0
+vendor_statistics_stores{cache="authorization",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="authorizationRevisions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_stores{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_stores{cache="realms",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 70.0
+# TYPE vendor_local_container_stats_memory_available gauge
+# HELP vendor_local_container_stats_memory_available The maximum amount of free memory in bytes in local JVM
+vendor_local_container_stats_memory_available{cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 1.58969456E8
+# TYPE vendor_statistics_hit_backup_owner counter
+# HELP vendor_statistics_hit_backup_owner The number of single key read hits when this node is the backup owner
+vendor_statistics_hit_backup_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 17.0
+vendor_statistics_hit_backup_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_backup_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_backup_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_backup_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_hit_backup_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_hit_backup_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE jvm_memory_usage_after_gc gauge
+# HELP jvm_memory_usage_after_gc The percentage of long-lived heap pool used after the last GC event, in the range [0..1]
+jvm_memory_usage_after_gc{area="heap",pool="long-lived"} 0.014608409786364405
+# TYPE vendor_statistics_store_non_owner counter
+# HELP vendor_statistics_store_non_owner The number of single key stores when this node is not an owner
+vendor_statistics_store_non_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_non_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+vendor_statistics_store_non_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_non_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_non_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_non_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_store_non_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 24.0
+# TYPE vendor_statistics_miss_backup_owner counter
+# HELP vendor_statistics_miss_backup_owner The number of single key read misses when this node is the backup owner
+vendor_statistics_miss_backup_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_miss_backup_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE vendor_statistics_remove_miss_primary_owner counter
+# HELP vendor_statistics_remove_miss_primary_owner The number of single key remove misses when this node is the primary owner
+vendor_statistics_remove_miss_primary_owner_total{cache="actionTokens",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="clientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="offlineSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="offlineClientSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="work",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="authenticationSessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+vendor_statistics_remove_miss_primary_owner_total{cache="sessions",cache_manager="keycloak",node="e1e3de6b7e4c-6867"} 0.0
+# TYPE agroal_active_count gauge
+# HELP agroal_active_count Number of active connections. These connections are in use and not available to be acquired.
+agroal_active_count{datasource="default"} 0.0
+# EOF

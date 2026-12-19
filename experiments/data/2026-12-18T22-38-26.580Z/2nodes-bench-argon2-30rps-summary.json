@@ -1,0 +1,148 @@
+{
+  "label": "2nodes-bench-argon2-30rps",
+  "realm": "bench-argon2",
+  "nodes": [
+    "keycloak1",
+    "keycloak2"
+  ],
+  "targetRps": 30,
+  "duration": 60,
+  "scheduled": 1800,
+  "started": 1800,
+  "actualRps": 30,
+  "successful": 1800,
+  "completedInWindow": 1799,
+  "successfulInWindow": 1799,
+  "attemptedErrorRate": 0,
+  "offeredErrorRate": 0,
+  "notStarted": 0,
+  "drainMs": 21.46860000002198,
+  "p50Ms": 49.64290000000619,
+  "p95Ms": 63.88330000001588,
+  "p95ScheduleLagMs": 10.075933333329885,
+  "errors": {},
+  "metrics": {
+    "keycloak1": [
+      {
+        "metric": "keycloak_credentials_password_hashing_validations_total{algorithm=\"argon2\",hashing_strength=\"Argon2id-1.3[m=7168,t=5,p=1]\",outcome=\"valid\",realm=\"bench-argon2\"}",
+        "delta": 912
+      }
+    ],
+    "keycloak2": [
+      {
+        "metric": "keycloak_credentials_password_hashing_validations_total{algorithm=\"argon2\",hashing_strength=\"Argon2id-1.3[m=7168,t=5,p=1]\",outcome=\"valid\",realm=\"bench-argon2\"}",
+        "delta": 888
+      }
+    ]
+  },
+  "idle": {
+    "keycloak1": {
+      "samples": 20,
+      "meanCpuPercent": 2.3829999999999996,
+      "peakMemoryMiB": 935.8
+    },
+    "keycloak2": {
+      "samples": 20,
+      "meanCpuPercent": 1.9289999999999998,
+      "peakMemoryMiB": 905.5
+    }
+  },
+  "measured": {
+    "keycloak1": {
+      "samples": 120,
+      "meanCpuPercent": 83.89158333333332,
+      "peakMemoryMiB": 1457.152
+    },
+    "keycloak2": {
+      "samples": 120,
+      "meanCpuPercent": 83.21258333333331,
+      "peakMemoryMiB": 944.8
+    }
+  },
+  "idleCgroup": {
+    "keycloak1": {
+      "seconds": 10.107858900000021,
+      "cpuSeconds": 0.224765,
+      "meanCores": 0.022236657854414598
+    },
+    "keycloak2": {
+      "seconds": 10.1074467,
+      "cpuSeconds": 0.231286,
+      "meanCores": 0.02288273258962622
+    }
+  },
+  "measuredCgroup": {
+    "keycloak1": {
+      "seconds": 60.128761100000006,
+      "cpuSeconds": 50.614016,
+      "meanCores": 0.84176049986834
+    },
+    "keycloak2": {
+      "seconds": 60.129722100000016,
+      "cpuSeconds": 50.089218,
+      "meanCores": 0.8330192831541456
+    }
+  },
+  "boundaries": {
+    "idleBefore": {
+      "keycloak1": {
+        "timestamp": "2026-12-18T22:41:16.748Z",
+        "t": 170203.4299,
+        "usageUsec": 186279800,
+        "memoryBytes": 1126084608
+      },
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:41:16.751Z",
+        "t": 170207.0744,
+        "usageUsec": 147297002,
+        "memoryBytes": 1095204864
+      }
+    },
+    "idleAfter": {
+      "keycloak1": {
+        "timestamp": "2026-12-18T22:41:26.856Z",
+        "t": 180311.2888,
+        "usageUsec": 186504565,
+        "memoryBytes": 1126576128
+      },
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:41:26.859Z",
+        "t": 180314.5211,
+        "usageUsec": 147528288,
+        "memoryBytes": 1095229440
+      }
+    },
+    "cpuBefore": {
+      "keycloak1": {
+        "timestamp": "2026-12-18T22:41:37.002Z",
+        "t": 190458.0736,
+        "usageUsec": 196008879,
+        "memoryBytes": 1131618304
+      },
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:41:37.006Z",
+        "t": 190461.6206,
+        "usageUsec": 157284756,
+        "memoryBytes": 1098031104
+      }
+    },
+    "cpuAfter": {
+      "keycloak1": {
+        "timestamp": "2026-12-18T22:42:37.131Z",
+        "t": 250586.8347,
+        "usageUsec": 246622895,
+        "memoryBytes": 1702424576
+      },
+      "keycloak2": {
+        "timestamp": "2026-12-18T22:42:37.136Z",
+        "t": 250591.3427,
+        "usageUsec": 207373974,
+        "memoryBytes": 1132953600
+      }
+    },
+    "idleStart": 170207.0812,
+    "idleEnd": 180208.9289,
+    "measureStart": 190461.691,
+    "measureEnd": 250461.691
+  }
+}

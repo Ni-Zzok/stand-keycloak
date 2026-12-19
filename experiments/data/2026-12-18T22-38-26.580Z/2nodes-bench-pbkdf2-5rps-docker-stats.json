@@ -1,0 +1,5873 @@
+{
+  "records": [
+    {
+      "at": "2026-12-18T22:39:53.028Z",
+      "t": 86483.2303,
+      "node": "keycloak1",
+      "cpuPercent": 6.57,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "6.57%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:53.028Z",
+      "t": 86483.2451,
+      "node": "keycloak2",
+      "cpuPercent": 4.76,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.76%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:53.528Z",
+      "t": 86982.9108,
+      "node": "keycloak1",
+      "cpuPercent": 6.57,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "6.57%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:53.528Z",
+      "t": 86982.9266,
+      "node": "keycloak2",
+      "cpuPercent": 4.76,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.76%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:54.028Z",
+      "t": 87483.1737,
+      "node": "keycloak1",
+      "cpuPercent": 3.84,
+      "memoryMiB": 915.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.84%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:54.028Z",
+      "t": 87483.2019,
+      "node": "keycloak2",
+      "cpuPercent": 3.3,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.30%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:54.528Z",
+      "t": 87983.1674,
+      "node": "keycloak1",
+      "cpuPercent": 3.84,
+      "memoryMiB": 915.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.84%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:54.528Z",
+      "t": 87983.1819,
+      "node": "keycloak2",
+      "cpuPercent": 3.3,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.30%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:55.027Z",
+      "t": 88482.8406,
+      "node": "keycloak1",
+      "cpuPercent": 4.09,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.09%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:55.027Z",
+      "t": 88482.8574,
+      "node": "keycloak2",
+      "cpuPercent": 3.85,
+      "memoryMiB": 883.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.85%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:55.528Z",
+      "t": 88982.9222,
+      "node": "keycloak1",
+      "cpuPercent": 4.09,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.09%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:55.528Z",
+      "t": 88982.9367,
+      "node": "keycloak2",
+      "cpuPercent": 3.85,
+      "memoryMiB": 883.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "3.85%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:56.028Z",
+      "t": 89483.1837,
+      "node": "keycloak1",
+      "cpuPercent": 0.41,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:56.028Z",
+      "t": 89483.2082,
+      "node": "keycloak2",
+      "cpuPercent": 4.33,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:56.528Z",
+      "t": 89983.3635,
+      "node": "keycloak1",
+      "cpuPercent": 0.41,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.38MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:56.528Z",
+      "t": 89983.3779,
+      "node": "keycloak2",
+      "cpuPercent": 4.33,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:57.028Z",
+      "t": 90483.0797,
+      "node": "keycloak1",
+      "cpuPercent": 4.8,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.80%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:57.028Z",
+      "t": 90483.0953,
+      "node": "keycloak2",
+      "cpuPercent": 2.12,
+      "memoryMiB": 883.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "2.12%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:57.528Z",
+      "t": 90983.275,
+      "node": "keycloak1",
+      "cpuPercent": 4.8,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.80%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:57.528Z",
+      "t": 90983.2898,
+      "node": "keycloak2",
+      "cpuPercent": 2.12,
+      "memoryMiB": 883.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "2.12%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:58.028Z",
+      "t": 91483.2666,
+      "node": "keycloak1",
+      "cpuPercent": 0.39,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.39%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:58.028Z",
+      "t": 91483.2814,
+      "node": "keycloak2",
+      "cpuPercent": 0.6,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.60%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:58.528Z",
+      "t": 91983.0223,
+      "node": "keycloak1",
+      "cpuPercent": 0.39,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.39%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:58.528Z",
+      "t": 91983.0379,
+      "node": "keycloak2",
+      "cpuPercent": 0.6,
+      "memoryMiB": 884.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.60%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:59.028Z",
+      "t": 92483.1598,
+      "node": "keycloak1",
+      "cpuPercent": 0.59,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.59%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:59.028Z",
+      "t": 92483.1749,
+      "node": "keycloak2",
+      "cpuPercent": 4.74,
+      "memoryMiB": 884.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:59.528Z",
+      "t": 92983.0345,
+      "node": "keycloak1",
+      "cpuPercent": 0.59,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.59%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:39:59.528Z",
+      "t": 92983.0497,
+      "node": "keycloak2",
+      "cpuPercent": 4.74,
+      "memoryMiB": 884.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:00.027Z",
+      "t": 93482.6526,
+      "node": "keycloak1",
+      "cpuPercent": 4.55,
+      "memoryMiB": 914.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.55%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:00.027Z",
+      "t": 93482.6686,
+      "node": "keycloak2",
+      "cpuPercent": 0.56,
+      "memoryMiB": 884,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.56%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:00.528Z",
+      "t": 93982.8906,
+      "node": "keycloak1",
+      "cpuPercent": 4.55,
+      "memoryMiB": 914.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.55%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:00.528Z",
+      "t": 93982.9079,
+      "node": "keycloak2",
+      "cpuPercent": 0.56,
+      "memoryMiB": 884,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.56%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:01.028Z",
+      "t": 94483.1526,
+      "node": "keycloak1",
+      "cpuPercent": 0.73,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.73%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:01.028Z",
+      "t": 94483.1761,
+      "node": "keycloak2",
+      "cpuPercent": 0.37,
+      "memoryMiB": 883.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:01.527Z",
+      "t": 94982.8649,
+      "node": "keycloak1",
+      "cpuPercent": 0.73,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.73%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.27MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:01.528Z",
+      "t": 94982.8834,
+      "node": "keycloak2",
+      "cpuPercent": 0.37,
+      "memoryMiB": 883.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.67MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:02.027Z",
+      "t": 95482.6492,
+      "node": "keycloak1",
+      "cpuPercent": 0.41,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:02.027Z",
+      "t": 95482.6687,
+      "node": "keycloak2",
+      "cpuPercent": 6.95,
+      "memoryMiB": 884,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "6.95%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:02.527Z",
+      "t": 95982.6973,
+      "node": "keycloak1",
+      "cpuPercent": 0.41,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:02.527Z",
+      "t": 95982.7165,
+      "node": "keycloak2",
+      "cpuPercent": 6.95,
+      "memoryMiB": 884,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "6.95%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "884MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:03.027Z",
+      "t": 96482.7959,
+      "node": "keycloak1",
+      "cpuPercent": 4.55,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.55%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:03.027Z",
+      "t": 96482.8132,
+      "node": "keycloak2",
+      "cpuPercent": 2.91,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "2.91%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:03.527Z",
+      "t": 96982.7474,
+      "node": "keycloak1",
+      "cpuPercent": 4.55,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "4.55%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:03.527Z",
+      "t": 96982.7665,
+      "node": "keycloak2",
+      "cpuPercent": 2.91,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "2.91%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.36MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:04.028Z",
+      "t": 97482.9647,
+      "node": "keycloak1",
+      "cpuPercent": 0.35,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.35%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:04.028Z",
+      "t": 97483.0327,
+      "node": "keycloak2",
+      "cpuPercent": 0.76,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.76%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.37MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:04.528Z",
+      "t": 97982.9668,
+      "node": "keycloak1",
+      "cpuPercent": 0.35,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.35%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.28MB / 8.39MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:04.528Z",
+      "t": 97982.9845,
+      "node": "keycloak2",
+      "cpuPercent": 0.76,
+      "memoryMiB": 883.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "0.76%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.36%",
+        "MemUsage": "883.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.37MB / 5.68MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:05.028Z",
+      "t": 98482.9704,
+      "node": "keycloak1",
+      "cpuPercent": 19.33,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "19.33%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.3MB / 8.43MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:05.028Z",
+      "t": 98482.9874,
+      "node": "keycloak2",
+      "cpuPercent": 61.48,
+      "memoryMiB": 884.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "61.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.41MB / 5.73MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:05.528Z",
+      "t": 98983.398,
+      "node": "keycloak1",
+      "cpuPercent": 19.33,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "19.33%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.3MB / 8.43MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:05.528Z",
+      "t": 98983.4254,
+      "node": "keycloak2",
+      "cpuPercent": 61.48,
+      "memoryMiB": 884.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "61.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.41MB / 5.73MB",
+        "PIDs": "78"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:06.027Z",
+      "t": 99482.8048,
+      "node": "keycloak1",
+      "cpuPercent": 82.74,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "82.74%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.34MB / 8.51MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:06.027Z",
+      "t": 99482.8211,
+      "node": "keycloak2",
+      "cpuPercent": 72.74,
+      "memoryMiB": 884.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.46MB / 5.8MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:06.527Z",
+      "t": 99982.88,
+      "node": "keycloak1",
+      "cpuPercent": 82.74,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "82.74%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.34MB / 8.51MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:06.528Z",
+      "t": 99982.8941,
+      "node": "keycloak2",
+      "cpuPercent": 72.74,
+      "memoryMiB": 884.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.37%",
+        "MemUsage": "884.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.46MB / 5.8MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:07.027Z",
+      "t": 100482.707,
+      "node": "keycloak1",
+      "cpuPercent": 58.52,
+      "memoryMiB": 915.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.52%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.39MB / 8.58MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:07.027Z",
+      "t": 100482.7245,
+      "node": "keycloak2",
+      "cpuPercent": 70.32,
+      "memoryMiB": 886.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.32%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.39%",
+        "MemUsage": "886.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.5MB / 5.89MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:07.528Z",
+      "t": 100983.3436,
+      "node": "keycloak1",
+      "cpuPercent": 58.52,
+      "memoryMiB": 915.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.52%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.39MB / 8.58MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:07.528Z",
+      "t": 100983.3702,
+      "node": "keycloak2",
+      "cpuPercent": 70.32,
+      "memoryMiB": 886.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.32%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.39%",
+        "MemUsage": "886.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.5MB / 5.89MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:08.028Z",
+      "t": 101483.0453,
+      "node": "keycloak1",
+      "cpuPercent": 70.69,
+      "memoryMiB": 915.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.69%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.44MB / 8.67MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:08.028Z",
+      "t": 101483.0688,
+      "node": "keycloak2",
+      "cpuPercent": 95.96,
+      "memoryMiB": 888.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "95.96%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.42%",
+        "MemUsage": "888.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.55MB / 5.96MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:08.527Z",
+      "t": 101982.7417,
+      "node": "keycloak1",
+      "cpuPercent": 70.69,
+      "memoryMiB": 915.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.69%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.44MB / 8.67MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:08.527Z",
+      "t": 101982.7647,
+      "node": "keycloak2",
+      "cpuPercent": 95.96,
+      "memoryMiB": 888.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "95.96%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.42%",
+        "MemUsage": "888.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.55MB / 5.96MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:09.028Z",
+      "t": 102483.1983,
+      "node": "keycloak1",
+      "cpuPercent": 67.17,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.49MB / 8.74MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:09.028Z",
+      "t": 102483.2128,
+      "node": "keycloak2",
+      "cpuPercent": 72.6,
+      "memoryMiB": 889.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.60%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.43%",
+        "MemUsage": "889.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.6MB / 6.04MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:09.528Z",
+      "t": 102983.0188,
+      "node": "keycloak1",
+      "cpuPercent": 67.17,
+      "memoryMiB": 915,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "915MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.49MB / 8.74MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:09.528Z",
+      "t": 102983.036,
+      "node": "keycloak2",
+      "cpuPercent": 72.6,
+      "memoryMiB": 889.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.60%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.43%",
+        "MemUsage": "889.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.6MB / 6.04MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:10.028Z",
+      "t": 103482.9317,
+      "node": "keycloak1",
+      "cpuPercent": 66.9,
+      "memoryMiB": 915.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.90%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.54MB / 8.83MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:10.028Z",
+      "t": 103482.9476,
+      "node": "keycloak2",
+      "cpuPercent": 69.37,
+      "memoryMiB": 890.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.44%",
+        "MemUsage": "890.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.65MB / 6.11MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:10.528Z",
+      "t": 103983.106,
+      "node": "keycloak1",
+      "cpuPercent": 66.9,
+      "memoryMiB": 915.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.90%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.54MB / 8.83MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:10.528Z",
+      "t": 103983.1377,
+      "node": "keycloak2",
+      "cpuPercent": 69.37,
+      "memoryMiB": 890.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.44%",
+        "MemUsage": "890.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.65MB / 6.11MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:11.028Z",
+      "t": 104482.9713,
+      "node": "keycloak1",
+      "cpuPercent": 71.85,
+      "memoryMiB": 915.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.85%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.58MB / 8.89MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:11.028Z",
+      "t": 104482.9873,
+      "node": "keycloak2",
+      "cpuPercent": 66.14,
+      "memoryMiB": 890.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.14%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.45%",
+        "MemUsage": "890.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.69MB / 6.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:11.527Z",
+      "t": 104982.6646,
+      "node": "keycloak1",
+      "cpuPercent": 71.85,
+      "memoryMiB": 915.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.85%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.58MB / 8.89MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:11.527Z",
+      "t": 104982.6788,
+      "node": "keycloak2",
+      "cpuPercent": 66.14,
+      "memoryMiB": 890.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.14%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.45%",
+        "MemUsage": "890.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.69MB / 6.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:12.028Z",
+      "t": 105482.886,
+      "node": "keycloak1",
+      "cpuPercent": 70.82,
+      "memoryMiB": 915.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.82%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.63MB / 8.98MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:12.028Z",
+      "t": 105482.9014,
+      "node": "keycloak2",
+      "cpuPercent": 73.04,
+      "memoryMiB": 890.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.04%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.45%",
+        "MemUsage": "890.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.74MB / 6.27MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:12.528Z",
+      "t": 105983.2163,
+      "node": "keycloak1",
+      "cpuPercent": 70.82,
+      "memoryMiB": 915.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.82%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.63MB / 8.98MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:12.528Z",
+      "t": 105983.2323,
+      "node": "keycloak2",
+      "cpuPercent": 73.04,
+      "memoryMiB": 890.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.04%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.45%",
+        "MemUsage": "890.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.74MB / 6.27MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:13.028Z",
+      "t": 106483.3055,
+      "node": "keycloak1",
+      "cpuPercent": 60.66,
+      "memoryMiB": 915.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.66%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.68MB / 9.05MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:13.028Z",
+      "t": 106483.3199,
+      "node": "keycloak2",
+      "cpuPercent": 58.82,
+      "memoryMiB": 892.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.82%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.79MB / 6.36MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:13.528Z",
+      "t": 106983.0411,
+      "node": "keycloak1",
+      "cpuPercent": 60.66,
+      "memoryMiB": 915.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.66%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.68MB / 9.05MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:13.528Z",
+      "t": 106983.0547,
+      "node": "keycloak2",
+      "cpuPercent": 58.82,
+      "memoryMiB": 892.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.82%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.79MB / 6.36MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:14.028Z",
+      "t": 107483.0856,
+      "node": "keycloak1",
+      "cpuPercent": 57.86,
+      "memoryMiB": 916.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "57.86%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.72MB / 9.14MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:14.028Z",
+      "t": 107483.1005,
+      "node": "keycloak2",
+      "cpuPercent": 74.44,
+      "memoryMiB": 892.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.44%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.84MB / 6.42MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:14.528Z",
+      "t": 107983.0984,
+      "node": "keycloak1",
+      "cpuPercent": 57.86,
+      "memoryMiB": 916.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "57.86%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.72MB / 9.14MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:14.528Z",
+      "t": 107983.1129,
+      "node": "keycloak2",
+      "cpuPercent": 74.44,
+      "memoryMiB": 892.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.44%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.84MB / 6.42MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:15.028Z",
+      "t": 108483.0432,
+      "node": "keycloak1",
+      "cpuPercent": 58.17,
+      "memoryMiB": 916,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "916MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.76MB / 9.38MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:15.028Z",
+      "t": 108483.0572,
+      "node": "keycloak2",
+      "cpuPercent": 63.69,
+      "memoryMiB": 892.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "63.69%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.88MB / 6.66MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:15.528Z",
+      "t": 108983.1645,
+      "node": "keycloak1",
+      "cpuPercent": 58.17,
+      "memoryMiB": 916,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "916MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.76MB / 9.38MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:15.528Z",
+      "t": 108983.1786,
+      "node": "keycloak2",
+      "cpuPercent": 63.69,
+      "memoryMiB": 892.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "63.69%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.88MB / 6.66MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:16.028Z",
+      "t": 109483.1331,
+      "node": "keycloak1",
+      "cpuPercent": 76.32,
+      "memoryMiB": 916.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "76.32%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "916.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.8MB / 9.46MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:16.028Z",
+      "t": 109483.1487,
+      "node": "keycloak2",
+      "cpuPercent": 58.52,
+      "memoryMiB": 892.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.52%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.92MB / 6.73MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:16.528Z",
+      "t": 109982.9541,
+      "node": "keycloak1",
+      "cpuPercent": 76.32,
+      "memoryMiB": 916.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "76.32%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "916.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.8MB / 9.46MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:16.528Z",
+      "t": 109982.9684,
+      "node": "keycloak2",
+      "cpuPercent": 58.52,
+      "memoryMiB": 892.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.52%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.92MB / 6.73MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:17.028Z",
+      "t": 110483.0123,
+      "node": "keycloak1",
+      "cpuPercent": 53.23,
+      "memoryMiB": 916.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.23%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.84MB / 9.53MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:17.028Z",
+      "t": 110483.0698,
+      "node": "keycloak2",
+      "cpuPercent": 83.57,
+      "memoryMiB": 893,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "83.57%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.96MB / 6.8MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:17.527Z",
+      "t": 110982.7799,
+      "node": "keycloak1",
+      "cpuPercent": 53.23,
+      "memoryMiB": 916.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.23%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.84MB / 9.53MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:17.527Z",
+      "t": 110982.8004,
+      "node": "keycloak2",
+      "cpuPercent": 83.57,
+      "memoryMiB": 893,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "83.57%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "3.96MB / 6.8MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:18.028Z",
+      "t": 111483.0203,
+      "node": "keycloak1",
+      "cpuPercent": 51.06,
+      "memoryMiB": 917,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.06%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.79%",
+        "MemUsage": "917MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.88MB / 9.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:18.028Z",
+      "t": 111483.0355,
+      "node": "keycloak2",
+      "cpuPercent": 71.28,
+      "memoryMiB": 892.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.28%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4MB / 6.88MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:18.528Z",
+      "t": 111983.0771,
+      "node": "keycloak1",
+      "cpuPercent": 51.06,
+      "memoryMiB": 917,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.06%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.79%",
+        "MemUsage": "917MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.88MB / 9.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:18.528Z",
+      "t": 111983.0913,
+      "node": "keycloak2",
+      "cpuPercent": 71.28,
+      "memoryMiB": 892.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.28%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.47%",
+        "MemUsage": "892.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4MB / 6.88MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:19.028Z",
+      "t": 112482.9164,
+      "node": "keycloak1",
+      "cpuPercent": 66.07,
+      "memoryMiB": 916.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.07%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.93MB / 9.67MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:19.028Z",
+      "t": 112482.9311,
+      "node": "keycloak2",
+      "cpuPercent": 48.48,
+      "memoryMiB": 892.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.04MB / 6.95MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:19.527Z",
+      "t": 112982.8453,
+      "node": "keycloak1",
+      "cpuPercent": 66.07,
+      "memoryMiB": 916.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.07%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.93MB / 9.67MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:19.527Z",
+      "t": 112982.8594,
+      "node": "keycloak2",
+      "cpuPercent": 48.48,
+      "memoryMiB": 892.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "892.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.04MB / 6.95MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:20.028Z",
+      "t": 113483.0106,
+      "node": "keycloak1",
+      "cpuPercent": 89.93,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "89.93%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.97MB / 9.75MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:20.028Z",
+      "t": 113483.0254,
+      "node": "keycloak2",
+      "cpuPercent": 54.51,
+      "memoryMiB": 893.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.51%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.09MB / 7.02MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:20.527Z",
+      "t": 113982.8597,
+      "node": "keycloak1",
+      "cpuPercent": 89.93,
+      "memoryMiB": 914.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "89.93%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "8.97MB / 9.75MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:20.527Z",
+      "t": 113982.8738,
+      "node": "keycloak2",
+      "cpuPercent": 54.51,
+      "memoryMiB": 893.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.51%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.09MB / 7.02MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:21.027Z",
+      "t": 114482.8342,
+      "node": "keycloak1",
+      "cpuPercent": 69.9,
+      "memoryMiB": 914.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.90%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.01MB / 9.82MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:21.027Z",
+      "t": 114482.8505,
+      "node": "keycloak2",
+      "cpuPercent": 56.67,
+      "memoryMiB": 893.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "56.67%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.13MB / 7.1MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:21.528Z",
+      "t": 114983.3926,
+      "node": "keycloak1",
+      "cpuPercent": 69.9,
+      "memoryMiB": 914.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.90%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.01MB / 9.82MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:21.528Z",
+      "t": 114983.4082,
+      "node": "keycloak2",
+      "cpuPercent": 56.67,
+      "memoryMiB": 893.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "56.67%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.48%",
+        "MemUsage": "893.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.13MB / 7.1MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:22.027Z",
+      "t": 115482.6049,
+      "node": "keycloak1",
+      "cpuPercent": 28.21,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "28.21%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.05MB / 9.89MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:22.027Z",
+      "t": 115482.6216,
+      "node": "keycloak2",
+      "cpuPercent": 91.14,
+      "memoryMiB": 893.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.14%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "893.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.17MB / 7.16MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:22.527Z",
+      "t": 115982.7885,
+      "node": "keycloak1",
+      "cpuPercent": 28.21,
+      "memoryMiB": 914.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "28.21%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.76%",
+        "MemUsage": "914.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.05MB / 9.89MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:22.527Z",
+      "t": 115982.8149,
+      "node": "keycloak2",
+      "cpuPercent": 91.14,
+      "memoryMiB": 893.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.14%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "893.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.17MB / 7.16MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:23.028Z",
+      "t": 116482.9911,
+      "node": "keycloak1",
+      "cpuPercent": 60.93,
+      "memoryMiB": 916.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.93%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.09MB / 9.96MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:23.028Z",
+      "t": 116483.0057,
+      "node": "keycloak2",
+      "cpuPercent": 74.44,
+      "memoryMiB": 894,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.44%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.21MB / 7.25MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:23.527Z",
+      "t": 116982.7684,
+      "node": "keycloak1",
+      "cpuPercent": 60.93,
+      "memoryMiB": 916.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.93%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.09MB / 9.96MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:23.527Z",
+      "t": 116982.7832,
+      "node": "keycloak2",
+      "cpuPercent": 74.44,
+      "memoryMiB": 894,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.44%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.21MB / 7.25MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:24.028Z",
+      "t": 117483.1557,
+      "node": "keycloak1",
+      "cpuPercent": 91.44,
+      "memoryMiB": 916.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.44%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.13MB / 10MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:24.028Z",
+      "t": 117483.1711,
+      "node": "keycloak2",
+      "cpuPercent": 28.36,
+      "memoryMiB": 893.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "28.36%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "893.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.25MB / 7.31MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:24.528Z",
+      "t": 117983.0479,
+      "node": "keycloak1",
+      "cpuPercent": 91.44,
+      "memoryMiB": 916.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.44%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.78%",
+        "MemUsage": "916.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.13MB / 10MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:24.528Z",
+      "t": 117983.0675,
+      "node": "keycloak2",
+      "cpuPercent": 28.36,
+      "memoryMiB": 893.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "28.36%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "893.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.25MB / 7.31MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:25.027Z",
+      "t": 118482.8543,
+      "node": "keycloak1",
+      "cpuPercent": 35.19,
+      "memoryMiB": 915.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.19%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.17MB / 10.1MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:25.027Z",
+      "t": 118482.872,
+      "node": "keycloak2",
+      "cpuPercent": 85.02,
+      "memoryMiB": 894.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.02%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.29MB / 7.39MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:25.527Z",
+      "t": 118982.744,
+      "node": "keycloak1",
+      "cpuPercent": 35.19,
+      "memoryMiB": 915.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.19%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.77%",
+        "MemUsage": "915.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.17MB / 10.1MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:25.527Z",
+      "t": 118982.7601,
+      "node": "keycloak2",
+      "cpuPercent": 85.02,
+      "memoryMiB": 894.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.02%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.29MB / 7.39MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:26.028Z",
+      "t": 119482.9633,
+      "node": "keycloak1",
+      "cpuPercent": 89.68,
+      "memoryMiB": 934.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "89.68%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.22MB / 10.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:26.028Z",
+      "t": 119482.9796,
+      "node": "keycloak2",
+      "cpuPercent": 60.38,
+      "memoryMiB": 894.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.38%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.35MB / 7.46MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:26.528Z",
+      "t": 119982.9685,
+      "node": "keycloak1",
+      "cpuPercent": 89.68,
+      "memoryMiB": 934.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "89.68%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.22MB / 10.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:26.528Z",
+      "t": 119982.9858,
+      "node": "keycloak2",
+      "cpuPercent": 60.38,
+      "memoryMiB": 894.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "60.38%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.49%",
+        "MemUsage": "894.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.35MB / 7.46MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:27.027Z",
+      "t": 120482.7639,
+      "node": "keycloak1",
+      "cpuPercent": 58.17,
+      "memoryMiB": 934.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.26MB / 10.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:27.027Z",
+      "t": 120482.7788,
+      "node": "keycloak2",
+      "cpuPercent": 69.41,
+      "memoryMiB": 894.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.41%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.39MB / 7.54MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:27.528Z",
+      "t": 120983.2149,
+      "node": "keycloak1",
+      "cpuPercent": 58.17,
+      "memoryMiB": 934.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.17%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.26MB / 10.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:27.528Z",
+      "t": 120983.2296,
+      "node": "keycloak2",
+      "cpuPercent": 69.41,
+      "memoryMiB": 894.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.41%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.39MB / 7.54MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:28.028Z",
+      "t": 121483.1967,
+      "node": "keycloak1",
+      "cpuPercent": 53.66,
+      "memoryMiB": 935.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.66%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.02%",
+        "MemUsage": "935.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.3MB / 10.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:28.028Z",
+      "t": 121483.2132,
+      "node": "keycloak2",
+      "cpuPercent": 65.84,
+      "memoryMiB": 894.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.84%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.43MB / 7.61MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:28.527Z",
+      "t": 121982.7075,
+      "node": "keycloak1",
+      "cpuPercent": 53.66,
+      "memoryMiB": 935.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.66%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.02%",
+        "MemUsage": "935.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.3MB / 10.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:28.527Z",
+      "t": 121982.7237,
+      "node": "keycloak2",
+      "cpuPercent": 65.84,
+      "memoryMiB": 894.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.84%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.43MB / 7.61MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:29.027Z",
+      "t": 122482.9214,
+      "node": "keycloak1",
+      "cpuPercent": 51.59,
+      "memoryMiB": 934.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.59%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.02%",
+        "MemUsage": "934.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.34MB / 10.4MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:29.027Z",
+      "t": 122482.9366,
+      "node": "keycloak2",
+      "cpuPercent": 70.99,
+      "memoryMiB": 894.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.99%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.47MB / 7.68MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:29.528Z",
+      "t": 122983.2135,
+      "node": "keycloak1",
+      "cpuPercent": 51.59,
+      "memoryMiB": 934.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.59%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.02%",
+        "MemUsage": "934.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.34MB / 10.4MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:29.528Z",
+      "t": 122983.2287,
+      "node": "keycloak2",
+      "cpuPercent": 70.99,
+      "memoryMiB": 894.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.99%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "894.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.47MB / 7.68MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:30.028Z",
+      "t": 123483.1747,
+      "node": "keycloak1",
+      "cpuPercent": 45.31,
+      "memoryMiB": 922,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "45.31%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "922MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.38MB / 10.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:30.028Z",
+      "t": 123483.1888,
+      "node": "keycloak2",
+      "cpuPercent": 76.64,
+      "memoryMiB": 895.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "76.64%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.51MB / 7.75MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:30.528Z",
+      "t": 123983.2286,
+      "node": "keycloak1",
+      "cpuPercent": 45.31,
+      "memoryMiB": 922,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "45.31%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "922MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.38MB / 10.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:30.528Z",
+      "t": 123983.2433,
+      "node": "keycloak2",
+      "cpuPercent": 76.64,
+      "memoryMiB": 895.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "76.64%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.51MB / 7.75MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:31.028Z",
+      "t": 124483.2238,
+      "node": "keycloak1",
+      "cpuPercent": 46.49,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "46.49%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.42MB / 10.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:31.028Z",
+      "t": 124483.2397,
+      "node": "keycloak2",
+      "cpuPercent": 67.17,
+      "memoryMiB": 895,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.17%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "895MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.55MB / 7.83MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:31.527Z",
+      "t": 124983.1487,
+      "node": "keycloak1",
+      "cpuPercent": 46.49,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "46.49%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.42MB / 10.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:31.528Z",
+      "t": 124983.1641,
+      "node": "keycloak2",
+      "cpuPercent": 67.17,
+      "memoryMiB": 895,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.17%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.50%",
+        "MemUsage": "895MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.55MB / 7.83MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:32.027Z",
+      "t": 125482.8907,
+      "node": "keycloak1",
+      "cpuPercent": 69.19,
+      "memoryMiB": 922,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.19%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "922MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.46MB / 10.6MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:32.027Z",
+      "t": 125482.9157,
+      "node": "keycloak2",
+      "cpuPercent": 58.05,
+      "memoryMiB": 895.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.05%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.59MB / 7.89MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:32.528Z",
+      "t": 125983.3812,
+      "node": "keycloak1",
+      "cpuPercent": 69.19,
+      "memoryMiB": 922,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.19%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "922MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.46MB / 10.6MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:32.528Z",
+      "t": 125983.3957,
+      "node": "keycloak2",
+      "cpuPercent": 58.05,
+      "memoryMiB": 895.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.05%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.59MB / 7.89MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:33.028Z",
+      "t": 126483.2776,
+      "node": "keycloak1",
+      "cpuPercent": 68.1,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.10%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.5MB / 10.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:33.028Z",
+      "t": 126483.292,
+      "node": "keycloak2",
+      "cpuPercent": 52.84,
+      "memoryMiB": 895.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.84%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.63MB / 7.96MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:33.527Z",
+      "t": 126982.8495,
+      "node": "keycloak1",
+      "cpuPercent": 68.1,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.10%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.5MB / 10.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:33.527Z",
+      "t": 126982.8625,
+      "node": "keycloak2",
+      "cpuPercent": 52.84,
+      "memoryMiB": 895.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.84%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.51%",
+        "MemUsage": "895.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.63MB / 7.96MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:34.027Z",
+      "t": 127482.8342,
+      "node": "keycloak1",
+      "cpuPercent": 35.41,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.54MB / 10.8MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:34.027Z",
+      "t": 127482.8486,
+      "node": "keycloak2",
+      "cpuPercent": 84.94,
+      "memoryMiB": 896.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "84.94%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "896.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.67MB / 8.04MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:34.527Z",
+      "t": 127983.1393,
+      "node": "keycloak1",
+      "cpuPercent": 35.41,
+      "memoryMiB": 921.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.41%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.85%",
+        "MemUsage": "921.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.54MB / 10.8MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:34.527Z",
+      "t": 127983.1585,
+      "node": "keycloak2",
+      "cpuPercent": 84.94,
+      "memoryMiB": 896.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "84.94%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "896.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.67MB / 8.04MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:35.027Z",
+      "t": 128482.8541,
+      "node": "keycloak1",
+      "cpuPercent": 72.44,
+      "memoryMiB": 922.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.44%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.86%",
+        "MemUsage": "922.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.58MB / 10.8MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:35.027Z",
+      "t": 128482.8698,
+      "node": "keycloak2",
+      "cpuPercent": 55.77,
+      "memoryMiB": 896.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.77%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "896.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.71MB / 8.11MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:35.527Z",
+      "t": 128982.8616,
+      "node": "keycloak1",
+      "cpuPercent": 72.44,
+      "memoryMiB": 922.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.44%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.86%",
+        "MemUsage": "922.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.58MB / 10.8MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:35.527Z",
+      "t": 128982.8771,
+      "node": "keycloak2",
+      "cpuPercent": 55.77,
+      "memoryMiB": 896.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.77%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "896.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.71MB / 8.11MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:36.027Z",
+      "t": 129482.8939,
+      "node": "keycloak1",
+      "cpuPercent": 77.25,
+      "memoryMiB": 925.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "77.25%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.90%",
+        "MemUsage": "925.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.62MB / 10.9MB",
+        "PIDs": "86"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:36.027Z",
+      "t": 129482.9101,
+      "node": "keycloak2",
+      "cpuPercent": 66.59,
+      "memoryMiB": 897.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.59%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "897.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.76MB / 8.17MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:36.527Z",
+      "t": 129982.8608,
+      "node": "keycloak1",
+      "cpuPercent": 77.25,
+      "memoryMiB": 925.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "77.25%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.90%",
+        "MemUsage": "925.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.62MB / 10.9MB",
+        "PIDs": "86"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:36.527Z",
+      "t": 129982.8756,
+      "node": "keycloak2",
+      "cpuPercent": 66.59,
+      "memoryMiB": 897.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.59%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.53%",
+        "MemUsage": "897.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.76MB / 8.17MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:37.027Z",
+      "t": 130482.82,
+      "node": "keycloak1",
+      "cpuPercent": 85.53,
+      "memoryMiB": 926.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.53%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.91%",
+        "MemUsage": "926.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.66MB / 11MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:37.027Z",
+      "t": 130482.8349,
+      "node": "keycloak2",
+      "cpuPercent": 48.78,
+      "memoryMiB": 898,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.78%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.8MB / 8.25MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:37.527Z",
+      "t": 130982.8463,
+      "node": "keycloak1",
+      "cpuPercent": 85.53,
+      "memoryMiB": 926.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.53%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.91%",
+        "MemUsage": "926.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.66MB / 11MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:37.527Z",
+      "t": 130982.861,
+      "node": "keycloak2",
+      "cpuPercent": 48.78,
+      "memoryMiB": 898,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.78%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.8MB / 8.25MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:38.027Z",
+      "t": 131483.0376,
+      "node": "keycloak1",
+      "cpuPercent": 57.09,
+      "memoryMiB": 926.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "57.09%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.91%",
+        "MemUsage": "926.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.7MB / 11MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:38.027Z",
+      "t": 131483.0535,
+      "node": "keycloak2",
+      "cpuPercent": 106,
+      "memoryMiB": 897.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "106.00%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.83MB / 8.31MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:38.527Z",
+      "t": 131982.8183,
+      "node": "keycloak1",
+      "cpuPercent": 57.09,
+      "memoryMiB": 926.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "57.09%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.91%",
+        "MemUsage": "926.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.7MB / 11MB",
+        "PIDs": "85"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:38.527Z",
+      "t": 131982.8348,
+      "node": "keycloak2",
+      "cpuPercent": 106,
+      "memoryMiB": 897.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "106.00%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.83MB / 8.31MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:39.028Z",
+      "t": 132483.1995,
+      "node": "keycloak1",
+      "cpuPercent": 68.36,
+      "memoryMiB": 927.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.36%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.93%",
+        "MemUsage": "927.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.74MB / 11.1MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:39.028Z",
+      "t": 132483.2176,
+      "node": "keycloak2",
+      "cpuPercent": 58.16,
+      "memoryMiB": 897.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.16%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.87MB / 8.39MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:39.527Z",
+      "t": 132982.8801,
+      "node": "keycloak1",
+      "cpuPercent": 68.36,
+      "memoryMiB": 927.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.36%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.93%",
+        "MemUsage": "927.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.74MB / 11.1MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:39.527Z",
+      "t": 132982.9007,
+      "node": "keycloak2",
+      "cpuPercent": 58.16,
+      "memoryMiB": 897.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.16%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.87MB / 8.39MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:40.027Z",
+      "t": 133483.0791,
+      "node": "keycloak1",
+      "cpuPercent": 83.67,
+      "memoryMiB": 927.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "83.67%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.92%",
+        "MemUsage": "927.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.78MB / 11.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:40.027Z",
+      "t": 133483.0939,
+      "node": "keycloak2",
+      "cpuPercent": 25.46,
+      "memoryMiB": 897.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "25.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.91MB / 8.45MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:40.528Z",
+      "t": 133983.2158,
+      "node": "keycloak1",
+      "cpuPercent": 83.67,
+      "memoryMiB": 927.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "83.67%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.92%",
+        "MemUsage": "927.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.78MB / 11.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:40.528Z",
+      "t": 133983.2307,
+      "node": "keycloak2",
+      "cpuPercent": 25.46,
+      "memoryMiB": 897.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "25.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.91MB / 8.45MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:41.027Z",
+      "t": 134482.7012,
+      "node": "keycloak1",
+      "cpuPercent": 79.97,
+      "memoryMiB": 927.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "79.97%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.92%",
+        "MemUsage": "927.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.81MB / 11.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:41.027Z",
+      "t": 134482.7178,
+      "node": "keycloak2",
+      "cpuPercent": 44.06,
+      "memoryMiB": 898,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "44.06%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.94MB / 8.51MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:41.527Z",
+      "t": 134982.9181,
+      "node": "keycloak1",
+      "cpuPercent": 79.97,
+      "memoryMiB": 927.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "79.97%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.92%",
+        "MemUsage": "927.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.81MB / 11.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:41.527Z",
+      "t": 134982.9332,
+      "node": "keycloak2",
+      "cpuPercent": 44.06,
+      "memoryMiB": 898,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "44.06%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.94MB / 8.51MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:42.028Z",
+      "t": 135483.3608,
+      "node": "keycloak1",
+      "cpuPercent": 54.27,
+      "memoryMiB": 929.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.27%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.85MB / 11.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:42.028Z",
+      "t": 135483.3764,
+      "node": "keycloak2",
+      "cpuPercent": 73.08,
+      "memoryMiB": 898.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.08%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.98MB / 8.58MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:42.528Z",
+      "t": 135983.253,
+      "node": "keycloak1",
+      "cpuPercent": 54.27,
+      "memoryMiB": 929.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.27%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.85MB / 11.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:42.528Z",
+      "t": 135983.267,
+      "node": "keycloak2",
+      "cpuPercent": 73.08,
+      "memoryMiB": 898.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.08%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "4.98MB / 8.58MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:43.027Z",
+      "t": 136483.154,
+      "node": "keycloak1",
+      "cpuPercent": 58.79,
+      "memoryMiB": 929.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.79%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.89MB / 11.4MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:43.028Z",
+      "t": 136483.1967,
+      "node": "keycloak2",
+      "cpuPercent": 55.88,
+      "memoryMiB": 897.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.88%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.02MB / 8.66MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:43.527Z",
+      "t": 136982.898,
+      "node": "keycloak1",
+      "cpuPercent": 58.79,
+      "memoryMiB": 929.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "58.79%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.89MB / 11.4MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:43.527Z",
+      "t": 136982.9157,
+      "node": "keycloak2",
+      "cpuPercent": 55.88,
+      "memoryMiB": 897.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.88%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "897.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.02MB / 8.66MB",
+        "PIDs": "79"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:44.027Z",
+      "t": 137482.6985,
+      "node": "keycloak1",
+      "cpuPercent": 70.86,
+      "memoryMiB": 929.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.86%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.93MB / 11.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:44.027Z",
+      "t": 137482.7307,
+      "node": "keycloak2",
+      "cpuPercent": 66.19,
+      "memoryMiB": 898.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.19%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.06MB / 8.72MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:44.527Z",
+      "t": 137983.0328,
+      "node": "keycloak1",
+      "cpuPercent": 70.86,
+      "memoryMiB": 929.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "70.86%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.93MB / 11.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:44.527Z",
+      "t": 137983.0571,
+      "node": "keycloak2",
+      "cpuPercent": 66.19,
+      "memoryMiB": 898.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "66.19%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.54%",
+        "MemUsage": "898.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.06MB / 8.72MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:45.028Z",
+      "t": 138483.3118,
+      "node": "keycloak1",
+      "cpuPercent": 74.2,
+      "memoryMiB": 929.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.20%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.98MB / 11.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:45.028Z",
+      "t": 138483.3417,
+      "node": "keycloak2",
+      "cpuPercent": 79.16,
+      "memoryMiB": 899.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "79.16%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.1MB / 8.81MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:45.527Z",
+      "t": 138983.0806,
+      "node": "keycloak1",
+      "cpuPercent": 74.2,
+      "memoryMiB": 929.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "74.20%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "9.98MB / 11.5MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:45.527Z",
+      "t": 138983.0986,
+      "node": "keycloak2",
+      "cpuPercent": 79.16,
+      "memoryMiB": 899.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "79.16%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.1MB / 8.81MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:46.027Z",
+      "t": 139482.9342,
+      "node": "keycloak1",
+      "cpuPercent": 68.46,
+      "memoryMiB": 929.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.46%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10MB / 11.6MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:46.027Z",
+      "t": 139482.9488,
+      "node": "keycloak2",
+      "cpuPercent": 44.03,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "44.03%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.14MB / 8.88MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:46.527Z",
+      "t": 139983.1303,
+      "node": "keycloak1",
+      "cpuPercent": 68.46,
+      "memoryMiB": 929.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.46%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "929.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10MB / 11.6MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:46.528Z",
+      "t": 139983.1658,
+      "node": "keycloak2",
+      "cpuPercent": 44.03,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "44.03%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.14MB / 8.88MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:47.027Z",
+      "t": 140482.9509,
+      "node": "keycloak1",
+      "cpuPercent": 82.68,
+      "memoryMiB": 930,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "82.68%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "930MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:47.027Z",
+      "t": 140482.9664,
+      "node": "keycloak2",
+      "cpuPercent": 36.26,
+      "memoryMiB": 899.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.26%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.17MB / 8.94MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:47.527Z",
+      "t": 140983.1609,
+      "node": "keycloak1",
+      "cpuPercent": 82.68,
+      "memoryMiB": 930,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "82.68%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.95%",
+        "MemUsage": "930MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:47.528Z",
+      "t": 140983.1765,
+      "node": "keycloak2",
+      "cpuPercent": 36.26,
+      "memoryMiB": 899.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.26%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.17MB / 8.94MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:48.027Z",
+      "t": 141483.0073,
+      "node": "keycloak1",
+      "cpuPercent": 71.24,
+      "memoryMiB": 930.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.24%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.96%",
+        "MemUsage": "930.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:48.027Z",
+      "t": 141483.0367,
+      "node": "keycloak2",
+      "cpuPercent": 49.51,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "49.51%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.21MB / 9.01MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:48.527Z",
+      "t": 141983.1353,
+      "node": "keycloak1",
+      "cpuPercent": 71.24,
+      "memoryMiB": 930.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.24%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.96%",
+        "MemUsage": "930.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.7MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:48.527Z",
+      "t": 141983.1549,
+      "node": "keycloak2",
+      "cpuPercent": 49.51,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "49.51%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.21MB / 9.01MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:49.027Z",
+      "t": 142483.1595,
+      "node": "keycloak1",
+      "cpuPercent": 64.89,
+      "memoryMiB": 930.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "64.89%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.96%",
+        "MemUsage": "930.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.8MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:49.028Z",
+      "t": 142483.1778,
+      "node": "keycloak2",
+      "cpuPercent": 51.33,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.24MB / 9.08MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:49.528Z",
+      "t": 142983.2801,
+      "node": "keycloak1",
+      "cpuPercent": 64.89,
+      "memoryMiB": 930.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "64.89%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.96%",
+        "MemUsage": "930.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.1MB / 11.8MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:49.528Z",
+      "t": 142983.2953,
+      "node": "keycloak2",
+      "cpuPercent": 51.33,
+      "memoryMiB": 899.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.24MB / 9.08MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:50.027Z",
+      "t": 143483.0417,
+      "node": "keycloak1",
+      "cpuPercent": 54.22,
+      "memoryMiB": 933,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.22%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.2MB / 11.9MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:50.027Z",
+      "t": 143483.0557,
+      "node": "keycloak2",
+      "cpuPercent": 91.4,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.40%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.28MB / 9.14MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:50.527Z",
+      "t": 143983.0894,
+      "node": "keycloak1",
+      "cpuPercent": 54.22,
+      "memoryMiB": 933,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "54.22%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.2MB / 11.9MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:50.527Z",
+      "t": 143983.1049,
+      "node": "keycloak2",
+      "cpuPercent": 91.4,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.40%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.28MB / 9.14MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:51.027Z",
+      "t": 144482.6633,
+      "node": "keycloak1",
+      "cpuPercent": 85.3,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.30%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.2MB / 11.9MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:51.027Z",
+      "t": 144482.6802,
+      "node": "keycloak2",
+      "cpuPercent": 40.39,
+      "memoryMiB": 900.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "40.39%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.32MB / 9.21MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:51.527Z",
+      "t": 144982.8962,
+      "node": "keycloak1",
+      "cpuPercent": 85.3,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "85.30%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.2MB / 11.9MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:51.527Z",
+      "t": 144982.9112,
+      "node": "keycloak2",
+      "cpuPercent": 40.39,
+      "memoryMiB": 900.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "40.39%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.32MB / 9.21MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:52.027Z",
+      "t": 145482.8493,
+      "node": "keycloak1",
+      "cpuPercent": 62.05,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "62.05%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:52.027Z",
+      "t": 145482.8627,
+      "node": "keycloak2",
+      "cpuPercent": 65.68,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.68%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.36MB / 9.29MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:52.527Z",
+      "t": 145983.1759,
+      "node": "keycloak1",
+      "cpuPercent": 62.05,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "62.05%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:52.528Z",
+      "t": 145983.1923,
+      "node": "keycloak2",
+      "cpuPercent": 65.68,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.68%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.36MB / 9.29MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:53.027Z",
+      "t": 146482.8473,
+      "node": "keycloak1",
+      "cpuPercent": 75.74,
+      "memoryMiB": 933,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "75.74%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12.1MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:53.027Z",
+      "t": 146482.8622,
+      "node": "keycloak2",
+      "cpuPercent": 47.74,
+      "memoryMiB": 900.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "47.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.39MB / 9.35MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:53.527Z",
+      "t": 146983.1222,
+      "node": "keycloak1",
+      "cpuPercent": 75.74,
+      "memoryMiB": 933,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "75.74%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12.1MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:53.527Z",
+      "t": 146983.138,
+      "node": "keycloak2",
+      "cpuPercent": 47.74,
+      "memoryMiB": 900.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "47.74%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.39MB / 9.35MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:54.027Z",
+      "t": 147482.9124,
+      "node": "keycloak1",
+      "cpuPercent": 69.16,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.16%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:54.027Z",
+      "t": 147482.9275,
+      "node": "keycloak2",
+      "cpuPercent": 52.37,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.44MB / 9.43MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:54.527Z",
+      "t": 147983.1222,
+      "node": "keycloak1",
+      "cpuPercent": 69.16,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.16%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.3MB / 12.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:54.527Z",
+      "t": 147983.1534,
+      "node": "keycloak2",
+      "cpuPercent": 52.37,
+      "memoryMiB": 899.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "899.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.44MB / 9.43MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:55.027Z",
+      "t": 148483.0413,
+      "node": "keycloak1",
+      "cpuPercent": 32.33,
+      "memoryMiB": 933.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "32.33%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:55.027Z",
+      "t": 148483.0556,
+      "node": "keycloak2",
+      "cpuPercent": 80.33,
+      "memoryMiB": 900.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "80.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.47MB / 9.49MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:55.528Z",
+      "t": 148983.202,
+      "node": "keycloak1",
+      "cpuPercent": 32.33,
+      "memoryMiB": 933.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "32.33%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.2MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:55.528Z",
+      "t": 148983.216,
+      "node": "keycloak2",
+      "cpuPercent": 80.33,
+      "memoryMiB": 900.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "80.33%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.57%",
+        "MemUsage": "900.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.47MB / 9.49MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:56.027Z",
+      "t": 149482.6842,
+      "node": "keycloak1",
+      "cpuPercent": 46.99,
+      "memoryMiB": 933.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "46.99%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:56.027Z",
+      "t": 149482.6996,
+      "node": "keycloak2",
+      "cpuPercent": 102.99,
+      "memoryMiB": 917.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "102.99%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.80%",
+        "MemUsage": "917.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.51MB / 9.57MB",
+        "PIDs": "86"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:56.527Z",
+      "t": 149982.8653,
+      "node": "keycloak1",
+      "cpuPercent": 46.99,
+      "memoryMiB": 933.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "46.99%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.3MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:56.527Z",
+      "t": 149982.8826,
+      "node": "keycloak2",
+      "cpuPercent": 102.99,
+      "memoryMiB": 917.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "102.99%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.80%",
+        "MemUsage": "917.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.51MB / 9.57MB",
+        "PIDs": "86"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:57.027Z",
+      "t": 150483.1306,
+      "node": "keycloak1",
+      "cpuPercent": 86.3,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "86.30%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:57.027Z",
+      "t": 150483.1452,
+      "node": "keycloak2",
+      "cpuPercent": 36.57,
+      "memoryMiB": 899.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.57%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.55MB / 9.63MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:57.527Z",
+      "t": 150983.0649,
+      "node": "keycloak1",
+      "cpuPercent": 86.3,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "86.30%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.4MB / 12.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:57.527Z",
+      "t": 150983.0807,
+      "node": "keycloak2",
+      "cpuPercent": 36.57,
+      "memoryMiB": 899.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.57%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.56%",
+        "MemUsage": "899.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.55MB / 9.63MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:58.027Z",
+      "t": 151482.9946,
+      "node": "keycloak1",
+      "cpuPercent": 52.84,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.84%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.5MB / 12.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:58.027Z",
+      "t": 151483.0146,
+      "node": "keycloak2",
+      "cpuPercent": 92.05,
+      "memoryMiB": 914.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "92.05%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.58MB / 9.7MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:58.528Z",
+      "t": 151983.3461,
+      "node": "keycloak1",
+      "cpuPercent": 52.84,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.84%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.5MB / 12.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:58.528Z",
+      "t": 151983.3719,
+      "node": "keycloak2",
+      "cpuPercent": 92.05,
+      "memoryMiB": 914.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "92.05%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.58MB / 9.7MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:59.027Z",
+      "t": 152483.0118,
+      "node": "keycloak1",
+      "cpuPercent": 63.04,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "63.04%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.5MB / 12.5MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:59.027Z",
+      "t": 152483.0275,
+      "node": "keycloak2",
+      "cpuPercent": 51.91,
+      "memoryMiB": 914.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.91%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.62MB / 9.76MB",
+        "PIDs": "81"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:59.528Z",
+      "t": 152983.1974,
+      "node": "keycloak1",
+      "cpuPercent": 63.04,
+      "memoryMiB": 933.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "63.04%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.5MB / 12.5MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:40:59.528Z",
+      "t": 152983.2122,
+      "node": "keycloak2",
+      "cpuPercent": 51.91,
+      "memoryMiB": 914.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.91%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.62MB / 9.76MB",
+        "PIDs": "81"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:00.027Z",
+      "t": 153482.8754,
+      "node": "keycloak1",
+      "cpuPercent": 73.94,
+      "memoryMiB": 933.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.94%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:00.027Z",
+      "t": 153482.8902,
+      "node": "keycloak2",
+      "cpuPercent": 55.37,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.66MB / 9.84MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:00.527Z",
+      "t": 153982.9089,
+      "node": "keycloak1",
+      "cpuPercent": 73.94,
+      "memoryMiB": 933.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "73.94%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:00.527Z",
+      "t": 153982.9242,
+      "node": "keycloak2",
+      "cpuPercent": 55.37,
+      "memoryMiB": 914.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "55.37%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.66MB / 9.84MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:01.027Z",
+      "t": 154482.8906,
+      "node": "keycloak1",
+      "cpuPercent": 24.75,
+      "memoryMiB": 933.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "24.75%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:01.027Z",
+      "t": 154482.9071,
+      "node": "keycloak2",
+      "cpuPercent": 91.46,
+      "memoryMiB": 914.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.7MB / 9.9MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:01.528Z",
+      "t": 154983.2026,
+      "node": "keycloak1",
+      "cpuPercent": 24.75,
+      "memoryMiB": 933.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "24.75%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "11.99%",
+        "MemUsage": "933.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.6MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:01.528Z",
+      "t": 154983.2174,
+      "node": "keycloak2",
+      "cpuPercent": 91.46,
+      "memoryMiB": 914.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "91.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.75%",
+        "MemUsage": "914.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.7MB / 9.9MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:02.027Z",
+      "t": 155482.7239,
+      "node": "keycloak1",
+      "cpuPercent": 69.56,
+      "memoryMiB": 933.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.56%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.7MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:02.027Z",
+      "t": 155482.7399,
+      "node": "keycloak2",
+      "cpuPercent": 48.12,
+      "memoryMiB": 905,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.12%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.73MB / 9.97MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:02.528Z",
+      "t": 155983.5102,
+      "node": "keycloak1",
+      "cpuPercent": 69.56,
+      "memoryMiB": 933.5,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "69.56%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.5MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.6MB / 12.7MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:02.528Z",
+      "t": 155983.5282,
+      "node": "keycloak2",
+      "cpuPercent": 48.12,
+      "memoryMiB": 905,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "48.12%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.73MB / 9.97MB",
+        "PIDs": "84"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:03.027Z",
+      "t": 156483.0486,
+      "node": "keycloak1",
+      "cpuPercent": 51.08,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.08%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.8MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:03.027Z",
+      "t": 156483.0632,
+      "node": "keycloak2",
+      "cpuPercent": 65,
+      "memoryMiB": 905,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.00%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.77MB / 10MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:03.527Z",
+      "t": 156983.0189,
+      "node": "keycloak1",
+      "cpuPercent": 51.08,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.08%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.8MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:03.527Z",
+      "t": 156983.0342,
+      "node": "keycloak2",
+      "cpuPercent": 65,
+      "memoryMiB": 905,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "65.00%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.77MB / 10MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:04.027Z",
+      "t": 157483.0495,
+      "node": "keycloak1",
+      "cpuPercent": 96.29,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "96.29%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.8MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:04.027Z",
+      "t": 157483.0646,
+      "node": "keycloak2",
+      "cpuPercent": 15.62,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "15.62%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.8MB / 10.1MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:04.528Z",
+      "t": 157983.2634,
+      "node": "keycloak1",
+      "cpuPercent": 96.29,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "96.29%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.8MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:04.528Z",
+      "t": 157983.2788,
+      "node": "keycloak2",
+      "cpuPercent": 15.62,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "15.62%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.8MB / 10.1MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:05.028Z",
+      "t": 158483.2934,
+      "node": "keycloak1",
+      "cpuPercent": 49.26,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "49.26%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.9MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:05.028Z",
+      "t": 158483.3091,
+      "node": "keycloak2",
+      "cpuPercent": 64.3,
+      "memoryMiB": 905.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "64.30%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.84MB / 10.2MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:05.527Z",
+      "t": 158983.1131,
+      "node": "keycloak1",
+      "cpuPercent": 49.26,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "49.26%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.7MB / 12.9MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:05.527Z",
+      "t": 158983.1273,
+      "node": "keycloak2",
+      "cpuPercent": 64.3,
+      "memoryMiB": 905.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "64.30%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.84MB / 10.2MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:06.027Z",
+      "t": 159482.7351,
+      "node": "keycloak1",
+      "cpuPercent": 68.71,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.71%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.8MB / 13MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:06.027Z",
+      "t": 159482.7503,
+      "node": "keycloak2",
+      "cpuPercent": 51.07,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.07%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.88MB / 10.3MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:06.527Z",
+      "t": 159983.1081,
+      "node": "keycloak1",
+      "cpuPercent": 68.71,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "68.71%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.8MB / 13MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:06.527Z",
+      "t": 159983.1225,
+      "node": "keycloak2",
+      "cpuPercent": 51.07,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "51.07%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.88MB / 10.3MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:07.028Z",
+      "t": 160483.1722,
+      "node": "keycloak1",
+      "cpuPercent": 34.95,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "34.95%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.8MB / 13MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:07.028Z",
+      "t": 160483.1885,
+      "node": "keycloak2",
+      "cpuPercent": 71.53,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.53%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.91MB / 10.3MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:07.527Z",
+      "t": 160982.8697,
+      "node": "keycloak1",
+      "cpuPercent": 34.95,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "34.95%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.8MB / 13MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:07.527Z",
+      "t": 160982.8862,
+      "node": "keycloak2",
+      "cpuPercent": 71.53,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.53%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.91MB / 10.3MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:08.028Z",
+      "t": 161483.1877,
+      "node": "keycloak1",
+      "cpuPercent": 67.91,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.91%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.1MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:08.028Z",
+      "t": 161483.2039,
+      "node": "keycloak2",
+      "cpuPercent": 53.95,
+      "memoryMiB": 905.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.95%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.64%",
+        "MemUsage": "905.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.95MB / 10.4MB",
+        "PIDs": "81"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:08.528Z",
+      "t": 161983.2172,
+      "node": "keycloak1",
+      "cpuPercent": 67.91,
+      "memoryMiB": 933.8,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "67.91%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.8MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.1MB",
+        "PIDs": "83"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:08.528Z",
+      "t": 161983.2332,
+      "node": "keycloak2",
+      "cpuPercent": 53.95,
+      "memoryMiB": 905.4,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "53.95%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.64%",
+        "MemUsage": "905.4MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.95MB / 10.4MB",
+        "PIDs": "81"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:09.027Z",
+      "t": 162483.06,
+      "node": "keycloak1",
+      "cpuPercent": 72.08,
+      "memoryMiB": 934.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.08%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:09.027Z",
+      "t": 162483.0753,
+      "node": "keycloak2",
+      "cpuPercent": 52.88,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.88%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.99MB / 10.5MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:09.527Z",
+      "t": 162983.0767,
+      "node": "keycloak1",
+      "cpuPercent": 72.08,
+      "memoryMiB": 934.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.08%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.01%",
+        "MemUsage": "934.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:09.527Z",
+      "t": 162983.091,
+      "node": "keycloak2",
+      "cpuPercent": 52.88,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.88%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "5.99MB / 10.5MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:10.027Z",
+      "t": 163483.0835,
+      "node": "keycloak1",
+      "cpuPercent": 72.56,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.56%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:10.027Z",
+      "t": 163483.0993,
+      "node": "keycloak2",
+      "cpuPercent": 35.48,
+      "memoryMiB": 905.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.02MB / 10.5MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:10.527Z",
+      "t": 163983.0924,
+      "node": "keycloak1",
+      "cpuPercent": 72.56,
+      "memoryMiB": 933.6,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "72.56%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.6MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "10.9MB / 13.2MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:10.527Z",
+      "t": 163983.1066,
+      "node": "keycloak2",
+      "cpuPercent": 35.48,
+      "memoryMiB": 905.2,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "35.48%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "905.2MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.02MB / 10.5MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:11.027Z",
+      "t": 164482.799,
+      "node": "keycloak1",
+      "cpuPercent": 36.48,
+      "memoryMiB": 933.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.48%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.3MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:11.027Z",
+      "t": 164482.824,
+      "node": "keycloak2",
+      "cpuPercent": 71.46,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.05MB / 10.6MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:11.527Z",
+      "t": 164982.9728,
+      "node": "keycloak1",
+      "cpuPercent": 36.48,
+      "memoryMiB": 933.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.48%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.3MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:11.527Z",
+      "t": 164982.988,
+      "node": "keycloak2",
+      "cpuPercent": 71.46,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "71.46%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.05MB / 10.6MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:12.027Z",
+      "t": 165483.0961,
+      "node": "keycloak1",
+      "cpuPercent": 36.88,
+      "memoryMiB": 938.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.88%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.06%",
+        "MemUsage": "938.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.4MB",
+        "PIDs": "88"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:12.027Z",
+      "t": 165483.1226,
+      "node": "keycloak2",
+      "cpuPercent": 77.94,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "77.94%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.09MB / 10.7MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:12.527Z",
+      "t": 165982.8655,
+      "node": "keycloak1",
+      "cpuPercent": 36.88,
+      "memoryMiB": 938.1,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "36.88%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.06%",
+        "MemUsage": "938.1MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.4MB",
+        "PIDs": "88"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:12.527Z",
+      "t": 165982.8793,
+      "node": "keycloak2",
+      "cpuPercent": 77.94,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "77.94%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.09MB / 10.7MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:13.027Z",
+      "t": 166483.001,
+      "node": "keycloak1",
+      "cpuPercent": 59.02,
+      "memoryMiB": 933.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "59.02%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:13.027Z",
+      "t": 166483.0178,
+      "node": "keycloak2",
+      "cpuPercent": 52.86,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.86%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.12MB / 10.7MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:13.527Z",
+      "t": 166982.8295,
+      "node": "keycloak1",
+      "cpuPercent": 59.02,
+      "memoryMiB": 933.7,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "59.02%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.00%",
+        "MemUsage": "933.7MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11MB / 13.4MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:13.527Z",
+      "t": 166982.8449,
+      "node": "keycloak2",
+      "cpuPercent": 52.86,
+      "memoryMiB": 904.9,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "52.86%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.63%",
+        "MemUsage": "904.9MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.12MB / 10.7MB",
+        "PIDs": "80"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:14.027Z",
+      "t": 167482.8779,
+      "node": "keycloak1",
+      "cpuPercent": 82.51,
+      "memoryMiB": 935,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "82.51%",
+        "Container": "keycloak-bench-keycloak1-1",
+        "ID": "e1e3de6b7e4c",
+        "MemPerc": "12.02%",
+        "MemUsage": "935MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak1-1",
+        "NetIO": "11.1MB / 13.5MB",
+        "PIDs": "82"
+      }
+    },
+    {
+      "at": "2026-12-18T22:41:14.027Z",
+      "t": 167482.8931,
+      "node": "keycloak2",
+      "cpuPercent": 40.86,
+      "memoryMiB": 905.3,
+      "raw": {
+        "BlockIO": "131kB / 179MB",
+        "CPUPerc": "40.86%",
+        "Container": "keycloak-bench-keycloak2-1",
+        "ID": "5168eebc2684",
+        "MemPerc": "11.64%",
+        "MemUsage": "905.3MiB / 7.598GiB",
+        "Name": "keycloak-bench-keycloak2-1",
+        "NetIO": "6.16MB / 10.8MB",
+        "PIDs": "83"
+      }
+    }
+  ],
+  "errors": []
+}

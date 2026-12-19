@@ -1,0 +1,38 @@
+x-argon2: &argon2
+  KC_SPI_PASSWORD_HASHING__ARGON2__ITERATIONS: '5'
+  KC_SPI_PASSWORD_HASHING__ARGON2__MEMORY: '7168'
+  KC_SPI_PASSWORD_HASHING__ARGON2__PARALLELISM: '1'
+
+services:
+  keycloak1:
+    environment: *argon2
+    volumes: !override
+      - ./experiments/realms:/opt/keycloak/data/import:ro
+  keycloak2:
+    environment: *argon2
+  bff:
+    image: keycloak-lab-bff
+    build: !reset null
+    environment:
+      EXPERIMENT_REALM: bench-argon2
+    volumes:
+      - ./experiments/bench_app.py:/app/bench_app.py:ro
+    command: [gunicorn, --bind, '0.0.0.0:8000', --threads, '8', 'bench_app:app']
+  bff-pbkdf2:
+    image: keycloak-lab-bff
+    environment:
+      DATABASE_URL: postgresql://requests:requests-lab-db@db:5432/requests
+      PUBLIC_URL: http://localhost:8082
+      PROVIDER_URL: http://keycloak-proxy:8080
+      OIDC_CLIENT_SECRET: lab-requests-bff-secret
+      EXPERIMENT_REALM: bench-pbkdf2
+    volumes:
+      - ./experiments/bench_app.py:/app/bench_app.py:ro
+    command: [gunicorn, --bind, '0.0.0.0:8000', --threads, '8', 'bench_app:app']
+  web:
+    image: keycloak-lab-web
+    build: !reset null
+    volumes:
+      - ./experiments/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - bff-pbkdf2

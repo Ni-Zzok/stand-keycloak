@@ -1,0 +1,35 @@
+NAME                            IMAGE                              COMMAND                  SERVICE          CREATED          STATUS                    PORTS
+keycloak-lab-bff-1              keycloak-lab-bff                   "gunicorn --bind 0.0…"   bff              43 minutes ago   Up 37 seconds             
+keycloak-lab-db-1               postgres:16-bookworm               "docker-entrypoint.s…"   db               43 minutes ago   Up 41 seconds (healthy)   5432/tcp
+keycloak-lab-keycloak-proxy-1   haproxy:3.0.11-alpine              "docker-entrypoint.s…"   keycloak-proxy   43 minutes ago   Up 41 seconds             
+keycloak-lab-keycloak1-1        quay.io/keycloak/keycloak:26.8.3   "/opt/keycloak/bin/k…"   keycloak1        43 minutes ago   Up 37 seconds (healthy)   8080/tcp, 8443/tcp, 9000/tcp
+keycloak-lab-keycloak2-1        quay.io/keycloak/keycloak:26.8.3   "/opt/keycloak/bin/k…"   keycloak2        43 minutes ago   Up 26 seconds (healthy)   8080/tcp, 8443/tcp, 9000/tcp
+keycloak-lab-web-1              keycloak-lab-web                   "/docker-entrypoint.…"   web              43 minutes ago   Up 37 seconds             127.0.0.1:8082->80/tcp
+                  id                  |                subject                 | status 
+--------------------------------------+----------------------------------------+--------
+ 6e88d68a-a3fc-40c7-b6f3-1333c6f3a951 | Проверка стенда 18.12.2026 — employee1 | open
+ 7a189af7-e909-4226-9291-87ea291df425 | Проверка стенда 18.12.2026 — employee2 | closed
+(2 rows)
+
+   name   |    password_policy    
+----------+-----------------------
+ master   | 
+ requests | hashAlgorithm(argon2)
+(2 rows)
+
+200
+200
+200
+200
+keycloak-proxy-1  | 2026-12-18T22:50:28.315798168Z Server keycloak_nodes/keycloak2 administratively READY thanks to valid DNS answer.
+keycloak-proxy-1  | 2026-12-18T22:50:28.315806721Z [WARNING]  (8) : keycloak_nodes/keycloak2: IP changed from '(none)' to '172.20.0.7' by 'docker/embedded'.
+keycloak-proxy-1  | 2026-12-18T22:50:28.315819754Z [WARNING]  (8) : Server keycloak_nodes/keycloak2 ('keycloak2') is UP/READY (resolves again).
+keycloak-proxy-1  | 2026-12-18T22:50:28.315821791Z [WARNING]  (8) : Server keycloak_nodes/keycloak2 administratively READY thanks to valid DNS answer.
+keycloak-proxy-1  | 2026-12-18T22:50:29.416829361Z [WARNING]  (8) : Server keycloak_nodes/keycloak2 is DOWN, reason: Layer4 connection problem, info: "Connection refused", check duration: 0ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+keycloak-proxy-1  | 2026-12-18T22:50:29.416836531Z Server keycloak_nodes/keycloak2 is DOWN, reason: Layer4 connection problem, info: "Connection refused", check duration: 0ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+keycloak-proxy-1  | 2026-12-18T22:50:37.579591712Z [WARNING]  (8) : Server keycloak_nodes/keycloak2 is UP, reason: Layer7 check passed, code: 200, check duration: 5ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+keycloak-proxy-1  | 2026-12-18T22:50:37.579591736Z Server keycloak_nodes/keycloak2 is UP, reason: Layer7 check passed, code: 200, check duration: 5ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+keycloak-proxy-1  | 2026-12-18T22:50:54.837606904Z GET /realms/requests/.well-known/openid-configuration 200 keycloak_nodes/keycloak1
+keycloak-proxy-1  | 2026-12-18T22:50:55.011218371Z GET /realms/requests/.well-known/openid-configuration 200 keycloak_nodes/keycloak2
+keycloak-proxy-1  | 2026-12-18T22:50:55.039610480Z GET /realms/requests/.well-known/openid-configuration 200 keycloak_nodes/keycloak1
+keycloak-proxy-1  | 2026-12-18T22:50:55.066249711Z GET /realms/requests/.well-known/openid-configuration 200 keycloak_nodes/keycloak2

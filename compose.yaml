@@ -1,0 +1,82 @@
+name: keycloak-lab
+
+x-keycloak: &keycloak
+  image: quay.io/keycloak/keycloak:26.8.3
+  environment:
+    KC_DB: postgres
+    KC_DB_URL: jdbc:postgresql://db:5432/keycloak
+    KC_DB_USERNAME: keycloak
+    KC_DB_PASSWORD: keycloak-lab-db
+    KC_HTTP_ENABLED: "true"
+    KC_HOSTNAME: http://localhost:8082
+    KC_PROXY_HEADERS: xforwarded
+    KC_HEALTH_ENABLED: "true"
+    KC_METRICS_ENABLED: "true"
+    KC_EVENT_METRICS_USER_ENABLED: "true"
+  healthcheck:
+    test: ["CMD", "bash", "-ec", "exec 3<>/dev/tcp/127.0.0.1/9000; printf 'HEAD /health/ready HTTP/1.0\\r\\n\\r\\n' >&3; grep -q '^HTTP/1.[01] 200' <&3"]
+    interval: 3s
+    timeout: 3s
+    retries: 20
+    start_period: 60s
+
+services:
+  db:
+    image: postgres:16-bookworm
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: postgres-lab-db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  keycloak1:
+    <<: *keycloak
+    command: ["start", "--import-realm"]
+    volumes:
+      - ./keycloak/requests-realm.json:/opt/keycloak/data/import/requests-realm.json:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  keycloak2:
+    <<: *keycloak
+    command: ["start"]
+    depends_on:
+      db:
+        condition: service_healthy
+      keycloak1:
+        condition: service_healthy
+
+  keycloak-proxy:
+    image: haproxy:3.0.11-alpine
+    volumes:
+      - ./keycloak/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+
+  bff:
+    build: ./bff
+    environment:
+      DATABASE_URL: postgresql://requests:requests-lab-db@db:5432/requests
+      PUBLIC_URL: http://localhost:8082
+      PROVIDER_URL: http://keycloak-proxy:8080
+      OIDC_CLIENT_SECRET: lab-requests-bff-secret
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8082:80"
+    depends_on:
+      - bff
+      - keycloak-proxy
+
+volumes:
+  pgdata:

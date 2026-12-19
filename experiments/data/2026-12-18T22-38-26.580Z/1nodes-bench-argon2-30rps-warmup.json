@@ -1,0 +1,5408 @@
+{
+  "start": 523987.3695,
+  "end": 533987.3695,
+  "utc": "2026-12-18T22:47:10.532Z",
+  "drainMs": 22.039999999920838,
+  "results": [
+    {
+      "i": 0,
+      "username": "bench-001",
+      "scheduledMs": 0,
+      "startedMs": 0.0079000000259839,
+      "endedMs": 66.01080000004731,
+      "scheduleLagMs": 0.0079000000259839,
+      "latencyMs": 66.00290000002133,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 1,
+      "username": "bench-002",
+      "scheduledMs": 33.333333333333336,
+      "startedMs": 39.87250000005588,
+      "endedMs": 88.30020000005607,
+      "scheduleLagMs": 6.539166666722544,
+      "latencyMs": 48.427700000000186,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 2,
+      "username": "bench-003",
+      "scheduledMs": 66.66666666666667,
+      "startedMs": 66.06320000003325,
+      "endedMs": 117.6488000000245,
+      "scheduleLagMs": -0.6034666666334232,
+      "latencyMs": 51.585599999991246,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 3,
+      "username": "bench-004",
+      "scheduledMs": 100,
+      "startedMs": 100.31300000002375,
+      "endedMs": 171.01820000004955,
+      "scheduleLagMs": 0.3130000000237487,
+      "latencyMs": 70.7052000000258,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 4,
+      "username": "bench-005",
+      "scheduledMs": 133.33333333333334,
+      "startedMs": 132.96900000004098,
+      "endedMs": 196.25480000005336,
+      "scheduleLagMs": -0.3643333332923646,
+      "latencyMs": 63.28580000001239,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 5,
+      "username": "bench-006",
+      "scheduledMs": 166.66666666666666,
+      "startedMs": 168.47390000004089,
+      "endedMs": 232.94330000004265,
+      "scheduleLagMs": 1.8072333333742279,
+      "latencyMs": 64.46940000000177,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 6,
+      "username": "bench-007",
+      "scheduledMs": 200,
+      "startedMs": 209.10020000004442,
+      "endedMs": 265.0104000000283,
+      "scheduleLagMs": 9.100200000044424,
+      "latencyMs": 55.91019999998389,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 7,
+      "username": "bench-008",
+      "scheduledMs": 233.33333333333334,
+      "startedMs": 233.08880000002682,
+      "endedMs": 283.35900000005495,
+      "scheduleLagMs": -0.24453333330652072,
+      "latencyMs": 50.270200000028126,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 8,
+      "username": "bench-009",
+      "scheduledMs": 266.6666666666667,
+      "startedMs": 270.72160000004806,
+      "endedMs": 313.7864000000409,
+      "scheduleLagMs": 4.054933333381371,
+      "latencyMs": 43.06479999999283,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 9,
+      "username": "bench-010",
+      "scheduledMs": 300,
+      "startedMs": 302.08659999998054,
+      "endedMs": 346.17050000006566,
+      "scheduleLagMs": 2.0865999999805354,
+      "latencyMs": 44.08390000008512,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 10,
+      "username": "bench-011",
+      "scheduledMs": 333.3333333333333,
+      "startedMs": 333.1366000000271,
+      "endedMs": 376.4471000000485,
+      "scheduleLagMs": -0.1967333333062129,
+      "latencyMs": 43.31050000002142,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 11,
+      "username": "bench-012",
+      "scheduledMs": 366.6666666666667,
+      "startedMs": 365.5493000000133,
+      "endedMs": 411.60980000003474,
+      "scheduleLagMs": -1.1173666666533677,
+      "latencyMs": 46.06050000002142,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 12,
+      "username": "bench-013",
+      "scheduledMs": 400,
+      "startedMs": 400.5028000000748,
+      "endedMs": 445.1444999999949,
+      "scheduleLagMs": 0.5028000000747852,
+      "latencyMs": 44.64169999992009,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 13,
+      "username": "bench-014",
+      "scheduledMs": 433.3333333333333,
+      "startedMs": 433.50110000005225,
+      "endedMs": 487.6908000000403,
+      "scheduleLagMs": 0.1677666667189328,
+      "latencyMs": 54.18969999998808,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 14,
+      "username": "bench-015",
+      "scheduledMs": 466.6666666666667,
+      "startedMs": 467.7504000000772,
+      "endedMs": 511.2679000000353,
+      "scheduleLagMs": 1.083733333410521,
+      "latencyMs": 43.51749999995809,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 15,
+      "username": "bench-016",
+      "scheduledMs": 500,
+      "startedMs": 500.26960000005784,
+      "endedMs": 544.1564000000362,
+      "scheduleLagMs": 0.26960000005783513,
+      "latencyMs": 43.88679999997839,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 16,
+      "username": "bench-017",
+      "scheduledMs": 533.3333333333334,
+      "startedMs": 532.9722000000183,
+      "endedMs": 576.2062000000733,
+      "scheduleLagMs": -0.3611333333150242,
+      "latencyMs": 43.23400000005495,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 17,
+      "username": "bench-018",
+      "scheduledMs": 566.6666666666666,
+      "startedMs": 573.7666000000318,
+      "endedMs": 617.4871000000858,
+      "scheduleLagMs": 7.099933333365129,
+      "latencyMs": 43.72050000005402,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 18,
+      "username": "bench-019",
+      "scheduledMs": 600,
+      "startedMs": 606.304999999993,
+      "endedMs": 653.2493000000832,
+      "scheduleLagMs": 6.304999999993015,
+      "latencyMs": 46.94430000009015,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 19,
+      "username": "bench-020",
+      "scheduledMs": 633.3333333333334,
+      "startedMs": 639.5760000000591,
+      "endedMs": 694.2001000000746,
+      "scheduleLagMs": 6.242666666725768,
+      "latencyMs": 54.62410000001546,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 20,
+      "username": "bench-021",
+      "scheduledMs": 666.6666666666666,
+      "startedMs": 671.6431000000448,
+      "endedMs": 726.3990999999805,
+      "scheduleLagMs": 4.976433333378168,
+      "latencyMs": 54.75599999993574,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 21,
+      "username": "bench-022",
+      "scheduledMs": 700,
+      "startedMs": 702.1452000000863,
+      "endedMs": 757.3938000000198,
+      "scheduleLagMs": 2.1452000000863336,
+      "latencyMs": 55.248599999933504,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 22,
+      "username": "bench-023",
+      "scheduledMs": 733.3333333333334,
+      "startedMs": 732.7849999999744,
+      "endedMs": 787.5756999999867,
+      "scheduleLagMs": -0.5483333333589826,
+      "latencyMs": 54.79070000001229,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 23,
+      "username": "bench-024",
+      "scheduledMs": 766.6666666666666,
+      "startedMs": 774.713800000085,
+      "endedMs": 821.617200000037,
+      "scheduleLagMs": 8.047133333418401,
+      "latencyMs": 46.903399999951944,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 24,
+      "username": "bench-025",
+      "scheduledMs": 800,
+      "startedMs": 809.164999999979,
+      "endedMs": 853.5024000000558,
+      "scheduleLagMs": 9.164999999979045,
+      "latencyMs": 44.33740000007674,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 25,
+      "username": "bench-026",
+      "scheduledMs": 833.3333333333334,
+      "startedMs": 839.8585999999777,
+      "endedMs": 883.2856000000029,
+      "scheduleLagMs": 6.52526666664437,
+      "latencyMs": 43.427000000025146,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 26,
+      "username": "bench-027",
+      "scheduledMs": 866.6666666666666,
+      "startedMs": 870.8432000000612,
+      "endedMs": 914.6746000000858,
+      "scheduleLagMs": 4.176533333394559,
+      "latencyMs": 43.83140000002459,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 27,
+      "username": "bench-028",
+      "scheduledMs": 900,
+      "startedMs": 901.8559999999707,
+      "endedMs": 946.1862000000547,
+      "scheduleLagMs": 1.8559999999706633,
+      "latencyMs": 44.330200000084005,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 28,
+      "username": "bench-029",
+      "scheduledMs": 933.3333333333334,
+      "startedMs": 935.3918000000413,
+      "endedMs": 979.881400000013,
+      "scheduleLagMs": 2.0584666667078864,
+      "latencyMs": 44.48959999997169,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 29,
+      "username": "bench-030",
+      "scheduledMs": 966.6666666666666,
+      "startedMs": 968.165100000042,
+      "endedMs": 1011.5170000000508,
+      "scheduleLagMs": 1.4984333333753739,
+      "latencyMs": 43.351900000008754,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 30,
+      "username": "bench-031",
+      "scheduledMs": 1000,
+      "startedMs": 1000.977200000023,
+      "endedMs": 1044.5223000000115,
+      "scheduleLagMs": 0.9772000000230037,
+      "latencyMs": 43.54509999998845,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 31,
+      "username": "bench-032",
+      "scheduledMs": 1033.3333333333333,
+      "startedMs": 1032.9201999999932,
+      "endedMs": 1078.6522000000696,
+      "scheduleLagMs": -0.4131333333400562,
+      "latencyMs": 45.73200000007637,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 32,
+      "username": "bench-033",
+      "scheduledMs": 1066.6666666666667,
+      "startedMs": 1067.1074000000372,
+      "endedMs": 1113.371700000076,
+      "scheduleLagMs": 0.4407333333704173,
+      "latencyMs": 46.26430000003893,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 33,
+      "username": "bench-034",
+      "scheduledMs": 1100,
+      "startedMs": 1101.2180999999982,
+      "endedMs": 1148.4732000000658,
+      "scheduleLagMs": 1.2180999999982305,
+      "latencyMs": 47.255100000067614,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 34,
+      "username": "bench-035",
+      "scheduledMs": 1133.3333333333333,
+      "startedMs": 1136.0014000000083,
+      "endedMs": 1183.7015000000247,
+      "scheduleLagMs": 2.6680666666750312,
+      "latencyMs": 47.70010000001639,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 35,
+      "username": "bench-036",
+      "scheduledMs": 1166.6666666666667,
+      "startedMs": 1171.5828999999794,
+      "endedMs": 1219.0778000000282,
+      "scheduleLagMs": 4.916233333312675,
+      "latencyMs": 47.4949000000488,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 36,
+      "username": "bench-037",
+      "scheduledMs": 1200,
+      "startedMs": 1207.3282999999938,
+      "endedMs": 1251.570000000007,
+      "scheduleLagMs": 7.32829999999376,
+      "latencyMs": 44.241700000013225,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 37,
+      "username": "bench-038",
+      "scheduledMs": 1233.3333333333333,
+      "startedMs": 1238.850800000073,
+      "endedMs": 1283.0948000000208,
+      "scheduleLagMs": 5.517466666739665,
+      "latencyMs": 44.243999999947846,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 38,
+      "username": "bench-039",
+      "scheduledMs": 1266.6666666666667,
+      "startedMs": 1269.8102000000072,
+      "endedMs": 1312.2771000000066,
+      "scheduleLagMs": 3.1435333333404287,
+      "latencyMs": 42.46689999999944,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 39,
+      "username": "bench-040",
+      "scheduledMs": 1300,
+      "startedMs": 1300.7146000000066,
+      "endedMs": 1344.647100000002,
+      "scheduleLagMs": 0.7146000000066124,
+      "latencyMs": 43.93249999999534,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 40,
+      "username": "bench-041",
+      "scheduledMs": 1333.3333333333333,
+      "startedMs": 1333.8337000000174,
+      "endedMs": 1378.8491000000504,
+      "scheduleLagMs": 0.5003666666841582,
+      "latencyMs": 45.01540000003297,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 41,
+      "username": "bench-042",
+      "scheduledMs": 1366.6666666666667,
+      "startedMs": 1367.1667000000016,
+      "endedMs": 1412.1021000000765,
+      "scheduleLagMs": 0.5000333333348408,
+      "latencyMs": 44.93540000007488,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 42,
+      "username": "bench-043",
+      "scheduledMs": 1400,
+      "startedMs": 1400.7309999999707,
+      "endedMs": 1445.1839000000036,
+      "scheduleLagMs": 0.7309999999706633,
+      "latencyMs": 44.45290000003297,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 43,
+      "username": "bench-044",
+      "scheduledMs": 1433.3333333333333,
+      "startedMs": 1432.8459000000148,
+      "endedMs": 1485.1596000000718,
+      "scheduleLagMs": -0.4874333333184495,
+      "latencyMs": 52.313700000057,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 44,
+      "username": "bench-045",
+      "scheduledMs": 1466.6666666666667,
+      "startedMs": 1467.8450000000303,
+      "endedMs": 1512.1736999999848,
+      "scheduleLagMs": 1.1783333333635255,
+      "latencyMs": 44.32869999995455,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 45,
+      "username": "bench-046",
+      "scheduledMs": 1500,
+      "startedMs": 1500.3584000000847,
+      "endedMs": 1546.738799999992,
+      "scheduleLagMs": 0.3584000000846572,
+      "latencyMs": 46.38039999990724,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 46,
+      "username": "bench-047",
+      "scheduledMs": 1533.3333333333333,
+      "startedMs": 1534.714399999997,
+      "endedMs": 1581.02290000004,
+      "scheduleLagMs": 1.3810666666638554,
+      "latencyMs": 46.30850000004284,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 47,
+      "username": "bench-048",
+      "scheduledMs": 1566.6666666666667,
+      "startedMs": 1569.5078000000794,
+      "endedMs": 1615.2798000000766,
+      "scheduleLagMs": 2.8411333334126994,
+      "latencyMs": 45.771999999997206,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 48,
+      "username": "bench-049",
+      "scheduledMs": 1600,
+      "startedMs": 1602.727600000042,
+      "endedMs": 1651.2779999999912,
+      "scheduleLagMs": 2.7276000000420026,
+      "latencyMs": 48.55039999994915,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 49,
+      "username": "bench-050",
+      "scheduledMs": 1633.3333333333333,
+      "startedMs": 1639.2241000000504,
+      "endedMs": 1686.635200000077,
+      "scheduleLagMs": 5.890766666717127,
+      "latencyMs": 47.411100000026636,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 50,
+      "username": "bench-051",
+      "scheduledMs": 1666.6666666666667,
+      "startedMs": 1669.427399999986,
+      "endedMs": 1717.6289000000688,
+      "scheduleLagMs": 2.7607333333191946,
+      "latencyMs": 48.20150000008289,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 51,
+      "username": "bench-052",
+      "scheduledMs": 1700,
+      "startedMs": 1705.134400000039,
+      "endedMs": 1753.2801000000327,
+      "scheduleLagMs": 5.134400000039022,
+      "latencyMs": 48.14569999999367,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 52,
+      "username": "bench-053",
+      "scheduledMs": 1733.3333333333333,
+      "startedMs": 1740.9064000000362,
+      "endedMs": 1789.958099999989,
+      "scheduleLagMs": 7.573066666702971,
+      "latencyMs": 49.05169999995269,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 53,
+      "username": "bench-054",
+      "scheduledMs": 1766.6666666666667,
+      "startedMs": 1776.491800000018,
+      "endedMs": 1821.7315999999992,
+      "scheduleLagMs": 9.825133333351232,
+      "latencyMs": 45.23979999998119,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 54,
+      "username": "bench-055",
+      "scheduledMs": 1800,
+      "startedMs": 1807.3849000000046,
+      "endedMs": 1850.3532000000705,
+      "scheduleLagMs": 7.3849000000045635,
+      "latencyMs": 42.96830000006594,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 55,
+      "username": "bench-056",
+      "scheduledMs": 1833.3333333333333,
+      "startedMs": 1837.7711000000709,
+      "endedMs": 1882.2649000000092,
+      "scheduleLagMs": 4.437766666737616,
+      "latencyMs": 44.493799999938346,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 56,
+      "username": "bench-057",
+      "scheduledMs": 1866.6666666666667,
+      "startedMs": 1868.491500000062,
+      "endedMs": 1912.4828000000562,
+      "scheduleLagMs": 1.8248333333951905,
+      "latencyMs": 43.991299999994226,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 57,
+      "username": "bench-058",
+      "scheduledMs": 1900,
+      "startedMs": 1900.818900000013,
+      "endedMs": 1947.011200000008,
+      "scheduleLagMs": 0.8189000000129454,
+      "latencyMs": 46.19229999999516,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 58,
+      "username": "bench-059",
+      "scheduledMs": 1933.3333333333333,
+      "startedMs": 1934.965200000035,
+      "endedMs": 1978.584199999983,
+      "scheduleLagMs": 1.6318666667018533,
+      "latencyMs": 43.618999999947846,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 59,
+      "username": "bench-060",
+      "scheduledMs": 1966.6666666666667,
+      "startedMs": 1967.0594000000856,
+      "endedMs": 2011.6031000000075,
+      "scheduleLagMs": 0.3927333334188461,
+      "latencyMs": 44.543699999921955,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 60,
+      "username": "bench-001",
+      "scheduledMs": 2000,
+      "startedMs": 2000.978599999973,
+      "endedMs": 2045.0843999999925,
+      "scheduleLagMs": 0.9785999999730848,
+      "latencyMs": 44.10580000001937,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 61,
+      "username": "bench-002",
+      "scheduledMs": 2033.3333333333333,
+      "startedMs": 2033.1901000000653,
+      "endedMs": 2078.3603000000003,
+      "scheduleLagMs": -0.14323333326797183,
+      "latencyMs": 45.170199999934994,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 62,
+      "username": "bench-003",
+      "scheduledMs": 2066.6666666666665,
+      "startedMs": 2067.047199999972,
+      "endedMs": 2110.8213000000105,
+      "scheduleLagMs": 0.38053333330526584,
+      "latencyMs": 43.77410000003874,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 63,
+      "username": "bench-004",
+      "scheduledMs": 2100,
+      "startedMs": 2100.1704000000027,
+      "endedMs": 2147.9996999999858,
+      "scheduleLagMs": 0.17040000000270084,
+      "latencyMs": 47.82929999998305,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 64,
+      "username": "bench-005",
+      "scheduledMs": 2133.3333333333335,
+      "startedMs": 2134.134800000058,
+      "endedMs": 2183.745500000019,
+      "scheduleLagMs": 0.8014666667245365,
+      "latencyMs": 49.61069999996107,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 65,
+      "username": "bench-006",
+      "scheduledMs": 2166.6666666666665,
+      "startedMs": 2170.834700000065,
+      "endedMs": 2218.774000000034,
+      "scheduleLagMs": 4.168033333398398,
+      "latencyMs": 47.93929999996908,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 66,
+      "username": "bench-007",
+      "scheduledMs": 2200,
+      "startedMs": 2206.5323000000208,
+      "endedMs": 2250.6884000000427,
+      "scheduleLagMs": 6.5323000000207685,
+      "latencyMs": 44.15610000002198,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 67,
+      "username": "bench-008",
+      "scheduledMs": 2233.3333333333335,
+      "startedMs": 2238.0930999999982,
+      "endedMs": 2282.855099999986,
+      "scheduleLagMs": 4.759766666664746,
+      "latencyMs": 44.76199999998789,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 68,
+      "username": "bench-009",
+      "scheduledMs": 2266.6666666666665,
+      "startedMs": 2269.47840000008,
+      "endedMs": 2313.2045000000508,
+      "scheduleLagMs": 2.8117333334134855,
+      "latencyMs": 43.72609999997076,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 69,
+      "username": "bench-010",
+      "scheduledMs": 2300,
+      "startedMs": 2302.0266999999876,
+      "endedMs": 2346.7281000000075,
+      "scheduleLagMs": 2.0266999999876134,
+      "latencyMs": 44.70140000001993,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 70,
+      "username": "bench-011",
+      "scheduledMs": 2333.3333333333335,
+      "startedMs": 2334.973600000085,
+      "endedMs": 2381.3262000000686,
+      "scheduleLagMs": 1.6402666667513586,
+      "latencyMs": 46.352599999983795,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 71,
+      "username": "bench-012",
+      "scheduledMs": 2366.6666666666665,
+      "startedMs": 2370.0650000000023,
+      "endedMs": 2415.3454000000493,
+      "scheduleLagMs": 3.3983333333358132,
+      "latencyMs": 45.28040000004694,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 72,
+      "username": "bench-013",
+      "scheduledMs": 2400,
+      "startedMs": 2403.916499999992,
+      "endedMs": 2449.7596000000485,
+      "scheduleLagMs": 3.9164999999920838,
+      "latencyMs": 45.84310000005644,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 73,
+      "username": "bench-014",
+      "scheduledMs": 2433.3333333333335,
+      "startedMs": 2436.6218000000226,
+      "endedMs": 2489.3090000000666,
+      "scheduleLagMs": 3.2884666666891462,
+      "latencyMs": 52.68720000004396,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 74,
+      "username": "bench-015",
+      "scheduledMs": 2466.6666666666665,
+      "startedMs": 2470.017700000026,
+      "endedMs": 2515.1470000000554,
+      "scheduleLagMs": 3.3510333333592826,
+      "latencyMs": 45.129300000029616,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 75,
+      "username": "bench-016",
+      "scheduledMs": 2500,
+      "startedMs": 2499.9334999999846,
+      "endedMs": 2550.089900000079,
+      "scheduleLagMs": -0.06650000001536682,
+      "latencyMs": 50.156400000094436,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 76,
+      "username": "bench-017",
+      "scheduledMs": 2533.3333333333335,
+      "startedMs": 2536.4233000000822,
+      "endedMs": 2583.3511999999755,
+      "scheduleLagMs": 3.089966666748751,
+      "latencyMs": 46.92789999989327,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 77,
+      "username": "bench-018",
+      "scheduledMs": 2566.6666666666665,
+      "startedMs": 2571.510500000033,
+      "endedMs": 2615.6562000000267,
+      "scheduleLagMs": 4.843833333366547,
+      "latencyMs": 44.14569999999367,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 78,
+      "username": "bench-019",
+      "scheduledMs": 2600,
+      "startedMs": 2604.2413000000524,
+      "endedMs": 2648.248500000045,
+      "scheduleLagMs": 4.2413000000524335,
+      "latencyMs": 44.007199999992736,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 79,
+      "username": "bench-020",
+      "scheduledMs": 2633.3333333333335,
+      "startedMs": 2636.494699999981,
+      "endedMs": 2684.0301000000327,
+      "scheduleLagMs": 3.1613666666476092,
+      "latencyMs": 47.535400000051595,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 80,
+      "username": "bench-021",
+      "scheduledMs": 2666.6666666666665,
+      "startedMs": 2667.989300000074,
+      "endedMs": 2713.3714000000036,
+      "scheduleLagMs": 1.3226333334073388,
+      "latencyMs": 45.38209999992978,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 81,
+      "username": "bench-022",
+      "scheduledMs": 2700,
+      "startedMs": 2700.876600000018,
+      "endedMs": 2746.002000000037,
+      "scheduleLagMs": 0.8766000000177883,
+      "latencyMs": 45.125400000019,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 82,
+      "username": "bench-023",
+      "scheduledMs": 2733.3333333333335,
+      "startedMs": 2734.8973000000115,
+      "endedMs": 2779.287900000054,
+      "scheduleLagMs": 1.5639666666779704,
+      "latencyMs": 44.39060000004247,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 83,
+      "username": "bench-024",
+      "scheduledMs": 2766.6666666666665,
+      "startedMs": 2766.9000000000815,
+      "endedMs": 2813.187100000039,
+      "scheduleLagMs": 0.23333333341497564,
+      "latencyMs": 46.28709999995772,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 84,
+      "username": "bench-025",
+      "scheduledMs": 2800,
+      "startedMs": 2801.3258000000496,
+      "endedMs": 2846.6453999999794,
+      "scheduleLagMs": 1.3258000000496395,
+      "latencyMs": 45.31959999992978,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 85,
+      "username": "bench-026",
+      "scheduledMs": 2833.3333333333335,
+      "startedMs": 2835.2809000000707,
+      "endedMs": 2880.1614999999874,
+      "scheduleLagMs": 1.9475666667372025,
+      "latencyMs": 44.88059999991674,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 86,
+      "username": "bench-027",
+      "scheduledMs": 2866.6666666666665,
+      "startedMs": 2868.087300000072,
+      "endedMs": 2913.5538000000524,
+      "scheduleLagMs": 1.4206333334054762,
+      "latencyMs": 45.46649999998044,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 87,
+      "username": "bench-028",
+      "scheduledMs": 2900,
+      "startedMs": 2900.888399999996,
+      "endedMs": 2948.181900000025,
+      "scheduleLagMs": 0.8883999999961816,
+      "latencyMs": 47.29350000002887,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 88,
+      "username": "bench-029",
+      "scheduledMs": 2933.3333333333335,
+      "startedMs": 2935.1167000000714,
+      "endedMs": 2979.8886000000057,
+      "scheduleLagMs": 1.7833666667379475,
+      "latencyMs": 44.77189999993425,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 89,
+      "username": "bench-030",
+      "scheduledMs": 2966.6666666666665,
+      "startedMs": 2967.848799999978,
+      "endedMs": 3014.7768000000506,
+      "scheduleLagMs": 1.1821333333114126,
+      "latencyMs": 46.92800000007264,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 90,
+      "username": "bench-031",
+      "scheduledMs": 3000,
+      "startedMs": 3003.5941000000457,
+      "endedMs": 3049.9354000000167,
+      "scheduleLagMs": 3.594100000045728,
+      "latencyMs": 46.34129999997094,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 91,
+      "username": "bench-032",
+      "scheduledMs": 3033.3333333333335,
+      "startedMs": 3037.362400000042,
+      "endedMs": 3086.5120999999926,
+      "scheduleLagMs": 4.0290666667083315,
+      "latencyMs": 49.149699999950826,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 92,
+      "username": "bench-033",
+      "scheduledMs": 3066.6666666666665,
+      "startedMs": 3068.8994999999995,
+      "endedMs": 3114.273899999971,
+      "scheduleLagMs": 2.2328333333330193,
+      "latencyMs": 45.3743999999715,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 93,
+      "username": "bench-034",
+      "scheduledMs": 3100,
+      "startedMs": 3099.5730999999796,
+      "endedMs": 3147.4417999999714,
+      "scheduleLagMs": -0.42690000002039596,
+      "latencyMs": 47.868699999991804,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 94,
+      "username": "bench-035",
+      "scheduledMs": 3133.3333333333335,
+      "startedMs": 3135.7396999999764,
+      "endedMs": 3180.4149000000325,
+      "scheduleLagMs": 2.4063666666429526,
+      "latencyMs": 44.675200000056066,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 95,
+      "username": "bench-036",
+      "scheduledMs": 3166.6666666666665,
+      "startedMs": 3169.2110000000685,
+      "endedMs": 3213.126199999999,
+      "scheduleLagMs": 2.544333333401937,
+      "latencyMs": 43.91519999993034,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 96,
+      "username": "bench-037",
+      "scheduledMs": 3200,
+      "startedMs": 3202.3966000000364,
+      "endedMs": 3246.583900000027,
+      "scheduleLagMs": 2.3966000000364147,
+      "latencyMs": 44.1872999999905,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 97,
+      "username": "bench-038",
+      "scheduledMs": 3233.3333333333335,
+      "startedMs": 3235.1006000000634,
+      "endedMs": 3280.60340000008,
+      "scheduleLagMs": 1.7672666667299382,
+      "latencyMs": 45.50280000001658,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 98,
+      "username": "bench-039",
+      "scheduledMs": 3266.6666666666665,
+      "startedMs": 3268.6039000000455,
+      "endedMs": 3313.627700000012,
+      "scheduleLagMs": 1.9372333333790266,
+      "latencyMs": 45.023799999966286,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 99,
+      "username": "bench-040",
+      "scheduledMs": 3300,
+      "startedMs": 3301.0655000000843,
+      "endedMs": 3348.9610000000685,
+      "scheduleLagMs": 1.0655000000842847,
+      "latencyMs": 47.89549999998417,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 100,
+      "username": "bench-041",
+      "scheduledMs": 3333.3333333333335,
+      "startedMs": 3336.433699999994,
+      "endedMs": 3382.6109999999753,
+      "scheduleLagMs": 3.1003666666606478,
+      "latencyMs": 46.17729999998119,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 101,
+      "username": "bench-042",
+      "scheduledMs": 3366.6666666666665,
+      "startedMs": 3370.837300000072,
+      "endedMs": 3416.2241000000504,
+      "scheduleLagMs": 4.170633333405476,
+      "latencyMs": 45.38679999997839,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 102,
+      "username": "bench-043",
+      "scheduledMs": 3400,
+      "startedMs": 3404.9687000000267,
+      "endedMs": 3448.550300000061,
+      "scheduleLagMs": 4.968700000026729,
+      "latencyMs": 43.581600000034086,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 103,
+      "username": "bench-044",
+      "scheduledMs": 3433.3333333333335,
+      "startedMs": 3437.210699999996,
+      "endedMs": 3487.3966000000364,
+      "scheduleLagMs": 3.8773666666625104,
+      "latencyMs": 50.18590000004042,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 104,
+      "username": "bench-045",
+      "scheduledMs": 3466.6666666666665,
+      "startedMs": 3470.4657000000007,
+      "endedMs": 3514.770000000077,
+      "scheduleLagMs": 3.799033333334137,
+      "latencyMs": 44.30430000007618,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 105,
+      "username": "bench-046",
+      "scheduledMs": 3500,
+      "startedMs": 3501.6855000000796,
+      "endedMs": 3545.5162000000128,
+      "scheduleLagMs": 1.685500000079628,
+      "latencyMs": 43.83069999993313,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 106,
+      "username": "bench-047",
+      "scheduledMs": 3533.3333333333335,
+      "startedMs": 3532.8853000000236,
+      "endedMs": 3575.804700000037,
+      "scheduleLagMs": -0.44803333330992245,
+      "latencyMs": 42.91940000001341,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 107,
+      "username": "bench-048",
+      "scheduledMs": 3566.6666666666665,
+      "startedMs": 3573.867200000037,
+      "endedMs": 3617.561000000045,
+      "scheduleLagMs": 7.200533333370458,
+      "latencyMs": 43.693800000008196,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 108,
+      "username": "bench-049",
+      "scheduledMs": 3600,
+      "startedMs": 3605.9593999999925,
+      "endedMs": 3654.144600000058,
+      "scheduleLagMs": 5.959399999992456,
+      "latencyMs": 48.18520000006538,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 109,
+      "username": "bench-050",
+      "scheduledMs": 3633.3333333333335,
+      "startedMs": 3640.1525000000256,
+      "endedMs": 3690.598600000085,
+      "scheduleLagMs": 6.8191666666921265,
+      "latencyMs": 50.44610000005923,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 110,
+      "username": "bench-051",
+      "scheduledMs": 3666.6666666666665,
+      "startedMs": 3673.280000000086,
+      "endedMs": 3726.366399999999,
+      "scheduleLagMs": 6.613333333419632,
+      "latencyMs": 53.08639999991283,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 111,
+      "username": "bench-052",
+      "scheduledMs": 3700,
+      "startedMs": 3704.2117000000435,
+      "endedMs": 3756.973200000066,
+      "scheduleLagMs": 4.211700000043493,
+      "latencyMs": 52.76150000002235,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 112,
+      "username": "bench-053",
+      "scheduledMs": 3733.3333333333335,
+      "startedMs": 3735.1299,
+      "endedMs": 3782.1021000000765,
+      "scheduleLagMs": 1.796566666666422,
+      "latencyMs": 46.972200000076555,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 113,
+      "username": "bench-054",
+      "scheduledMs": 3766.6666666666665,
+      "startedMs": 3765.8693000000785,
+      "endedMs": 3812.6220999999787,
+      "scheduleLagMs": -0.7973666665880046,
+      "latencyMs": 46.75279999990016,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 114,
+      "username": "bench-055",
+      "scheduledMs": 3800,
+      "startedMs": 3801.7805999999982,
+      "endedMs": 3845.569700000051,
+      "scheduleLagMs": 1.7805999999982305,
+      "latencyMs": 43.78910000005271,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 115,
+      "username": "bench-056",
+      "scheduledMs": 3833.3333333333335,
+      "startedMs": 3833.7358000000822,
+      "endedMs": 3880.521000000008,
+      "scheduleLagMs": 0.40246666674875087,
+      "latencyMs": 46.78519999992568,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 116,
+      "username": "bench-057",
+      "scheduledMs": 3866.6666666666665,
+      "startedMs": 3868.599600000016,
+      "endedMs": 3913.115400000068,
+      "scheduleLagMs": 1.9329333333494105,
+      "latencyMs": 44.51580000005197,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 117,
+      "username": "bench-058",
+      "scheduledMs": 3900,
+      "startedMs": 3901.960299999977,
+      "endedMs": 3946.353000000061,
+      "scheduleLagMs": 1.9602999999769963,
+      "latencyMs": 44.392700000084005,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 118,
+      "username": "bench-059",
+      "scheduledMs": 3933.3333333333335,
+      "startedMs": 3934.811300000001,
+      "endedMs": 3979.8629000000074,
+      "scheduleLagMs": 1.4779666666677258,
+      "latencyMs": 45.05160000000615,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 119,
+      "username": "bench-060",
+      "scheduledMs": 3966.6666666666665,
+      "startedMs": 3967.3036999999895,
+      "endedMs": 4012.584600000002,
+      "scheduleLagMs": 0.637033333322961,
+      "latencyMs": 45.28090000001248,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 120,
+      "username": "bench-001",
+      "scheduledMs": 4000,
+      "startedMs": 4001.423800000048,
+      "endedMs": 4044.336500000034,
+      "scheduleLagMs": 1.4238000000477768,
+      "latencyMs": 42.912699999986216,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 121,
+      "username": "bench-002",
+      "scheduledMs": 4033.3333333333335,
+      "startedMs": 4032.8748999999953,
+      "endedMs": 4080.14380000002,
+      "scheduleLagMs": -0.45843333333823466,
+      "latencyMs": 47.26890000002459,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 122,
+      "username": "bench-003",
+      "scheduledMs": 4066.6666666666665,
+      "startedMs": 4067.559500000032,
+      "endedMs": 4118.317800000019,
+      "scheduleLagMs": 0.8928333333656155,
+      "latencyMs": 50.758299999986775,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 123,
+      "username": "bench-004",
+      "scheduledMs": 4100,
+      "startedMs": 4106.010300000024,
+      "endedMs": 4151.359899999981,
+      "scheduleLagMs": 6.0103000000235625,
+      "latencyMs": 45.34959999995772,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 124,
+      "username": "bench-005",
+      "scheduledMs": 4133.333333333333,
+      "startedMs": 4136.446799999976,
+      "endedMs": 4184.137000000046,
+      "scheduleLagMs": 3.113466666643035,
+      "latencyMs": 47.690200000070035,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 125,
+      "username": "bench-006",
+      "scheduledMs": 4166.666666666667,
+      "startedMs": 4172.452700000082,
+      "endedMs": 4217.46590000001,
+      "scheduleLagMs": 5.786033333414707,
+      "latencyMs": 45.013199999928474,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 126,
+      "username": "bench-007",
+      "scheduledMs": 4200,
+      "startedMs": 4206.486800000013,
+      "endedMs": 4250.834600000002,
+      "scheduleLagMs": 6.486800000013318,
+      "latencyMs": 44.34779999998864,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 127,
+      "username": "bench-008",
+      "scheduledMs": 4233.333333333333,
+      "startedMs": 4238.492900000012,
+      "endedMs": 4283.031900000002,
+      "scheduleLagMs": 5.159566666678984,
+      "latencyMs": 44.538999999989755,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 128,
+      "username": "bench-009",
+      "scheduledMs": 4266.666666666667,
+      "startedMs": 4271.665100000042,
+      "endedMs": 4315.655900000071,
+      "scheduleLagMs": 4.998433333375033,
+      "latencyMs": 43.990800000028685,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 129,
+      "username": "bench-010",
+      "scheduledMs": 4300,
+      "startedMs": 4302.725600000063,
+      "endedMs": 4347.7113000000245,
+      "scheduleLagMs": 2.725600000063423,
+      "latencyMs": 44.98569999996107,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 130,
+      "username": "bench-011",
+      "scheduledMs": 4333.333333333333,
+      "startedMs": 4336.086500000034,
+      "endedMs": 4379.230900000024,
+      "scheduleLagMs": 2.753166666700963,
+      "latencyMs": 43.14439999999013,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 131,
+      "username": "bench-012",
+      "scheduledMs": 4366.666666666667,
+      "startedMs": 4367.388800000015,
+      "endedMs": 4412.925600000017,
+      "scheduleLagMs": 0.7221333333482107,
+      "latencyMs": 45.536800000001676,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 132,
+      "username": "bench-013",
+      "scheduledMs": 4400,
+      "startedMs": 4402.0092000000295,
+      "endedMs": 4447.443800000066,
+      "scheduleLagMs": 2.009200000029523,
+      "latencyMs": 45.43460000003688,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 133,
+      "username": "bench-014",
+      "scheduledMs": 4433.333333333333,
+      "startedMs": 4435.322199999995,
+      "endedMs": 4483.959600000002,
+      "scheduleLagMs": 1.9888666666620338,
+      "latencyMs": 48.63740000000689,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 134,
+      "username": "bench-015",
+      "scheduledMs": 4466.666666666667,
+      "startedMs": 4468.073499999999,
+      "endedMs": 4513.215400000045,
+      "scheduleLagMs": 1.4068333333316332,
+      "latencyMs": 45.14190000004601,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 135,
+      "username": "bench-016",
+      "scheduledMs": 4500,
+      "startedMs": 4501.722400000028,
+      "endedMs": 4547.893199999991,
+      "scheduleLagMs": 1.7224000000278465,
+      "latencyMs": 46.17079999996349,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 136,
+      "username": "bench-017",
+      "scheduledMs": 4533.333333333333,
+      "startedMs": 4535.158200000005,
+      "endedMs": 4577.703900000022,
+      "scheduleLagMs": 1.8248666666722784,
+      "latencyMs": 42.54570000001695,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 137,
+      "username": "bench-018",
+      "scheduledMs": 4566.666666666667,
+      "startedMs": 4566.156200000027,
+      "endedMs": 4610.752299999993,
+      "scheduleLagMs": -0.5104666666402409,
+      "latencyMs": 44.5960999999661,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 138,
+      "username": "bench-019",
+      "scheduledMs": 4600,
+      "startedMs": 4600.108500000031,
+      "endedMs": 4642.686999999976,
+      "scheduleLagMs": 0.1085000000311993,
+      "latencyMs": 42.57849999994505,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 139,
+      "username": "bench-020",
+      "scheduledMs": 4633.333333333333,
+      "startedMs": 4640.2647,
+      "endedMs": 4683.342200000014,
+      "scheduleLagMs": 6.93136666666669,
+      "latencyMs": 43.07750000001397,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 140,
+      "username": "bench-021",
+      "scheduledMs": 4666.666666666667,
+      "startedMs": 4671.432399999991,
+      "endedMs": 4715.900399999984,
+      "scheduleLagMs": 4.765733333323624,
+      "latencyMs": 44.46799999999348,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 141,
+      "username": "bench-022",
+      "scheduledMs": 4700,
+      "startedMs": 4703.699199999974,
+      "endedMs": 4748.5386999999755,
+      "scheduleLagMs": 3.6991999999736436,
+      "latencyMs": 44.83950000000186,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 142,
+      "username": "bench-023",
+      "scheduledMs": 4733.333333333333,
+      "startedMs": 4734.3547000000835,
+      "endedMs": 4777.92160000006,
+      "scheduleLagMs": 1.0213666667505095,
+      "latencyMs": 43.56689999997616,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 143,
+      "username": "bench-024",
+      "scheduledMs": 4766.666666666667,
+      "startedMs": 4767.1342000000295,
+      "endedMs": 4810.648100000049,
+      "scheduleLagMs": 0.4675333333625531,
+      "latencyMs": 43.51390000001993,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 144,
+      "username": "bench-025",
+      "scheduledMs": 4800,
+      "startedMs": 4799.682199999981,
+      "endedMs": 4842.571900000039,
+      "scheduleLagMs": -0.31780000001890585,
+      "latencyMs": 42.88970000005793,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 145,
+      "username": "bench-026",
+      "scheduledMs": 4833.333333333333,
+      "startedMs": 4840.85890000005,
+      "endedMs": 4884.287799999991,
+      "scheduleLagMs": 7.525566666717168,
+      "latencyMs": 43.42889999994077,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 146,
+      "username": "bench-027",
+      "scheduledMs": 4866.666666666667,
+      "startedMs": 4872.770900000061,
+      "endedMs": 4916.954500000051,
+      "scheduleLagMs": 6.104233333394404,
+      "latencyMs": 44.18359999998938,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 147,
+      "username": "bench-028",
+      "scheduledMs": 4900,
+      "startedMs": 4905.031699999992,
+      "endedMs": 4949.36870000005,
+      "scheduleLagMs": 5.03169999999227,
+      "latencyMs": 44.33700000005774,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 148,
+      "username": "bench-029",
+      "scheduledMs": 4933.333333333333,
+      "startedMs": 4935.7579999999725,
+      "endedMs": 4979.422500000044,
+      "scheduleLagMs": 2.424666666639496,
+      "latencyMs": 43.66450000007171,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 149,
+      "username": "bench-030",
+      "scheduledMs": 4966.666666666667,
+      "startedMs": 4967.405599999998,
+      "endedMs": 5014.244000000006,
+      "scheduleLagMs": 0.7389333333312607,
+      "latencyMs": 46.83840000000782,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 150,
+      "username": "bench-031",
+      "scheduledMs": 5000,
+      "startedMs": 5000.405700000061,
+      "endedMs": 5047.289000000048,
+      "scheduleLagMs": 0.4057000000611879,
+      "latencyMs": 46.883299999986775,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 151,
+      "username": "bench-032",
+      "scheduledMs": 5033.333333333333,
+      "startedMs": 5033.97159999999,
+      "endedMs": 5086.364100000064,
+      "scheduleLagMs": 0.6382666666568184,
+      "latencyMs": 52.392500000074506,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 152,
+      "username": "bench-033",
+      "scheduledMs": 5066.666666666667,
+      "startedMs": 5073.357100000081,
+      "endedMs": 5122.670300000056,
+      "scheduleLagMs": 6.690433333414148,
+      "latencyMs": 49.31319999997504,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 153,
+      "username": "bench-034",
+      "scheduledMs": 5100,
+      "startedMs": 5108.065899999987,
+      "endedMs": 5156.567900000082,
+      "scheduleLagMs": 8.065899999986868,
+      "latencyMs": 48.502000000094995,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 154,
+      "username": "bench-035",
+      "scheduledMs": 5133.333333333333,
+      "startedMs": 5140.078500000003,
+      "endedMs": 5187.8359000000055,
+      "scheduleLagMs": 6.7451666666702295,
+      "latencyMs": 47.757400000002235,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 155,
+      "username": "bench-036",
+      "scheduledMs": 5166.666666666667,
+      "startedMs": 5170.631700000085,
+      "endedMs": 5220.539000000048,
+      "scheduleLagMs": 3.9650333334184324,
+      "latencyMs": 49.90729999996256,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 156,
+      "username": "bench-037",
+      "scheduledMs": 5200,
+      "startedMs": 5201.689700000046,
+      "endedMs": 5243.976100000029,
+      "scheduleLagMs": 1.6897000000462867,
+      "latencyMs": 42.28639999998268,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 157,
+      "username": "bench-038",
+      "scheduledMs": 5233.333333333333,
+      "startedMs": 5232.933800000057,
+      "endedMs": 5276.510300000024,
+      "scheduleLagMs": -0.3995333332759401,
+      "latencyMs": 43.57649999996647,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 158,
+      "username": "bench-039",
+      "scheduledMs": 5266.666666666667,
+      "startedMs": 5265.703000000038,
+      "endedMs": 5308.572199999995,
+      "scheduleLagMs": -0.9636666666292513,
+      "latencyMs": 42.869199999957345,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 159,
+      "username": "bench-040",
+      "scheduledMs": 5300,
+      "startedMs": 5306.888700000069,
+      "endedMs": 5351.520500000042,
+      "scheduleLagMs": 6.8887000000686385,
+      "latencyMs": 44.63179999997374,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 160,
+      "username": "bench-041",
+      "scheduledMs": 5333.333333333333,
+      "startedMs": 5338.865400000068,
+      "endedMs": 5383.547500000044,
+      "scheduleLagMs": 5.532066666734863,
+      "latencyMs": 44.682099999976344,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 161,
+      "username": "bench-042",
+      "scheduledMs": 5366.666666666667,
+      "startedMs": 5371.578200000047,
+      "endedMs": 5417.5218999999925,
+      "scheduleLagMs": 4.911533333380248,
+      "latencyMs": 45.94369999994524,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 162,
+      "username": "bench-043",
+      "scheduledMs": 5400,
+      "startedMs": 5403.781499999983,
+      "endedMs": 5457.058600000048,
+      "scheduleLagMs": 3.7814999999827705,
+      "latencyMs": 53.27710000006482,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 163,
+      "username": "bench-044",
+      "scheduledMs": 5433.333333333333,
+      "startedMs": 5434.68690000003,
+      "endedMs": 5485.347100000072,
+      "scheduleLagMs": 1.353566666696679,
+      "latencyMs": 50.660200000042096,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 164,
+      "username": "bench-045",
+      "scheduledMs": 5466.666666666667,
+      "startedMs": 5472.289300000004,
+      "endedMs": 5517.8670000000275,
+      "scheduleLagMs": 5.622633333337035,
+      "latencyMs": 45.57770000002347,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 165,
+      "username": "bench-046",
+      "scheduledMs": 5500,
+      "startedMs": 5506.6338000000105,
+      "endedMs": 5551.325200000021,
+      "scheduleLagMs": 6.633800000010524,
+      "latencyMs": 44.69140000001062,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 166,
+      "username": "bench-047",
+      "scheduledMs": 5533.333333333333,
+      "startedMs": 5540.066500000015,
+      "endedMs": 5584.453099999984,
+      "scheduleLagMs": 6.733166666682337,
+      "latencyMs": 44.386599999968894,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 167,
+      "username": "bench-048",
+      "scheduledMs": 5566.666666666667,
+      "startedMs": 5573.132099999988,
+      "endedMs": 5619.814300000027,
+      "scheduleLagMs": 6.465433333321016,
+      "latencyMs": 46.6822000000393,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 168,
+      "username": "bench-049",
+      "scheduledMs": 5600,
+      "startedMs": 5603.138199999987,
+      "endedMs": 5647.452600000019,
+      "scheduleLagMs": 3.138199999986682,
+      "latencyMs": 44.31440000003204,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 169,
+      "username": "bench-050",
+      "scheduledMs": 5633.333333333333,
+      "startedMs": 5633.713900000032,
+      "endedMs": 5679.779500000004,
+      "scheduleLagMs": 0.38056666669854167,
+      "latencyMs": 46.06559999997262,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 170,
+      "username": "bench-051",
+      "scheduledMs": 5666.666666666667,
+      "startedMs": 5667.98139999999,
+      "endedMs": 5712.312300000049,
+      "scheduleLagMs": 1.3147333333226925,
+      "latencyMs": 44.330900000059046,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 171,
+      "username": "bench-052",
+      "scheduledMs": 5700,
+      "startedMs": 5700.770300000033,
+      "endedMs": 5745.92550000007,
+      "scheduleLagMs": 0.7703000000328757,
+      "latencyMs": 45.15520000003744,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 172,
+      "username": "bench-053",
+      "scheduledMs": 5733.333333333333,
+      "startedMs": 5734.033600000024,
+      "endedMs": 5782.424400000076,
+      "scheduleLagMs": 0.7002666666912774,
+      "latencyMs": 48.39080000005197,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 173,
+      "username": "bench-054",
+      "scheduledMs": 5766.666666666667,
+      "startedMs": 5768.9467000000295,
+      "endedMs": 5819.108500000031,
+      "scheduleLagMs": 2.280033333362553,
+      "latencyMs": 50.161800000001676,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 174,
+      "username": "bench-055",
+      "scheduledMs": 5800,
+      "startedMs": 5803.366700000071,
+      "endedMs": 5854.012400000065,
+      "scheduleLagMs": 3.3667000000714324,
+      "latencyMs": 50.64569999999367,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 175,
+      "username": "bench-056",
+      "scheduledMs": 5833.333333333333,
+      "startedMs": 5834.280199999979,
+      "endedMs": 5883.323900000018,
+      "scheduleLagMs": 0.9468666666462013,
+      "latencyMs": 49.04370000003837,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 176,
+      "username": "bench-057",
+      "scheduledMs": 5866.666666666667,
+      "startedMs": 5870.407599999977,
+      "endedMs": 5917.2285000000265,
+      "scheduleLagMs": 3.7409333333098402,
+      "latencyMs": 46.82090000004973,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 177,
+      "username": "bench-058",
+      "scheduledMs": 5900,
+      "startedMs": 5904.909999999974,
+      "endedMs": 5950.472499999974,
+      "scheduleLagMs": 4.909999999974389,
+      "latencyMs": 45.5625,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 178,
+      "username": "bench-059",
+      "scheduledMs": 5933.333333333333,
+      "startedMs": 5938.97139999998,
+      "endedMs": 5986.22020000004,
+      "scheduleLagMs": 5.638066666647319,
+      "latencyMs": 47.24880000005942,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 179,
+      "username": "bench-060",
+      "scheduledMs": 5966.666666666667,
+      "startedMs": 5973.290100000042,
+      "endedMs": 6017.824399999983,
+      "scheduleLagMs": 6.623433333375033,
+      "latencyMs": 44.53429999994114,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 180,
+      "username": "bench-001",
+      "scheduledMs": 6000,
+      "startedMs": 6004.6954999999725,
+      "endedMs": 6048.311999999976,
+      "scheduleLagMs": 4.695499999972526,
+      "latencyMs": 43.616500000003725,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 181,
+      "username": "bench-002",
+      "scheduledMs": 6033.333333333333,
+      "startedMs": 6035.480900000024,
+      "endedMs": 6079.441799999971,
+      "scheduleLagMs": 2.147566666691091,
+      "latencyMs": 43.96089999994729,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 182,
+      "username": "bench-003",
+      "scheduledMs": 6066.666666666667,
+      "startedMs": 6066.443600000057,
+      "endedMs": 6109.451700000034,
+      "scheduleLagMs": -0.22306666661006602,
+      "latencyMs": 43.008099999977276,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 183,
+      "username": "bench-004",
+      "scheduledMs": 6100,
+      "startedMs": 6107.630599999975,
+      "endedMs": 6151.01720000006,
+      "scheduleLagMs": 7.630599999974947,
+      "latencyMs": 43.38660000008531,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 184,
+      "username": "bench-005",
+      "scheduledMs": 6133.333333333333,
+      "startedMs": 6139.2744999999995,
+      "endedMs": 6184.816999999981,
+      "scheduleLagMs": 5.941166666666504,
+      "latencyMs": 45.54249999998137,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 185,
+      "username": "bench-006",
+      "scheduledMs": 6166.666666666667,
+      "startedMs": 6172.8343999999925,
+      "endedMs": 6216.942800000019,
+      "scheduleLagMs": 6.1677333333254865,
+      "latencyMs": 44.10840000002645,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 186,
+      "username": "bench-007",
+      "scheduledMs": 6200,
+      "startedMs": 6205.415500000061,
+      "endedMs": 6248.4228,
+      "scheduleLagMs": 5.415500000061002,
+      "latencyMs": 43.00729999993928,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 187,
+      "username": "bench-008",
+      "scheduledMs": 6233.333333333333,
+      "startedMs": 6236.126400000008,
+      "endedMs": 6279.311099999992,
+      "scheduleLagMs": 2.7930666666752586,
+      "latencyMs": 43.18469999998342,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 188,
+      "username": "bench-009",
+      "scheduledMs": 6266.666666666667,
+      "startedMs": 6267.874699999986,
+      "endedMs": 6309.826000000059,
+      "scheduleLagMs": 1.208033333318781,
+      "latencyMs": 41.95130000007339,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 189,
+      "username": "bench-010",
+      "scheduledMs": 6300,
+      "startedMs": 6299.12300000008,
+      "endedMs": 6341.373100000026,
+      "scheduleLagMs": -0.8769999999203719,
+      "latencyMs": 42.25009999994654,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 190,
+      "username": "bench-011",
+      "scheduledMs": 6333.333333333333,
+      "startedMs": 6339.872299999988,
+      "endedMs": 6382.072300000058,
+      "scheduleLagMs": 6.538966666655142,
+      "latencyMs": 42.20000000006985,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 191,
+      "username": "bench-012",
+      "scheduledMs": 6366.666666666667,
+      "startedMs": 6370.684999999998,
+      "endedMs": 6415.015100000019,
+      "scheduleLagMs": 4.018333333330702,
+      "latencyMs": 44.33010000002105,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 192,
+      "username": "bench-013",
+      "scheduledMs": 6400,
+      "startedMs": 6403.98119999998,
+      "endedMs": 6446.501199999999,
+      "scheduleLagMs": 3.981199999980163,
+      "latencyMs": 42.52000000001863,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 193,
+      "username": "bench-014",
+      "scheduledMs": 6433.333333333333,
+      "startedMs": 6435.289999999979,
+      "endedMs": 6481.988100000017,
+      "scheduleLagMs": 1.956666666646015,
+      "latencyMs": 46.69810000003781,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 194,
+      "username": "bench-015",
+      "scheduledMs": 6466.666666666667,
+      "startedMs": 6466.769400000048,
+      "endedMs": 6509.580900000001,
+      "scheduleLagMs": 0.10273333338136581,
+      "latencyMs": 42.8114999999525,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 195,
+      "username": "bench-016",
+      "scheduledMs": 6500,
+      "startedMs": 6508.023700000078,
+      "endedMs": 6551.712600000028,
+      "scheduleLagMs": 8.023700000077952,
+      "latencyMs": 43.68889999995008,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 196,
+      "username": "bench-017",
+      "scheduledMs": 6533.333333333333,
+      "startedMs": 6539.430800000031,
+      "endedMs": 6584.035700000066,
+      "scheduleLagMs": 6.097466666697983,
+      "latencyMs": 44.60490000003483,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 197,
+      "username": "bench-018",
+      "scheduledMs": 6566.666666666667,
+      "startedMs": 6572.853000000061,
+      "endedMs": 6617.7978,
+      "scheduleLagMs": 6.186333333394032,
+      "latencyMs": 44.94479999993928,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 198,
+      "username": "bench-019",
+      "scheduledMs": 6600,
+      "startedMs": 6605.877700000012,
+      "endedMs": 6649.643400000001,
+      "scheduleLagMs": 5.877700000011828,
+      "latencyMs": 43.76569999998901,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 199,
+      "username": "bench-020",
+      "scheduledMs": 6633.333333333333,
+      "startedMs": 6637.878800000006,
+      "endedMs": 6680.960000000021,
+      "scheduleLagMs": 4.545466666672837,
+      "latencyMs": 43.08120000001509,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 200,
+      "username": "bench-021",
+      "scheduledMs": 6666.666666666667,
+      "startedMs": 6668.686999999976,
+      "endedMs": 6711.334600000002,
+      "scheduleLagMs": 2.0203333333092814,
+      "latencyMs": 42.647600000025705,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 201,
+      "username": "bench-022",
+      "scheduledMs": 6700,
+      "startedMs": 6700.386500000081,
+      "endedMs": 6745.997600000061,
+      "scheduleLagMs": 0.3865000000805594,
+      "latencyMs": 45.61109999998007,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 202,
+      "username": "bench-023",
+      "scheduledMs": 6733.333333333333,
+      "startedMs": 6734.540399999998,
+      "endedMs": 6776.349899999972,
+      "scheduleLagMs": 1.207066666665014,
+      "latencyMs": 41.80949999997392,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 203,
+      "username": "bench-024",
+      "scheduledMs": 6766.666666666667,
+      "startedMs": 6773.973500000022,
+      "endedMs": 6818.393400000001,
+      "scheduleLagMs": 7.306833333354916,
+      "latencyMs": 44.41989999997895,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 204,
+      "username": "bench-025",
+      "scheduledMs": 6800,
+      "startedMs": 6806.161000000022,
+      "endedMs": 6850.345400000049,
+      "scheduleLagMs": 6.161000000021886,
+      "latencyMs": 44.18440000002738,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 205,
+      "username": "bench-026",
+      "scheduledMs": 6833.333333333333,
+      "startedMs": 6837.334700000065,
+      "endedMs": 6879.641200000013,
+      "scheduleLagMs": 4.001366666731883,
+      "latencyMs": 42.306499999947846,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 206,
+      "username": "bench-027",
+      "scheduledMs": 6866.666666666667,
+      "startedMs": 6868.031499999983,
+      "endedMs": 6910.002800000075,
+      "scheduleLagMs": 1.3648333333158007,
+      "latencyMs": 41.971300000092015,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 207,
+      "username": "bench-028",
+      "scheduledMs": 6900,
+      "startedMs": 6899.40610000008,
+      "endedMs": 6942.057300000044,
+      "scheduleLagMs": -0.5938999999198131,
+      "latencyMs": 42.651199999963865,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 208,
+      "username": "bench-029",
+      "scheduledMs": 6933.333333333333,
+      "startedMs": 6939.855800000078,
+      "endedMs": 6983.421299999987,
+      "scheduleLagMs": 6.522466666744549,
+      "latencyMs": 43.56549999990966,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 209,
+      "username": "bench-030",
+      "scheduledMs": 6966.666666666667,
+      "startedMs": 6971.934700000042,
+      "endedMs": 7015.161400000041,
+      "scheduleLagMs": 5.26803333337466,
+      "latencyMs": 43.226699999999255,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 210,
+      "username": "bench-031",
+      "scheduledMs": 7000,
+      "startedMs": 7004.537900000054,
+      "endedMs": 7045.613100000017,
+      "scheduleLagMs": 4.537900000053924,
+      "latencyMs": 41.07519999996293,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 211,
+      "username": "bench-032",
+      "scheduledMs": 7033.333333333333,
+      "startedMs": 7034.677199999976,
+      "endedMs": 7077.881700000085,
+      "scheduleLagMs": 1.3438666666434074,
+      "latencyMs": 43.204500000108965,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 212,
+      "username": "bench-033",
+      "scheduledMs": 7066.666666666667,
+      "startedMs": 7066.221300000034,
+      "endedMs": 7108.247299999988,
+      "scheduleLagMs": -0.4453666666331628,
+      "latencyMs": 42.025999999954365,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 213,
+      "username": "bench-034",
+      "scheduledMs": 7100,
+      "startedMs": 7106.492099999974,
+      "endedMs": 7149.009699999995,
+      "scheduleLagMs": 6.492099999974016,
+      "latencyMs": 42.51760000002105,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 214,
+      "username": "bench-035",
+      "scheduledMs": 7133.333333333333,
+      "startedMs": 7137.332100000058,
+      "endedMs": 7182.006600000022,
+      "scheduleLagMs": 3.998766666724805,
+      "latencyMs": 44.67449999996461,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 215,
+      "username": "bench-036",
+      "scheduledMs": 7166.666666666667,
+      "startedMs": 7169.85340000008,
+      "endedMs": 7213.742099999974,
+      "scheduleLagMs": 3.1867333334130308,
+      "latencyMs": 43.888699999894015,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 216,
+      "username": "bench-037",
+      "scheduledMs": 7200,
+      "startedMs": 7201.759699999995,
+      "endedMs": 7247.157799999986,
+      "scheduleLagMs": 1.759699999995064,
+      "latencyMs": 45.398099999991246,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 217,
+      "username": "bench-038",
+      "scheduledMs": 7233.333333333333,
+      "startedMs": 7234.619800000044,
+      "endedMs": 7280.69490000006,
+      "scheduleLagMs": 1.2864666667110214,
+      "latencyMs": 46.07510000001639,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 218,
+      "username": "bench-039",
+      "scheduledMs": 7266.666666666667,
+      "startedMs": 7266.370500000019,
+      "endedMs": 7309.233000000066,
+      "scheduleLagMs": -0.2961666666478777,
+      "latencyMs": 42.862500000046566,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 219,
+      "username": "bench-040",
+      "scheduledMs": 7300,
+      "startedMs": 7307.684500000032,
+      "endedMs": 7350.731300000043,
+      "scheduleLagMs": 7.684500000032131,
+      "latencyMs": 43.04680000001099,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 220,
+      "username": "bench-041",
+      "scheduledMs": 7333.333333333333,
+      "startedMs": 7339.494600000035,
+      "endedMs": 7384.436000000045,
+      "scheduleLagMs": 6.161266666701522,
+      "latencyMs": 44.94140000001062,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 221,
+      "username": "bench-042",
+      "scheduledMs": 7366.666666666667,
+      "startedMs": 7372.658200000005,
+      "endedMs": 7417.4443999999785,
+      "scheduleLagMs": 5.991533333338339,
+      "latencyMs": 44.78619999997318,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 222,
+      "username": "bench-043",
+      "scheduledMs": 7400,
+      "startedMs": 7405.191999999981,
+      "endedMs": 7449.845700000005,
+      "scheduleLagMs": 5.191999999980908,
+      "latencyMs": 44.6537000000244,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 223,
+      "username": "bench-044",
+      "scheduledMs": 7433.333333333333,
+      "startedMs": 7435.949199999974,
+      "endedMs": 7483.390000000072,
+      "scheduleLagMs": 2.6158666666406134,
+      "latencyMs": 47.440800000098534,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 224,
+      "username": "bench-045",
+      "scheduledMs": 7466.666666666667,
+      "startedMs": 7465.9463000000105,
+      "endedMs": 7512.309700000042,
+      "scheduleLagMs": -0.7203666666564459,
+      "latencyMs": 46.363400000031106,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 225,
+      "username": "bench-046",
+      "scheduledMs": 7500,
+      "startedMs": 7501.430100000056,
+      "endedMs": 7543.626400000008,
+      "scheduleLagMs": 1.4301000000559725,
+      "latencyMs": 42.196299999952316,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 226,
+      "username": "bench-047",
+      "scheduledMs": 7533.333333333333,
+      "startedMs": 7533.432100000035,
+      "endedMs": 7575.385200000077,
+      "scheduleLagMs": 0.0987666667015219,
+      "latencyMs": 41.95310000004247,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 227,
+      "username": "bench-048",
+      "scheduledMs": 7566.666666666667,
+      "startedMs": 7573.169400000072,
+      "endedMs": 7616.343500000017,
+      "scheduleLagMs": 6.502733333404649,
+      "latencyMs": 43.17409999994561,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 228,
+      "username": "bench-049",
+      "scheduledMs": 7600,
+      "startedMs": 7604.529500000004,
+      "endedMs": 7648.638600000006,
+      "scheduleLagMs": 4.529500000004191,
+      "latencyMs": 44.10910000000149,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 229,
+      "username": "bench-050",
+      "scheduledMs": 7633.333333333333,
+      "startedMs": 7635.309500000032,
+      "endedMs": 7681.116900000081,
+      "scheduleLagMs": 1.9761666666991005,
+      "latencyMs": 45.8074000000488,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 230,
+      "username": "bench-051",
+      "scheduledMs": 7666.666666666667,
+      "startedMs": 7669.926500000001,
+      "endedMs": 7714.248900000064,
+      "scheduleLagMs": 3.259833333334427,
+      "latencyMs": 44.32240000006277,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 231,
+      "username": "bench-052",
+      "scheduledMs": 7700,
+      "startedMs": 7703.455299999972,
+      "endedMs": 7748.45060000004,
+      "scheduleLagMs": 3.4552999999723397,
+      "latencyMs": 44.9953000000678,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 232,
+      "username": "bench-053",
+      "scheduledMs": 7733.333333333333,
+      "startedMs": 7736.926600000064,
+      "endedMs": 7780.295600000012,
+      "scheduleLagMs": 3.593266666731324,
+      "latencyMs": 43.368999999947846,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 233,
+      "username": "bench-054",
+      "scheduledMs": 7766.666666666667,
+      "startedMs": 7769.012900000031,
+      "endedMs": 7818.278700000083,
+      "scheduleLagMs": 2.3462333333636707,
+      "latencyMs": 49.26580000005197,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 234,
+      "username": "bench-055",
+      "scheduledMs": 7800,
+      "startedMs": 7802.746700000076,
+      "endedMs": 7848.584199999983,
+      "scheduleLagMs": 2.746700000076089,
+      "latencyMs": 45.83749999990687,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 235,
+      "username": "bench-056",
+      "scheduledMs": 7833.333333333333,
+      "startedMs": 7836.281400000036,
+      "endedMs": 7879.181500000006,
+      "scheduleLagMs": 2.9480666667031983,
+      "latencyMs": 42.900099999969825,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 236,
+      "username": "bench-057",
+      "scheduledMs": 7866.666666666667,
+      "startedMs": 7867.211000000068,
+      "endedMs": 7908.380500000028,
+      "scheduleLagMs": 0.5443333334014824,
+      "latencyMs": 41.16949999995995,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 237,
+      "username": "bench-058",
+      "scheduledMs": 7900,
+      "startedMs": 7906.866500000062,
+      "endedMs": 7948.582100000058,
+      "scheduleLagMs": 6.866500000061933,
+      "latencyMs": 41.7155999999959,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 238,
+      "username": "bench-059",
+      "scheduledMs": 7933.333333333333,
+      "startedMs": 7937.210000000021,
+      "endedMs": 7981.270700000052,
+      "scheduleLagMs": 3.8766666666879246,
+      "latencyMs": 44.06070000003092,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 239,
+      "username": "bench-060",
+      "scheduledMs": 7966.666666666667,
+      "startedMs": 7969.713300000003,
+      "endedMs": 8013.059500000032,
+      "scheduleLagMs": 3.0466333333361035,
+      "latencyMs": 43.34620000002906,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 240,
+      "username": "bench-001",
+      "scheduledMs": 8000,
+      "startedMs": 8002.309599999979,
+      "endedMs": 8043.409000000043,
+      "scheduleLagMs": 2.3095999999786727,
+      "latencyMs": 41.099400000064634,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 241,
+      "username": "bench-002",
+      "scheduledMs": 8033.333333333333,
+      "startedMs": 8032.740600000077,
+      "endedMs": 8075.138900000078,
+      "scheduleLagMs": -0.5927333332556373,
+      "latencyMs": 42.398300000000745,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 242,
+      "username": "bench-003",
+      "scheduledMs": 8066.666666666667,
+      "startedMs": 8066.9598000000115,
+      "endedMs": 8109.190100000065,
+      "scheduleLagMs": 0.29313333334448544,
+      "latencyMs": 42.23030000005383,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 243,
+      "username": "bench-004",
+      "scheduledMs": 8100,
+      "startedMs": 8098.482000000018,
+      "endedMs": 8140.4467000000295,
+      "scheduleLagMs": -1.5179999999818392,
+      "latencyMs": 41.96470000001136,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 244,
+      "username": "bench-005",
+      "scheduledMs": 8133.333333333333,
+      "startedMs": 8138.7109000000055,
+      "endedMs": 8180.658200000005,
+      "scheduleLagMs": 5.377566666672465,
+      "latencyMs": 41.947299999999814,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 245,
+      "username": "bench-006",
+      "scheduledMs": 8166.666666666667,
+      "startedMs": 8169.688600000052,
+      "endedMs": 8211.980900000024,
+      "scheduleLagMs": 3.0219333333852774,
+      "latencyMs": 42.292299999971874,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 246,
+      "username": "bench-007",
+      "scheduledMs": 8200,
+      "startedMs": 8200.951400000078,
+      "endedMs": 8243.040100000042,
+      "scheduleLagMs": 0.951400000078138,
+      "latencyMs": 42.088699999963865,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 247,
+      "username": "bench-008",
+      "scheduledMs": 8233.333333333334,
+      "startedMs": 8236.271499999973,
+      "endedMs": 8278.012999999977,
+      "scheduleLagMs": 2.9381666666395176,
+      "latencyMs": 41.741500000003725,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 248,
+      "username": "bench-009",
+      "scheduledMs": 8266.666666666666,
+      "startedMs": 8267.576300000015,
+      "endedMs": 8309.883500000054,
+      "scheduleLagMs": 0.9096333333491202,
+      "latencyMs": 42.3072000000393,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 249,
+      "username": "bench-010",
+      "scheduledMs": 8300,
+      "startedMs": 8308.340000000026,
+      "endedMs": 8352.518300000054,
+      "scheduleLagMs": 8.340000000025611,
+      "latencyMs": 44.178300000028685,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 250,
+      "username": "bench-011",
+      "scheduledMs": 8333.333333333334,
+      "startedMs": 8341.23800000007,
+      "endedMs": 8384.985400000063,
+      "scheduleLagMs": 7.904666666736375,
+      "latencyMs": 43.74739999999292,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 251,
+      "username": "bench-012",
+      "scheduledMs": 8366.666666666666,
+      "startedMs": 8373.075499999977,
+      "endedMs": 8416.99370000005,
+      "scheduleLagMs": 6.408833333311122,
+      "latencyMs": 43.91820000007283,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 252,
+      "username": "bench-013",
+      "scheduledMs": 8400,
+      "startedMs": 8406.118399999978,
+      "endedMs": 8449.515799999994,
+      "scheduleLagMs": 6.118399999977555,
+      "latencyMs": 43.397400000016205,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 253,
+      "username": "bench-014",
+      "scheduledMs": 8433.333333333334,
+      "startedMs": 8437.556800000079,
+      "endedMs": 8484.980600000068,
+      "scheduleLagMs": 4.223466666744571,
+      "latencyMs": 47.42379999998957,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 254,
+      "username": "bench-015",
+      "scheduledMs": 8466.666666666666,
+      "startedMs": 8468.3505,
+      "endedMs": 8512.074800000002,
+      "scheduleLagMs": 1.6838333333344053,
+      "latencyMs": 43.724300000001676,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 255,
+      "username": "bench-016",
+      "scheduledMs": 8500,
+      "startedMs": 8500.89539999998,
+      "endedMs": 8544.436600000074,
+      "scheduleLagMs": 0.8953999999794178,
+      "latencyMs": 43.54120000009425,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 256,
+      "username": "bench-017",
+      "scheduledMs": 8533.333333333334,
+      "startedMs": 8533.409700000018,
+      "endedMs": 8576.480700000015,
+      "scheduleLagMs": 0.07636666668440739,
+      "latencyMs": 43.070999999996275,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 257,
+      "username": "bench-018",
+      "scheduledMs": 8566.666666666666,
+      "startedMs": 8574.172300000035,
+      "endedMs": 8616.540399999998,
+      "scheduleLagMs": 7.505633333368678,
+      "latencyMs": 42.368099999963306,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 258,
+      "username": "bench-019",
+      "scheduledMs": 8600,
+      "startedMs": 8605.567100000044,
+      "endedMs": 8648.725299999991,
+      "scheduleLagMs": 5.567100000043865,
+      "latencyMs": 43.1581999999471,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 259,
+      "username": "bench-020",
+      "scheduledMs": 8633.333333333334,
+      "startedMs": 8636.818600000057,
+      "endedMs": 8679.092000000004,
+      "scheduleLagMs": 3.485266666722964,
+      "latencyMs": 42.27339999994729,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 260,
+      "username": "bench-021",
+      "scheduledMs": 8666.666666666666,
+      "startedMs": 8667.954300000041,
+      "endedMs": 8708.428400000033,
+      "scheduleLagMs": 1.2876333333751973,
+      "latencyMs": 40.47409999999218,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 261,
+      "username": "bench-022",
+      "scheduledMs": 8700,
+      "startedMs": 8706.808900000004,
+      "endedMs": 8748.804599999974,
+      "scheduleLagMs": 6.808900000003632,
+      "latencyMs": 41.995699999970384,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 262,
+      "username": "bench-023",
+      "scheduledMs": 8733.333333333334,
+      "startedMs": 8737.154800000077,
+      "endedMs": 8780.886200000008,
+      "scheduleLagMs": 3.821466666742708,
+      "latencyMs": 43.731399999931455,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 263,
+      "username": "bench-024",
+      "scheduledMs": 8766.666666666666,
+      "startedMs": 8769.717400000023,
+      "endedMs": 8815.217000000004,
+      "scheduleLagMs": 3.0507333333571296,
+      "latencyMs": 45.499599999981,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 264,
+      "username": "bench-025",
+      "scheduledMs": 8800,
+      "startedMs": 8802.413899999985,
+      "endedMs": 8847.657400000084,
+      "scheduleLagMs": 2.4138999999850057,
+      "latencyMs": 45.24350000009872,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 265,
+      "username": "bench-026",
+      "scheduledMs": 8833.333333333334,
+      "startedMs": 8836.115300000005,
+      "endedMs": 8880.587899999984,
+      "scheduleLagMs": 2.7819666666709963,
+      "latencyMs": 44.47259999997914,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 266,
+      "username": "bench-027",
+      "scheduledMs": 8866.666666666666,
+      "startedMs": 8869.309300000023,
+      "endedMs": 8912.59910000005,
+      "scheduleLagMs": 2.642633333356571,
+      "latencyMs": 43.28980000002775,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 267,
+      "username": "bench-028",
+      "scheduledMs": 8900,
+      "startedMs": 8899.967400000023,
+      "endedMs": 8944.600000000035,
+      "scheduleLagMs": -0.03259999997681007,
+      "latencyMs": 44.632600000011735,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 268,
+      "username": "bench-029",
+      "scheduledMs": 8933.333333333334,
+      "startedMs": 8933.43280000001,
+      "endedMs": 8977.768199999991,
+      "scheduleLagMs": 0.09946666667565296,
+      "latencyMs": 44.335399999981746,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 269,
+      "username": "bench-030",
+      "scheduledMs": 8966.666666666666,
+      "startedMs": 8975.526000000013,
+      "endedMs": 9020.40869999997,
+      "scheduleLagMs": 8.859333333346513,
+      "latencyMs": 44.88269999995828,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 270,
+      "username": "bench-031",
+      "scheduledMs": 9000,
+      "startedMs": 9008.259900000005,
+      "endedMs": 9053.223100000003,
+      "scheduleLagMs": 8.259900000004563,
+      "latencyMs": 44.963199999998324,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 271,
+      "username": "bench-032",
+      "scheduledMs": 9033.333333333334,
+      "startedMs": 9040.211399999971,
+      "endedMs": 9083.60619999998,
+      "scheduleLagMs": 6.878066666637096,
+      "latencyMs": 43.39480000000913,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 272,
+      "username": "bench-033",
+      "scheduledMs": 9066.666666666666,
+      "startedMs": 9071.171000000031,
+      "endedMs": 9113.121700000076,
+      "scheduleLagMs": 4.504333333365139,
+      "latencyMs": 41.95070000004489,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 273,
+      "username": "bench-034",
+      "scheduledMs": 9100,
+      "startedMs": 9101.67120000004,
+      "endedMs": 9144.056900000025,
+      "scheduleLagMs": 1.6712000000406988,
+      "latencyMs": 42.385699999984354,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 274,
+      "username": "bench-035",
+      "scheduledMs": 9133.333333333334,
+      "startedMs": 9133.156600000046,
+      "endedMs": 9176.92530000006,
+      "scheduleLagMs": -0.17673333328821172,
+      "latencyMs": 43.76870000001509,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 275,
+      "username": "bench-036",
+      "scheduledMs": 9166.666666666666,
+      "startedMs": 9166.31990000006,
+      "endedMs": 9209.804900000046,
+      "scheduleLagMs": -0.3467666666056175,
+      "latencyMs": 43.48499999998603,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 276,
+      "username": "bench-037",
+      "scheduledMs": 9200,
+      "startedMs": 9198.98119999998,
+      "endedMs": 9242.081700000039,
+      "scheduleLagMs": -1.0188000000198372,
+      "latencyMs": 43.10050000005867,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 277,
+      "username": "bench-038",
+      "scheduledMs": 9233.333333333334,
+      "startedMs": 9239.895300000033,
+      "endedMs": 9282.720700000005,
+      "scheduleLagMs": 6.561966666698936,
+      "latencyMs": 42.82539999997243,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 278,
+      "username": "bench-039",
+      "scheduledMs": 9266.666666666666,
+      "startedMs": 9271.495000000054,
+      "endedMs": 9315.2059,
+      "scheduleLagMs": 4.828333333387491,
+      "latencyMs": 43.71089999994729,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 279,
+      "username": "bench-040",
+      "scheduledMs": 9300,
+      "startedMs": 9302.541200000036,
+      "endedMs": 9347.17140000005,
+      "scheduleLagMs": 2.541200000036042,
+      "latencyMs": 44.630200000014156,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 280,
+      "username": "bench-041",
+      "scheduledMs": 9333.333333333334,
+      "startedMs": 9335.107400000037,
+      "endedMs": 9377.881700000085,
+      "scheduleLagMs": 1.77406666670322,
+      "latencyMs": 42.77430000004824,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 281,
+      "username": "bench-042",
+      "scheduledMs": 9366.666666666666,
+      "startedMs": 9366.722699999984,
+      "endedMs": 9410.782200000074,
+      "scheduleLagMs": 0.05603333331782778,
+      "latencyMs": 44.05950000009034,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 282,
+      "username": "bench-043",
+      "scheduledMs": 9400,
+      "startedMs": 9399.476100000029,
+      "endedMs": 9442.10480000003,
+      "scheduleLagMs": -0.5238999999710359,
+      "latencyMs": 42.62870000000112,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 283,
+      "username": "bench-044",
+      "scheduledMs": 9433.333333333334,
+      "startedMs": 9439.764400000044,
+      "endedMs": 9483.078700000013,
+      "scheduleLagMs": 6.431066666709739,
+      "latencyMs": 43.31429999996908,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 284,
+      "username": "bench-045",
+      "scheduledMs": 9466.666666666666,
+      "startedMs": 9471.11579999997,
+      "endedMs": 9513.207400000014,
+      "scheduleLagMs": 4.449133333304417,
+      "latencyMs": 42.0916000000434,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 285,
+      "username": "bench-046",
+      "scheduledMs": 9500,
+      "startedMs": 9501.999899999995,
+      "endedMs": 9545.184000000067,
+      "scheduleLagMs": 1.9998999999952503,
+      "latencyMs": 43.18410000007134,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 286,
+      "username": "bench-047",
+      "scheduledMs": 9533.333333333334,
+      "startedMs": 9534.309599999979,
+      "endedMs": 9576.872700000007,
+      "scheduleLagMs": 0.976266666644733,
+      "latencyMs": 42.5631000000285,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 287,
+      "username": "bench-048",
+      "scheduledMs": 9566.666666666666,
+      "startedMs": 9566.085900000005,
+      "endedMs": 9608.924500000023,
+      "scheduleLagMs": -0.5807666666605655,
+      "latencyMs": 42.83860000001732,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 288,
+      "username": "bench-049",
+      "scheduledMs": 9600,
+      "startedMs": 9606.766000000003,
+      "endedMs": 9649.066099999996,
+      "scheduleLagMs": 6.76600000000326,
+      "latencyMs": 42.30009999999311,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 289,
+      "username": "bench-050",
+      "scheduledMs": 9633.333333333334,
+      "startedMs": 9636.924300000013,
+      "endedMs": 9681.875500000024,
+      "scheduleLagMs": 3.5909666666793782,
+      "latencyMs": 44.95120000001043,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 290,
+      "username": "bench-051",
+      "scheduledMs": 9666.666666666666,
+      "startedMs": 9669.603799999983,
+      "endedMs": 9713.71450000006,
+      "scheduleLagMs": 2.937133333316524,
+      "latencyMs": 44.110700000077486,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 291,
+      "username": "bench-052",
+      "scheduledMs": 9700,
+      "startedMs": 9702.298800000048,
+      "endedMs": 9745.59110000002,
+      "scheduleLagMs": 2.298800000047777,
+      "latencyMs": 43.292299999971874,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 292,
+      "username": "bench-053",
+      "scheduledMs": 9733.333333333334,
+      "startedMs": 9733.414000000048,
+      "endedMs": 9775.439599999983,
+      "scheduleLagMs": 0.08066666671402345,
+      "latencyMs": 42.025599999935366,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 293,
+      "username": "bench-054",
+      "scheduledMs": 9766.666666666666,
+      "startedMs": 9773.150500000047,
+      "endedMs": 9816.593900000036,
+      "scheduleLagMs": 6.4838333333809715,
+      "latencyMs": 43.4433999999892,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 294,
+      "username": "bench-055",
+      "scheduledMs": 9800,
+      "startedMs": 9804.962500000081,
+      "endedMs": 9848.149000000034,
+      "scheduleLagMs": 4.962500000081491,
+      "latencyMs": 43.1864999999525,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 295,
+      "username": "bench-056",
+      "scheduledMs": 9833.333333333334,
+      "startedMs": 9836.94829999999,
+      "endedMs": 9878.994100000069,
+      "scheduleLagMs": 3.614966666655164,
+      "latencyMs": 42.04580000007991,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 296,
+      "username": "bench-057",
+      "scheduledMs": 9866.666666666666,
+      "startedMs": 9868.06719999999,
+      "endedMs": 9909.58679999999,
+      "scheduleLagMs": 1.400533333324347,
+      "latencyMs": 41.51959999999963,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 297,
+      "username": "bench-058",
+      "scheduledMs": 9900,
+      "startedMs": 9898.934300000023,
+      "endedMs": 9942.15750000003,
+      "scheduleLagMs": -1.0656999999773689,
+      "latencyMs": 43.22320000000764,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 298,
+      "username": "bench-059",
+      "scheduledMs": 9933.333333333334,
+      "startedMs": 9940.545300000056,
+      "endedMs": 9990.041800000065,
+      "scheduleLagMs": 7.211966666722219,
+      "latencyMs": 49.49650000000838,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    },
+    {
+      "i": 299,
+      "username": "bench-060",
+      "scheduledMs": 9966.666666666666,
+      "startedMs": 9978.379200000025,
+      "endedMs": 10022.013700000069,
+      "scheduleLagMs": 11.712533333358806,
+      "latencyMs": 43.63450000004377,
+      "success": true,
+      "error": null,
+      "steps": {
+        "login": 302,
+        "authorize": 200,
+        "password": 302,
+        "callback": 302,
+        "me": 200
+      }
+    }
+  ]
+}
